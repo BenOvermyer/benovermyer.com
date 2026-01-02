@@ -1,5 +1,5 @@
 # The URL the site will be built for
-base_url = "https://www.benovermyer.com"
+base_url = "https://benovermyer.com"
 
 # Feed settings
 title = "Ben Overmyer's Site"
