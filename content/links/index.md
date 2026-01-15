@@ -60,6 +60,7 @@ This may have once been called a "web directory." What follows is a set of links
 - [Fantasque Sans](https://github.com/belluzj/fantasque-sans) — my current coding font family
 - [Fira Code](https://github.com/tonsky/FiraCode)
 - [Iosevka](https://typeof.net/Iosevka/)
+- [About Manfred Klein](https://luc.devroye.org/klein.html) - about the typographer who created the Griffos font, among many others
 
 ## Video Games
 
