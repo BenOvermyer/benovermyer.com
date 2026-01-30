@@ -10,6 +10,7 @@ I started doing this in 2019, so previous years are not included.
 ## 2026
 
 1. _Letters from an Astrophysicist_ by Neil deGrasse Tyson
+2. _This Inevitable Ruin_ by Matt Dinniman
 
 ## 2025
 
