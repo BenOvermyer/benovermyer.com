@@ -15,6 +15,10 @@ This may have once been called a "web directory." What follows is a set of links
 
 # Other Sites, by Category
 
+## Web Directories
+
+- [Linklings](https://linklings.club) - a way to find people with similar interests, but for personal websites and not social media
+
 ## Cool Things
 
 - [Neal.fun](https://neal.fun) - lots of interactive experiences that are informative and delightful
