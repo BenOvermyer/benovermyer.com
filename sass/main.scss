@@ -311,3 +311,8 @@ div.dress-image {
         29% 58%
     );
 }
+
+.blog-content p:first-child::first-letter {
+  initial-letter: 2;
+  margin-right: 0.2rem;
+}
