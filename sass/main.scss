@@ -312,7 +312,7 @@ div.dress-image {
     );
 }
 
-.blog-content p:first-child::first-letter {
+.blog-content > p:first-of-type::first-letter {
   initial-letter: 2;
   margin-right: 0.2rem;
 }
