@@ -1,5 +1,8 @@
 +++
 title = "Carrot and Chickpea Salad"
+[taxonomies]
+meal_types = ["lunch", "dinner"]
+ingredients = ["carrots", "olive oil", "coriander", "salt", "black pepper", "chickpeas", "orange", "garlic", "red pepper flakes", "arugula", "almonds"]
 +++
 
 # Ingredients

@@ -1,5 +1,8 @@
 +++
 title = "Channa Masala"
+[taxonomies]
+meal_types = ["lunch", "dinner"]
+ingredients = ["olive oil", "onion", "garlic", "chickpeas", "garam masala", "turmeric", "ginger", "tomatoes", "lemon juice", "cilantro", "salt"]
 +++
 
 # Ingredients

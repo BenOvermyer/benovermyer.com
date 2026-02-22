@@ -1,6 +1,9 @@
 +++
 title = "Cabbage roll skillet"
 description = "A variation on cabbage rolls, in skillet form!"
+[taxonomies]
+meal_types = ["dinner"]
+ingredients = ["ground beef", "olive oil", "onion", "cabbage", "diced tomatoes", "tomato sauce", "palm sugar", "apple cider vinegar", "rice", "salt", "black pepper"]
 +++
 
 ## Ingredients

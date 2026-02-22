@@ -1,5 +1,8 @@
 +++
 title = "Mexican-inspired chicken and bean soup"
+[taxonomies]
+meal_types = ["lunch", "dinner"]
+ingredients = ["olive oil", "onion", "garlic", "serrano peppers", "red bell pepper", "cumin", "chili powder", "black beans", "pinto beans", "diced tomatoes", "chicken broth", "shredded chicken", "lime juice", "salt", "black pepper"]
 +++
 
 The original version of this was too thick. I thinned it out with more chicken broth.

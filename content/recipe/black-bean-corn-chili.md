@@ -1,5 +1,8 @@
 +++
 title = "Black Bean Corn Chili"
+[taxonomies]
+meal_types = ["dinner"]
+ingredients = ["olive oil", "garlic", "onion", "sweet green peppers", "zucchini", "frozen corn", "chili powder", "tomatoes", "black beans", "tomato sauce", "oregano", "tomatoes", "jalapeño", "salt"]
 +++
 
 This is my sister's transcription of a recipe for a chili that was served at my parents' restaurant Scotto's

@@ -1,5 +1,8 @@
 +++
 title = "Feta Shrimp Skillet"
+[taxonomies]
+meal_types = ["lunch", "dinner"]
+ingredients = ["olive oil", "onion", "garlic", "oregano", "pepper", "salt", "diced tomatoes", "white wine", "shrimp", "parsley", "feta"]
 +++
 
 # Ingredients

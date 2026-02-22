@@ -1,5 +1,8 @@
 +++
 title = "White bean and sun-dried tomato gnocchi"
+[taxonomies]
+meal_types = ["dinner"]
+ingredients = ["sun-dried tomatoes", "gnocchi", "cannellini beans", "baby spinach", "onion", "vegetable broth", "heavy cream", "lemon juice", "salt", "black pepper"]
 +++
 
 This is originally based on a recipe from EatingWell by Laura Kanya. The next time I make it I will add some heat element, like serrano peppers or red pepper flakes, to give it more kick.

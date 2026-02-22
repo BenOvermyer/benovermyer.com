@@ -11,6 +11,15 @@
 
 <p>These are recipes I've come up with or tinkered with.</p>
 
+<h2>Meal Types</h2>
+{% set meal_types = get_taxonomy(kind="meal_types") %}
+<ul>
+  {% for term in meal_types.items %}
+	<li><a href="{{ term.permalink }}">{{ term.name }} ({{ term.pages | length }})</a></li>
+  {% endfor %}
+</ul>
+
+<h2>All Recipes</h2>
 <ul>
 	{% for page in section.pages|sort(attribute="title") %}
 	<li><a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>

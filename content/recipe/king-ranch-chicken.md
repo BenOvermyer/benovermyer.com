@@ -1,5 +1,8 @@
 +++
 title = "King Ranch Chicken"
+[taxonomies]
+meal_types = ["dinner"]
+ingredients = ["butter", "onion", "garlic", "chili powder", "cumin", "salt", "black pepper", "flour", "chicken broth", "green chilies", "diced tomatoes", "light sour cream", "chicken", "shredded cheese", "corn tortillas"]
 +++
 
 # Ingredients

@@ -1,5 +1,8 @@
 +++
 title = "Cauliflower and Chickpea Curry"
+[taxonomies]
+meal_types = ["dinner"]
+ingredients = ["vegetable oil", "ginger", "garlic cloves", "onion", "coriander powder", "tumeric", "cumin", "paprika", "chicken stock", "crushed tomato", "cauliflower", "chickpeas", "salt", "sugar", "frozen peas", "garam masala", "cilantro", "yogurt"]
 +++
 
 # Ingredients

@@ -1,5 +1,8 @@
 +++
 title = "Som Tum"
+[taxonomies]
+meal_types = ["lunch"]
+ingredients = ["garlic", "thai bird's eye chilies", "dried shrimp", "palm sugar", "roasted peanuts", "green papaya", "cherry tomatoes", "green beans", "lime juice", "fish sauce"]
 +++
 
 # Ingredients
@@ -10,7 +13,7 @@ title = "Som Tum"
 - Palm sugar to taste
 - 1/4 cup roasted peanuts
 - 6 oz green papaya strands
-- 6 cherry tomatoes I used grape tomatoes
+- 6 cherry tomatoes (or grape tomatoes)
 - 1/3 cup long green beans cut into 1-inch lengths
 - Fresh lime juice to taste
 - Fish sauce to taste

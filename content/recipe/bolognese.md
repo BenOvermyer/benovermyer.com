@@ -1,5 +1,8 @@
 +++
 title = "Bolognese sauce"
+[taxonomies]
+meal_types = ["dinner"]
+ingredients = ["olive oil", "onion", "carrot", "celery", "ground beef", "garlic", "white wine", "crushed tomatoes", "tomato paste", "beef broth", "bay leaf", "whole milk", "salt", "black pepper"]
 +++
 
 # Ingredients

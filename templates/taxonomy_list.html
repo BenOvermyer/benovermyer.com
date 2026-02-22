@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block socialmediatitle %}{{ taxonomy.name | replace(from="_", to=" ") | title }}{% endblock %}
+{% block title %}{{ taxonomy.name | replace(from="_", to=" ") | title }}{% endblock %}
+
+{% block content %}
+<h1 class="page-title">
+	{{ taxonomy.name | replace(from="_", to=" ") | title }}
+    <span class="spot-leaf" aria-hidden="true"></span>
+</h1>
+
+<ul>
+	{% for term in terms %}
+	<li>
+        <a href="{{ term.permalink | safe }}">{{ term.name }}</a> ({{ term.pages | length }})
+    </li>
+	{% endfor %}
+</ul>
+{% endblock content %}

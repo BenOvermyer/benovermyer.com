@@ -1,5 +1,8 @@
 +++
 title = "Herb Tahini Dressing"
+[taxonomies]
+meal_types = ["lunch", "dinner"]
+ingredients = ["tahini", "lemon juice", "water"]
 +++
 
 # Ingredients

@@ -1,5 +1,8 @@
 +++
 title = "Philly-style Italian hoagie"
+[taxonomies]
+meal_types = ["lunch"]
+ingredients = ["french baguette", "capacola ham", "genoa salami", "provolone", "shredded lettuce", "tomato", "onion", "cherry pepper relish", "olive oil", "salt", "black pepper"]
 +++
 When I lived in the Philadelphia area, my dad started making Italian hoagies. Later, when my parents opened the Scotto's restaurant in New Zealand, this was one of its most popular menu items.
 

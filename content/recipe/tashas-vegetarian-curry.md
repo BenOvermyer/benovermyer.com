@@ -1,5 +1,8 @@
 +++
 title = "Tasha's Coconut Vegetable Curry"
+[taxonomies]
+meal_types = ["dinner"]
+ingredients = ["vegetable oil", "green cardamom pods", "cinnamon stick", "cloves", "onion", "salt", "ginger", "garlic", "coriander", "cumin", "kashmiri chili powder", "turmeric", "fish sauce", "thai basil", "lime juice", "sherry vinegar", "peeled tomatoes", "coconut milk", "yukon gold potatoes", "eggplant", "cauliflower", "serrano chile peppers", "green beans", "basmati rice", "cilantro"]
 +++
 
 # Ingredients

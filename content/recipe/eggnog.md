@@ -1,5 +1,8 @@
 +++
 title = "Eggnog"
+[taxonomies]
+meal_types = ["cocktail"]
+ingredients = ["eggs", "heavy whipping cream", "whole milk", "caster sugar", "brandy", "dark rum", "vanilla extract", "nutmeg"]
 +++
 
 # Ingredients

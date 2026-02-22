@@ -1,5 +1,8 @@
 +++
 title = "Channa Masala Tacos"
+[taxonomies]
+meal_types = ["lunch", "dinner"]
+ingredients = []
 +++
 
 # Ingredients

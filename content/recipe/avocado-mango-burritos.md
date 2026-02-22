@@ -1,5 +1,8 @@
 +++
 title = "Black Bean Burritos with Avocado Mango Salsa"
+[taxonomies]
+meal_types = ["dinner"]
+ingredients = ["black beans", "avocado", "mango"]
 +++
 
 # Ingredients
@@ -13,7 +16,7 @@ title = "Black Bean Burritos with Avocado Mango Salsa"
 - juice of 1 lime
 - 3 garlic cloves
 
-## Black Bean Filling
+## Black Bean Burritos
 
 - 1 can black beans, rinsed and drained
 - 1 large red bell pepper, julienned

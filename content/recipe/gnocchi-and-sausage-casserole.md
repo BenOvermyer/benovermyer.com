@@ -1,5 +1,8 @@
 +++
 title = "Gnocchi and sausage casserole"
+[taxonomies]
+meal_types = ["dinner"]
+ingredients = ["olive oil", "italian sausage", "onion", "garlic", "salt", "black pepper", "tomato paste", "peeled tomatoes", "tomato sauce", "mozzarella", "parmesan", "white beans", "spinach", "gnocchi"]
 +++
 
 # Ingredients

@@ -1,5 +1,8 @@
 +++
 title = "Thai Pineapple Curry"
+[taxonomies]
+meal_types = ["dinner"]
+ingredients = ["canola oil", "red curry paste", "coconut milk", "chicken", "kaffir lime", "thai basil", "fish sauce", "palm sugar", "onion", "bell pepper", "cornstarch", "pineapple"]
 +++
 This would probably be better with shrimp.
 
