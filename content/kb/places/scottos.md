@@ -27,10 +27,10 @@ The menu in the first location was fairly static. After the restaurant moved, th
 
 Check out some of the menus below. 
 
-- [one of the dinner menus](https://benovermyer.com/downloads/scottos-dinner-menu.pdf)
-- [a breakfast menu](https://benovermyer.com/downloads/breakfastmenu.pdf)
-- [the Mexican theme night menu](https://benovermyer.com/downloads/mexican.pdf)
-- [the Massey University festival menu](https://benovermyer.com/downloads/fest2menu.pdf)
+- [one of the dinner menus](https://files.benovermyer.com/downloads/scottos-dinner-menu.pdf)
+- [a breakfast menu](https://files.benovermyer.com/downloads/breakfastmenu.pdf)
+- [the Mexican theme night menu](https://files.benovermyer.com/downloads/mexican.pdf)
+- [the Massey University festival menu](https://files.benovermyer.com/downloads/fest2menu.pdf)
 
 {{ dress_image(path="kb/places/scottos-photos/108320933956.jpg", alt="A photo of the main dining area at Scotto's", caption="The main dining area at Scotto's") }}
 {{ dress_image(path="kb/places/scottos-photos/108320943956.jpg", alt="A photo of some of the groceries for sale", caption="Some of the groceries that were available") }}
