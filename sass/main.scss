@@ -316,3 +316,13 @@ div.dress-image {
   initial-letter: 2;
   margin-right: 0.2rem;
 }
+
+.mastodon-icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    position: relative;
+    top: 0.25em;
+    background: url("mastodon-icon.svg") no-repeat center center;
+    background-size: contain;
+}

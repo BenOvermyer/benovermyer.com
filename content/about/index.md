@@ -9,9 +9,9 @@ You can get in touch with me in a variety of ways. Email is best.
 
 **Email:** [ben@overmyer.net](mailto:ben@overmyer.net)
 
-**Mastodon:** [@skysong@floss.social](https://floss.social/@skysong)
+**Mastodon:** {{ mastodon() }}[@skysong@floss.social](https://floss.social/@skysong)
 
-**LinkedIn:** [benovermyer](https://www.linkedin.com/in/benovermyer/)
+**LinkedIn:** [benovermyer](https://www.linkedin.com/in/benovermyer/) _(included only because most employers expect it)_
 
 ## Professional Background
 
