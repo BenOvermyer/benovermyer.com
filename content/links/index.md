@@ -5,6 +5,10 @@ description = "My personal web directory"
 
 This may have once been called a "web directory." What follows is a set of links to pages around the web that I find interesting.
 
+Want to link to me? You can use this 88x31 button, if you're so inclined:
+
+<img src="/button-88x31.gif" alt="88x31 animated gif image for my site">
+
 # My Sites
 
 - [My Now page](https://dungeonhack.omg.lol/now) - what I'm up to right this moment; hosted on my [omg.lol](https://omg.lol) site, and kept up to date.
