@@ -5,8 +5,11 @@ window.wander = {
   ],
   // My favourite websites and pages I recommend to the Wander community.
   pages: [
-    'https://midnight.pub/',
-    'https://susam.net/',
-    'https://susam.net/fizz-buzz-with-cosines.html'
+    'https://neal.fun/',
+    'https://www.webtender.com',
+    'https://rekt.network/',
+    'https://chiptune.app/',
+    'https://t2tmud.org/',
+    'https://ironarachne.com'
   ],
 }
