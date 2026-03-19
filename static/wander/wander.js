@@ -2,6 +2,7 @@ window.wander = {
   // Other Wander consoles that visitors can reach from my console.
   consoles: [
     'https://susam.net/wander/',
+    'https://juleskourelakos.com/wander/',
   ],
   // My favourite websites and pages I recommend to the Wander community.
   pages: [
