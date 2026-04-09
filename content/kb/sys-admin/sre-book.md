@@ -1,64 +1,44 @@
 +++
-title = "Site Reliability Engineering book notes"
-description = "My notes on the SRE book by Google"
+title = "Site Reliability Engineering"
+description = "Site Reliability Engineering principles from Google"
 +++
 
 # The SRE Book
 
-What follow are my notes on the SRE book put out by Google.
+Google defined modern operational paradigms in their Site Reliability Engineering book. It outlines strategies for massive scale and high availability. These are my synthesized principles from the text. Note the emphasis on structure, measurement, and automation.
 
-## Troubleshooting
+## Troubleshooting Paradigms
+
+System degradation demands an organized response workflow. Chaotic investigation prolongs downtime. You follow a structured path to isolate and resolve faults.
 
 ### Problem Reports
 
-- automated where possible, including helpful data for troubleshooting in the body of the alert
-- submit tickets for everything; you want a paper trail
+Alerts act as the initial trigger. You automate notifications to avoid reliance on human observation. Good alerts include diagnostic context telemetry in the payload. You mandate a ticketing process for all events. A paper trail provides historical evidence of systemic patterns.
 
 ### Triage
 
-- "make the system work as well as it can under the circumstances"
+Triage addresses the immediate impact. You aim to mitigate damage before commencing a root cause investigation. You establish a degraded operational state to service users. Make the system perform the best it can under constrained circumstances.
 
 ### Examine
 
-- monitoring
-- logging
-- distributed tracing
+You investigate the raw telemetry. Monitoring systems provide high-level metrics. Logging platforms store detailed granular events. Distributed tracing highlights latency bottlenecks across service boundaries.
 
-### Logging
+### Logging Configuration
 
-- be able to change log levels on the fly
-- be able to do statistical sampling
-- be able to turn on logging quickly, easily, and selectively
+Log volumes consume massive storage. You adjust log severity levels without restarting discrete microservices. You implement statistical sampling to gather representative data fragments. You mandate toggle switches in the configuration map to expose or hide detailed debug streams on specific hosts.
 
 ### Diagnose
 
-- inject test data into each component in a misbehaving system to confirm normal operation
-- inject test data meant to expose particular types of suspected errors
-- "what, where, and why": figure out what the system is _actually_ doing, not just what it's supposed to be doing
-  - what it's doing
-  - where its resources are being used
-  - why it's doing what it's doing
+You probe boundaries with targeted inputs. Engineers inject specific test data into a misbehaving component to confirm baseline operations. You craft alternative payloads to expose predicted fault vectors. You strive to explain the current reality of the system. You determine the current resource usage profile. You decode the rationale behind the unexpected outputs. 
 
-### What Touched It Last
+### Recent Changes
 
-- a system in motion stays in motion until something acts on it
-- things to log
-  - deployments
-  - configuration changes
-  - packages installed
+Static systems remain static without external stimulus. System administrators check recent activities. You log all deployments to the environment. You track configuration file mutations. You verify package installations.
 
-### Testing
+### Testing Hypotheses
 
-- an ideal test should have mutually exclusive alternatives, in order to rule in/out competing hypotheses
-- perform tests in decreasing order of likelihood
-- keep in mind the side effects of active testing (e.g., increasing available CPU may compound race conditions)
-- take clear notes of ideas, tests, and results
+You design tests to exclude competing theories. Good tests possess mutually exclusive outcome branches. You sort theories by probability rank. You perform tests starting with the prime suspect. You account for side effects from your testing tools. A test script might consume adequate CPU cycles to exacerbate a race condition. You document thoughts, variables, and outputs for peer review.
 
 ### Cure
 
-- once you've reduced the possible causes to one, try to prove it's the cause
-- produce a post mortem
-  - what went wrong
-  - how you tracked down the problem
-  - how you fixed the problem
-  - how to prevent it from happening again
+You eliminate all theories except one. You implement a fix to prove the final theory. You produce a detailed post-mortem document. The document articulates the failure cascade. It illustrates the diagnostic path. It presents the technical resolution. It describes future safeguards.

@@ -1,18 +1,18 @@
 +++
 title = "Docker"
-description = "Notes about Docker"
+description = "Containers and container runtime systems"
 +++
 
-# Building Docker images on an internal-only GitLab
+# Internal GitLab Docker Builds
 
-Let's say you have an instance of GitLab set up on an internal domain name with a certificate signed by an internal root certificate authority. Let's also say that you want to set up Docker-in-Docker builds on a GitLab Runner for that instance.
+Engineers construct software packages in isolation. Docker provides this execution environment. Continuous integration pipelines mandate standardized, reproducible container structures. You build Docker images on an authenticated internal GitLab runner using customized certificates.
 
-Your GitLab runner config must have `privileged = true` for the executor, and it must be of the `docker` type.
+Your GitLab runner configuration file requires a precise setup. The executor block demands the `docker` type. You must set the `privileged` attribute to `true` to allow Docker-in-Docker execution. 
 
-The `.gitlab-ci.yml` file for your project should look something like this:
+The `.gitlab-ci.yml` file outlines the process. It establishes the image, services, and variables. The script logs into the internal registry. It builds the container artifact from the local context. It attaches tags for the specific commit hash, the explicit semantic version, and the latest iteration. It pushes the artifacts to the registry.
 
 ```yaml
-image: docker:19.03.13
+image: docker:25.0.0
 
 services:
   - name: my-internal-registry.internaldomain:5050/my-team/my-internal-dind-image:latest
@@ -36,3 +36,5 @@ build:
     - docker push $CI_REGISTRY_IMAGE:$VERSION_TAG
     - docker push $CI_REGISTRY_IMAGE:latest
 ```
+
+This configuration protects proprietary code. It circumvents rate limits imposed by public registries. Custom runners grant comprehensive administrative authority over hardware resources and networking paths.
