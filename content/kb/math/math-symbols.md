@@ -1,126 +1,91 @@
 +++
 title = "Math Symbols"
-description = "Notes about math symbols"
+description = "Glossary of mathematical symbols"
 
 [extra]
 render_math = true
 +++
 
-The following is a glossary of math symbols. I wrote it as part of my early grad studies in software engineering. It's meant to assist me in understanding discrete mathematics.
+The following is a glossary of mathematical symbols. This list assists in understanding discrete mathematics and related software engineering concepts.
 
-## The Glossary
+## Basic Operations
 
-### The easy ones
+| Symbol | Name | Description |
+| :---: | :--- | :--- |
+| $+$ | Addition | Sums two values. |
+| $-$ | Subtraction | Subtracts one value from another. |
+| $\times$ | Multiplication | Multiplies two values. |
+| $\div$ | Division | Divides one value by another. |
+| $\sqrt{x}$ | Square Root | Returns the principal square root of a number. |
 
-**Addition:** $+$
+## Set Theory
 
-**Subtraction:** $-$
+| Symbol | Name | Description | Example |
+| :---: | :--- | :--- | :--- |
+| $\emptyset$ | Empty Set | A set containing no elements. | $A = \emptyset$ |
+| $\cup$ | Union | Combines all elements from two sets. | $A \cup B$ |
+| $\cap$ | Intersection | Identifies elements common to both sets. | $A \cap B$ |
+| $\setminus$ | Difference | Removes elements of the second set from the first. | $A \setminus B$ |
+| $\Delta$ | Symmetric Difference | Combines elements in either set, but not in both. | $A \Delta B$ |
+| $\in$ | Set Membership | Indicates an element belongs to a set. | $x \in A$ |
+| $\notin$ | Non-Membership | Indicates an element does not belong to a set. | $x \notin A$ |
+| $\subseteq$ | Subset | A set where all elements exist in another set. | $A \subseteq B$ |
+| $\subset$ | Proper Subset | A subset that is not equal to the superset. | $A \subset B$ |
 
-**Multiplication:** $\times$
+## Basic Logic
 
-**Division:** $\div$
+| Symbol | Name | Description | Example |
+| :---: | :--- | :--- | :--- |
+| $\neg$ | Negation | Logical NOT. Reverses the truth value of a statement. | $\neg P$ |
+| $\land$ | Conjunction | Logical AND. True if both statements are true. | $P \land Q$ |
+| $\lor$ | Disjunction | Logical OR. True if at least one statement is true. | $P \lor Q$ |
+| $\implies$ | Implication | Conditional statement ("If $P$, then $Q$"). | $P \implies Q$ |
+| $\iff$ | Biconditional | Equivalence ("$P$ if and only if $Q$"). | $P \iff Q$ |
+| $\equiv$ | Equivalence | Denotes identical logical statements. | $P \equiv Q$ |
+| $\exists$ | Existential Quantifier | "There exists..." at least one element satisfying the condition. | $\exists x$ |
+| $\forall$ | Universal Quantifier | "For all..." elements, the condition is true. | $\forall x$ |
+| $\exists!$ | Uniqueness | "There exists exactly one" element satisfying the condition. | $\exists! x$ |
 
-**Square Root:** $\sqrt{x}$
+## Number Sets (Blackboard Bold)
 
-### Set Theory
+Blackboard bold font denotes standard mathematical number sets.
 
-**Empty Set:** $\emptyset$
+| Symbol | Name | Description |
+| :---: | :--- | :--- |
+| $\mathbb{N}$ | Natural Numbers | Counting numbers ($0, 1, 2, 3, \dots$). |
+| $\mathbb{Z}$ | Integers | Whole numbers, including negatives. |
+| $\mathbb{Q}$ | Rational Numbers | Numbers expressible as a fraction of two integers. |
+| $\mathbb{R}$ | Real Numbers | All rational and irrational numbers. |
+| $\mathbb{C}$ | Complex Numbers | Numbers with real and imaginary parts ($a + bi$). |
 
-**Union:** $\cup$ (a union is the result of combining two sets)
+## Greek Letters
 
-**Intersection:** $\cap$ (an intersection is the result of finding common elements between two sets)
+Greek letters appear in mathematics to represent variables, constants, and functions. The table lists uppercase, lowercase, and variant forms.
 
-**Difference:** $\setminus$ (a difference is the result of removing elements from one set that are also in another set, for example $A \setminus B$)
-
-**Symmetric Difference:** $\Delta$ (a symmetric difference is the result of combining the differences between two sets)
-
-**Set Membership:** $\in$ (an element is a member of a set, for example $x \in \{1, 2, 3\}$. Read as "x is an element of the set {1, 2, 3}")
-
-**Set Non-Membership:** $\notin$ (an element is not a member of a set)
-
-### Basic Logic
-
-**Negation:** $\neg$ (a negation is the opposite of a statement, for example $\neg P$)
-
-**Conjunction:** $\land$ (a conjunction is the result of combining two statements with "and", for example $P \land Q$)
-
-**Disjunction:** $\lor$ (a disjunction is the result of combining two statements with "or", for example $P \lor Q$)
-
-**Implication:** $\implies$ (an implication is the result of combining two statements with "if...then", for example $P \implies Q$)
-
-**Biconditional:** $\iff$ (a biconditional is the result of combining two statements with "if and only if", for example $P \iff Q$)
-
-**Equivalence:** $\equiv$ (an equivalence is the result of combining two statements with "is equivalent to", for example $P \equiv Q$)
-
-**Existential Qualification:** $\exists$ (an existential qualification is the result of combining a statement with "there exists", for example $\exists x \in \mathbb{R}$)
-
-**Universal Qualification:** $\forall$ (a universal qualification is the result of combining a statement with "for all", for example $\forall x \in \mathbb{R}$)
-
-**Uniqueness Qualification:** $\exists!$ (a uniqueness qualification is the result of combining a statement with "there exists exactly one", for example $\exists! x \in \mathbb{R}$)
-
-### Blackboard Bold
-
-Letters in the "blackboard bold" font are used to denote mathematical sets and numbers.
-
-**Natural Numbers:** $\mathbb{N}$
-
-**Integers:** $\mathbb{Z}$
-
-**Rational Numbers:** $\mathbb{Q}$
-
-**Real Numbers:** $\mathbb{R}$
-
-**Complex Numbers:** $\mathbb{C}$
-
-### Greek letters
-
-These are Greek letters that commonly appear in math. They are listed as uppercase, then lowercase. Optionally, a variant version follows as a third symbol.
-
-**Alpha**: $\Alpha \alpha$
-
-**Beta**: $\Beta \beta$
-
-**Gamma**: $\Gamma \gamma$
-
-**Delta**: $\Delta \delta$
-
-**Epsilon**: $\Epsilon \epsilon$
-
-**Zeta**: $\Zeta \zeta$
-
-**Eta**: $H \eta$
-
-**Theta**: $\Theta \theta \vartheta$
-
-**Iota**: $I \iota$
-
-**Kappa**: $K \kappa \varkappa$
-
-**Lambda**: $\Lambda \lambda$
-
-**Mu**: $M \mu$
-
-**Nu**: $N \nu$
-
-**Xi**: $\Xi \xi$
-
-**Omicron**: $O o$
-
-**Pi**: $\Pi \pi \varpi$
-
-**Rho**: $P \rho \varrho$
-
-**Sigma**: $\Sigma \sigma \varsigma$
-
-**Tau**: $T \tau$
-
-**Upsilon**: $\Upsilon \upsilon$
-
-**Phi**: $\Phi \phi \varphi$
-
-**Chi**: $X \chi$
-
-**Psi**: $\Psi \psi$
-
-**Omega**: $\Omega \omega$
+| Name | Uppercase | Lowercase | Variant |
+| :--- | :---: | :---: | :---: |
+| Alpha | $A$ | $\alpha$ | |
+| Beta | $B$ | $\beta$ | |
+| Gamma | $\Gamma$ | $\gamma$ | |
+| Delta | $\Delta$ | $\delta$ | |
+| Epsilon | $E$ | $\epsilon$ | $\varepsilon$ |
+| Zeta | $Z$ | $\zeta$ | |
+| Eta | $H$ | $\eta$ | |
+| Theta | $\Theta$ | $\theta$ | $\vartheta$ |
+| Iota | $I$ | $\iota$ | |
+| Kappa | $K$ | $\kappa$ | $\varkappa$ |
+| Lambda | $\Lambda$ | $\lambda$ | |
+| Mu | $M$ | $\mu$ | |
+| Nu | $N$ | $\nu$ | |
+| Xi | $\Xi$ | $\xi$ | |
+| Omicron | $O$ | $o$ | |
+| Pi | $\Pi$ | $\pi$ | $\varpi$ |
+| Rho | $P$ | $\rho$ | $\varrho$ |
+| Sigma | $\Sigma$ | $\sigma$ | $\varsigma$ |
+| Tau | $T$ | $\tau$ | |
+| Upsilon | $\Upsilon$ | $\upsilon$ | |
+| Phi | $\Phi$ | $\phi$ | $\varphi$ |
+| Chi | $X$ | $\chi$ | |
+| Psi | $\Psi$ | $\psi$ | |
+| Omega | $\Omega$ | $\omega$ | |
 
