@@ -20,9 +20,8 @@ taxonomies = [
     {name = "ingredients", feed = true},
 ]
 
-[markdown]
-highlight_code = true
-highlight_theme = "dracula"
+[markdown.highlighting]
+theme = "dracula"
 
 [extra]
 # Put all your custom variables here
