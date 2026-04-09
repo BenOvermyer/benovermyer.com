@@ -1,6 +1,6 @@
 +++
 title = "Software engineering"
-description = "These are notes from classes for my Master of Software Engineering program at Memorial University."
+description = "Concepts and disciplines of software engineering, distinct from computer science."
 sort_by = "none"
 template = "kb.html"
 page_template = "page.html"
