@@ -1,5 +1,5 @@
 +++
-title = "Geochronology"
+title = "Geochronology Overview"
 +++
 
 I took notes on the following because I was curious about the terms Jurassic and Cretaceous, and that led me down a rabbit hole.
