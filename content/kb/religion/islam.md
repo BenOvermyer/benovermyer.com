@@ -29,4 +29,4 @@ Islam is an Abrahamic monotheistic religion centered around the Quran. Followers
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Islam
+- [Wikipedia: Islam](https://en.wikipedia.org/wiki/Islam)

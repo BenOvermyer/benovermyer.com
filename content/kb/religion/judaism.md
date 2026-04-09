@@ -30,4 +30,4 @@ Judaism is an Abrahamic monotheistic religion. It encompasses the religious, cul
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Judaism
+- [Wikipedia: Judaism](https://en.wikipedia.org/wiki/Judaism)

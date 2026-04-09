@@ -26,4 +26,4 @@ Wicca is a modern pagan religion. Followers revere nature and practice witchcraf
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Wicca
+- [Wikipedia: Wicca](https://en.wikipedia.org/wiki/Wicca)

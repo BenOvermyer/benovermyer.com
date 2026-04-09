@@ -29,4 +29,4 @@ The Bahá'í Faith is a religion teaching the essential worth of all religions a
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Bahá'í_Faith
+- [Wikipedia: Bahá'í Faith](https://en.wikipedia.org/wiki/Bahá'í_Faith)

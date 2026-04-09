@@ -25,4 +25,4 @@ Zoroastrianism is an ancient Persian religion founded by Zoroaster. Beliefs cent
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Zoroastrianism
+- [Wikipedia: Zoroastrianism](https://en.wikipedia.org/wiki/Zoroastrianism)

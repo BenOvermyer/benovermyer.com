@@ -26,4 +26,4 @@ Hellenism is a religion reviving ancient Greek practices. Followers worship the 
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Hellenism_(modern_religion)
+- [Wikipedia: Hellenism (modern religion)](https://en.wikipedia.org/wiki/Hellenism_(modern_religion))

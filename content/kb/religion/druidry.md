@@ -27,4 +27,4 @@ Druidry is a spiritual path or religion. It promotes harmony with nature. Follow
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Druidry_(modern)
+- [Wikipedia: Druidry (modern)](https://en.wikipedia.org/wiki/Druidry_(modern))

@@ -28,4 +28,4 @@ Taoism is a Chinese philosophy and religion. It emphasizes living in harmony wit
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Taoism
+- [Wikipedia: Taoism](https://en.wikipedia.org/wiki/Taoism)

@@ -27,4 +27,4 @@ Jainism is an ancient Indian religion. Followers practice non-violence towards a
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Jainism
+- [Wikipedia: Jainism](https://en.wikipedia.org/wiki/Jainism)

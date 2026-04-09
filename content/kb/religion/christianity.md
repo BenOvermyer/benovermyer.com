@@ -31,4 +31,4 @@ Christianity is an Abrahamic monotheistic religion based on the life and teachin
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Christianity
+- [Wikipedia: Christianity](https://en.wikipedia.org/wiki/Christianity)

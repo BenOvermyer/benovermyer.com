@@ -27,4 +27,4 @@ Sikhism is a religion originating in the Punjab region of the Indian subcontinen
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Sikhism
+- [Wikipedia: Sikhism](https://en.wikipedia.org/wiki/Sikhism)

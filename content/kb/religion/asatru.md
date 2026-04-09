@@ -27,4 +27,4 @@ Asatru is a modern revival of Germanic polytheism. Practitioners worship the god
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Heathenry_(new_religious_movement)
+- [Wikipedia: Heathenry (new religious movement)](https://en.wikipedia.org/wiki/Heathenry_(new_religious_movement))

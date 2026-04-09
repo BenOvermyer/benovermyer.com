@@ -29,4 +29,4 @@ Buddhism is a religion based on the teachings of Siddhartha Gautama. Followers s
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Buddhism
+- [Wikipedia: Buddhism](https://en.wikipedia.org/wiki/Buddhism)

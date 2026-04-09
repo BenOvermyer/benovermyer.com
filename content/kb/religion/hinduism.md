@@ -30,4 +30,4 @@ Hinduism is an Indian religion and dharma, or way of life. It encompasses divers
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Hinduism
+- [Wikipedia: Hinduism](https://en.wikipedia.org/wiki/Hinduism)

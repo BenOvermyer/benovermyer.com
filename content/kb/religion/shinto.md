@@ -27,4 +27,4 @@ Shinto is a religion of Japan. It focuses on ritual practices to establish a con
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Shinto
+- [Wikipedia: Shinto](https://en.wikipedia.org/wiki/Shinto)

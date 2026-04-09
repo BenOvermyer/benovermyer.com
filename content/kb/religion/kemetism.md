@@ -25,4 +25,4 @@ Kemetism is a revival of ancient Egyptian religion. Adherents worship the deitie
 
 ## Links
 
-- https://en.wikipedia.org/wiki/Kemetism
+- [Wikipedia: Kemetism](https://en.wikipedia.org/wiki/Kemetism)
