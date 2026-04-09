@@ -1,5 +1,5 @@
 +++
-title = "Religion"
+title = "Comparative Religion"
 +++
 
 # Seven Dimensions of Religion
