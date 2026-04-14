@@ -1,7 +1,6 @@
 +++
 title = "Squash Lentil Soup"
 [taxonomies]
-ingredients = []
 meal_types = ["dinner"]
 ingredients = [
 	"olive oil",
