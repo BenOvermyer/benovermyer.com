@@ -25,13 +25,13 @@ I started my professional career as a developer, not a system administrator. Now
 
 ## Personal Specifics
 
-**Politics:** Politics goes [well beyond labels](http://www.the-american-interest.com/2016/02/17/the-seven-habits-of-highly-depolarizing-people/) for the discerning fan of democracy and the human condition. I believe in supporting equality, diversity, and the betterment of humanity. This is done through organization.
+**Politics:** If we're talking political organization, then I'm a pragmatist. Whatever system does the most good while doing the least harm, that's what I'm currently in favor of. Theocrats and autocrats have no place in the perfect world.
 
-**Guiding Philosophies:** Stoicism, pragmatism, empiricism, and a dash of existential nihilism to put things into perspective
+**Guiding Philosophies:** Used to be a list of "isms." Now, it's more nuanced. An' it harm none, do what ye will.
 
-**Causes I Care About:** Gender equality, freedom of expression and identity, [basic human rights](http://www.un.org/en/universal-declaration-human-rights/), universal education, universal health care
+**Causes I Care About:** Gender equality, freedom of expression and identity, [basic human rights](http://www.un.org/en/universal-declaration-human-rights/), universal education, universal health care, kindness and care for other beings
 
-**Hobbies:** Cooking, gaming, reading, coding tools for and designing tabletop RPGs, writing, making themed music playlists, playing guitar
+**Hobbies:** Cooking, gaming, reading, painting, coding world-building stuff, writing, making themed music playlists, playing guitar
 
 **Theme Song:** "Everybody Wants to Rule the World" by Tears for Fears
 
