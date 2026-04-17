@@ -50,7 +50,3 @@ This is a list of organizations I belong to, whether personal or professional.
 
 - [Society for Creative Anachronism](@/sca/index.md)
 
-
-## Other Things
-
-[Vampire Code](https://pearlnightslair.neocities.org/vampirecode): `VatE+FeGmOqVe+GE+KDPR+VIW+iRL--Z+L+BpVC+++N--S+XXFoVVFsVEiVEyVS+++AWOO++`
