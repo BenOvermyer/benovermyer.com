@@ -101,6 +101,10 @@ I designed and maintained two company websites, built a Flash-based virtual comp
 
 ## Education
 
+### Memorial University of Newfoundland
+
+M.A.Sc., Software Engineering, 2025 - present (in progress)
+
 ### South Dakota State University
 
 B.A., History, 2004 - 2007 (Degree Received)

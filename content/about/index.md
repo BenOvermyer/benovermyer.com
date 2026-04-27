@@ -15,7 +15,7 @@ You can get in touch with me in a variety of ways. Email is best.
 
 ## Professional Background
 
-I'm a software engineer who loves the web. Not just web technology, mind you; the very idea of the web. Since its inception, it has changed the world. It's my job and my passion to make it better.
+I'm a software engineer who loves the web. Not just web technology, mind you; the very idea of the web. Since its inception, it has changed the world. It's my job to make it better.
 
 I've travelled the world, lived abroad, and usually only ever lived in one place for a couple years at a time. Currently I live in St. John's, Newfoundland.
 
@@ -48,5 +48,4 @@ I started my professional career as a developer, not a system administrator. Now
 
 This is a list of organizations I belong to, whether personal or professional.
 
-- [Society for Creative Anachronism](@/sca/index.md)
-
+- [Society for Creative Anachronism](@/sca/index.md) (dormant, for now)
