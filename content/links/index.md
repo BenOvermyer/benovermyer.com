@@ -47,6 +47,7 @@ Want to link to me? You can use this 88x31 button, if you're so inclined:
 - [A.N. Lucas's Web Lounge](https://anlucas.neocities.org/) - great source for 88x31 gifs in the style of 90s websites
 - [Hundred Rabbits](https://100r.co/site/home.html) - Sailing artist engineer explorer types
 - [Oliver D. Bernuetz's Gaming Website](https://oliverbernuetz.neocities.org/) - One of the few people I've seen online that still plays the TTRPG DragonQuest
+- [Brennan Day](https://brennan.day) - prolific blogger with a large number of well-written posts on a variety of topics
 
 ## Procedural Generation
 
