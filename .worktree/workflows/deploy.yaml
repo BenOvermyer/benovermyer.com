@@ -19,7 +19,7 @@ jobs:
         run: zola build
 
       - name: Deploy to Worktree Cloud Sites
-        uses: worktree/deploy-site@v2
+        uses: worktree/deploy-site@v3
         with:
           source: ./public
           site_id: 2wDTbdi66nLEbtcovVoRS5
