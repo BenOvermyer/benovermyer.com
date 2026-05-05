@@ -1,14 +1,16 @@
-$grey: rgb(180, 180, 180);
-$primary: rgb(155, 99, 0);
-$secondary: rgb(100, 60, 30);
-$tertiary: rgb(71, 44, 22);
-$highlight: rgb(255, 200, 50);
-$background: rgb(80, 80, 40);
-$paper: rgb(255, 255, 245);
-$paper-dark: rgb(245, 245, 230);
-$accent-color: rgb(181, 33, 14);
-$accent-color-dark: rgb(136, 1, 105);
-$accent-color-light: rgb(141, 113, 113);
+:root {
+  --grey: rgb(180, 180, 180);
+  --primary: rgb(155, 99, 0);
+  --secondary: rgb(100, 60, 30);
+  --tertiary: rgb(71, 44, 22);
+  --highlight: rgb(255, 200, 50);
+  --background: rgb(80, 80, 40);
+  --paper: rgb(255, 255, 245);
+  --paper-dark: rgb(245, 245, 230);
+  --accent-color: rgb(181, 33, 14);
+  --accent-color-dark: rgb(136, 1, 105);
+  --accent-color-light: rgb(141, 113, 113);
+}
 
 @font-face {
   font-family: "griffos";
@@ -18,7 +20,7 @@ $accent-color-light: rgb(141, 113, 113);
 }
 
 html {
-  background-color: $paper;
+  background-color: var(--paper);
   font-family: "griffos", serif;
   font-size: 1.5vw;
   max-width: 70ch;
@@ -34,11 +36,14 @@ div.banner {
   width: 100%;
   height: 13vh;
   z-index: -1;
-  background: $paper-dark;
-  mask: conic-gradient(from -45deg at bottom,
+  background: var(--paper-dark);
+  mask: conic-gradient(
+      from -45deg at bottom,
       #0000,
       #000 1deg 89deg,
-      #0000 90deg) 50%/80px 100%;
+      #0000 90deg
+    )
+    50%/80px 100%;
 }
 
 @media (max-width: 600px) {
@@ -75,14 +80,14 @@ h3 {
 }
 
 h1:not(:is(header h1))::first-letter {
-  color: $accent-color;
+  color: var(--accent-color);
   font-size: 2.6rem;
   line-height: 1;
   vertical-align: sub;
 }
 
 h2::first-letter {
-  color: $accent-color;
+  color: var(--accent-color);
 }
 
 h2::after {
@@ -91,7 +96,7 @@ h2::after {
   width: 12rem;
   height: 2px;
   margin: 0.3rem auto 0;
-  background: $accent-color;
+  background: var(--accent-color);
   border-radius: 1px;
   opacity: 0.4;
   clip-path: polygon(50% 0, 100% 100%, 0 100%);
@@ -100,8 +105,8 @@ h2::after {
 header {
   text-align: center;
 
-  h1 {
-    background: linear-gradient(15deg, $background, rgb(255, 200, 0));
+  & h1 {
+    background: linear-gradient(15deg, var(--background), rgb(255, 200, 0));
     -webkit-text-fill-color: transparent;
     background-clip: text;
     text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.15);
@@ -111,8 +116,8 @@ header {
     margin-bottom: 0;
   }
 
-  p.subtitle {
-    color: $secondary;
+  & p.subtitle {
+    color: var(--secondary);
     margin-top: 0;
     font-size: 1.1rem;
     font-style: italic;
@@ -120,17 +125,17 @@ header {
 }
 
 footer {
-  color: $background;
-  border-top: 1px solid $grey;
+  color: var(--background);
+  border-top: 1px solid var(--grey);
   font-size: 0.8rem;
 }
 
 blockquote {
-  background: $paper-dark;
-  color: $secondary;
+  background: var(--paper-dark);
+  color: var(--secondary);
   padding: 1rem;
 
-  span.quote-author {
+  & span.quote-author {
     display: block;
     font-size: 0.75rem;
     font-style: italic;
@@ -138,12 +143,12 @@ blockquote {
     text-align: right;
   }
 
-  span.quote-author::before {
-    content: ": "
+  & span.quote-author::before {
+    content: ": ";
   }
 }
 
-:not(pre)>code {
+:not(pre) > code {
   color: rgb(220, 255, 220);
   background-color: rgb(40, 44, 52);
   font-family: monospace;
@@ -161,7 +166,7 @@ pre {
   background-color: rgb(40, 44, 52);
   color: rgb(220, 255, 220);
 
-  code {
+  & code {
     font-family: monospace;
     font-size: 0.85rem;
     /* Let Zola's syntax highlighter handle the colors and wrapping */
@@ -172,60 +177,60 @@ pre {
 }
 
 h1.page-title {
-  color: $tertiary;
+  color: var(--tertiary);
   font-size: 2rem;
   line-height: 2rem;
 }
 
 a {
-  color: $accent-color;
+  color: var(--accent-color);
 }
 
 a:visited {
-  color: $accent-color-light;
+  color: var(--accent-color)-light;
 }
 
 a:hover {
-  color: $highlight;
+  color: var(--highlight);
 }
 
 nav {
-  ul {
+  & ul {
     list-style: none;
     display: flex;
     flex-wrap: wrap;
     margin: 0.2rem 0;
     padding: 0;
 
-    li {
+    & li {
       display: block;
       list-style: none;
       margin: 0.1rem;
       font-size: 0.85rem;
 
-      a {
-        color: $primary;
+      & a {
+        color: var(--primary);
         font-weight: 300;
         margin: 0.5rem;
         text-decoration: none;
         text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.15);
       }
 
-      a:visited {
-        color: $secondary;
+      & a:visited {
+        color: var(--secondary);
       }
 
-      a:hover {
+      & a:hover {
         color: rgb(0, 0, 0);
       }
 
-      ::before {
+      & ::before {
         content: "";
         display: inline-block;
         width: 0.3em;
         height: 0.6em;
         margin-right: 0.25em;
-        background: $accent-color;
+        background: var(--accent-color);
         clip-path: polygon(50% 0, 100% 100%, 0 100%);
       }
     }
@@ -245,7 +250,7 @@ ul li:not(:is(nav li))::before {
   top: 0.6em;
   width: 0.45em;
   height: 0.45em;
-  background: $accent-color;
+  background: var(--accent-color);
   border-radius: 50%;
 }
 
@@ -253,13 +258,15 @@ ul li:not(:is(nav li))::before {
   display: inline-block;
   /* shrink-wrap the background */
   padding: 0.2em 0.6em;
-  color: $paper;
+  color: var(--paper);
   /* text color contrasting the accent */
-  background: linear-gradient(35deg,
-      $accent-color 0%,
-      $accent-color 10%,
-      $paper 80%,
-      $paper 100%);
+  background: linear-gradient(
+    35deg,
+    var(--accent-color) 0%,
+    var(--accent-color) 10%,
+    var(--paper) 80%,
+    var(--paper) 100%
+  );
   font-weight: 600;
   font-size: 0.9em;
   width: 100%;
@@ -301,13 +308,13 @@ div.dress-image {
   margin: 1rem auto;
   max-width: 750px;
 
-  img {
+  & img {
     display: block;
     margin: 0 auto;
     max-width: 100%;
   }
 
-  div.caption {
+  & div.caption {
     font-size: 0.75rem;
     font-style: italic;
     text-align: center;
@@ -322,22 +329,24 @@ div.dress-image {
   display: inline-block;
   content: "";
   position: absolute;
-  background: $accent-color;
-  clip-path: polygon(0% 27%,
-      35% 40%,
-      50% 0%,
-      65% 40%,
-      100% 27%,
-      71% 58%,
-      76% 75%,
-      60% 65%,
-      50% 90%,
-      40% 65%,
-      24% 75%,
-      29% 58%);
+  background: var(--accent-color);
+  clip-path: polygon(
+    0% 27%,
+    35% 40%,
+    50% 0%,
+    65% 40%,
+    100% 27%,
+    71% 58%,
+    76% 75%,
+    60% 65%,
+    50% 90%,
+    40% 65%,
+    24% 75%,
+    29% 58%
+  );
 }
 
-.blog-content>p:first-of-type::first-letter {
+.blog-content > p:first-of-type::first-letter {
   initial-letter: 2;
   margin-right: 0.2rem;
 }
@@ -353,26 +362,26 @@ div.dress-image {
 }
 
 table {
-  border: 1px solid $grey;
+  border: 1px solid var(--grey);
   border-collapse: collapse;
   font-size: 0.75rem;
 
-  tr {
-    border: 1px solid $grey;
+  & tr {
+    border: 1px solid var(--grey);
 
-    td,
+    & td,
     th {
-      border: 1px solid $grey;
+      border: 1px solid var(--grey);
       padding: 0.15rem;
     }
 
-    td {
-      background-color: $paper-dark;
+    & td {
+      background-color: var(--paper-dark);
     }
 
-    th {
-      background-color: $accent-color;
-      color: $paper;
+    & th {
+      background-color: var(--accent-color);
+      color: var(--paper);
     }
   }
 }
