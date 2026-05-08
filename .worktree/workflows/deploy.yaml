@@ -19,7 +19,7 @@ jobs:
         run: zola build
 
       - name: Deploy to Bunny.net Storage
-        uses: ayeressian/bunnycdn-storage-deploy@v2.4.5
+        uses: https://github.com/ayeressian/bunnycdn-storage-deploy@v2.4.5
         with:
           source: ./public
           storageZoneName: ${{ secrets.BUNNY_STORAGE_ZONE_NAME }}
