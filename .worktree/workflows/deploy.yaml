@@ -18,10 +18,15 @@ jobs:
       - name: Build
         run: zola build
 
-      - name: Deploy to Worktree Cloud Sites
-        uses: worktree/deploy-site@v3
+      - name: Deploy to Bunny.net Storage
+        uses: ayeressian/bunnycdn-storage-deploy@v2.4.5
         with:
           source: ./public
-          site_id: 2wDTbdi66nLEbtcovVoRS5
-          public_key: ${{ secrets.WT_CLOUD_PUBLIC_KEY }}
-          secret_key: ${{ secrets.WT_CLOUD_SECRET_KEY }}
+          storageZoneName: ${{ secrets.BUNNY_STORAGE_ZONE_NAME }}
+          storagePassword: ${{ secrets.BUNNY_STORAGE_PASSWORD }}
+          storageEndpoint: storage.bunnycdn.com
+          upload: "true"
+          purgePullZone: "true"
+          pullZoneId: ${{ secrets.BUNNY_PULL_ZONE_ID }}
+          accessKey: ${{ secrets.BUNNY_ACCOUNT_API_KEY }}
+          purgePullZoneDelay: "5"
