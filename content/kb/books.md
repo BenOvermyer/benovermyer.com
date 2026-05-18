@@ -13,6 +13,7 @@ I started doing this in 2019, so previous years are not included.
 2. _This Inevitable Ruin_ by Matt Dinniman
 3. _From the Ruins of Empire_ by Pankaj Mishra
 4. _India: 5,000 Years of History on the Subcontinent_ by Audrey Truschke
+5. _Closer to the Heart_ by Mercedes Lackey
 
 ## 2025
 
