@@ -15,6 +15,12 @@ The chief aim of any web technologist is to make a particular part of the web mo
 
 This work history only includes my professional career and does not include my role at [Silver Gryphon Games](https://silvergryphongames.com), a tabletop game company I co-founded and ran with my friend Kevin until 2023.
 
+### Backend Engineer Intern at Nutraforge
+
+_September 2025 to December 2025_
+
+While studying at Memorial University, I took an internship working as a backend and devops engineer at Nutraforge. The work was mostly automation and monitoring setup, with some backend development on two of the APIs behind the company's mobile app.
+
 ### Senior Platform Engineer at Apiture
 
 _July 2021 to July 2025_
