@@ -14,6 +14,18 @@ If you're going to add salt to the eggs before cooking, do it immediately before
 
 Fill the pot 3/4 full of water, bring to a boil. Add aromatics, salt, and acid. White wine, lemon juice, or orange juice all work. Also add a _ton_ of Old Bay seasoning.
 
+After all the ingredients are cooked, immediately turn off the heat and dump a bunch of ice into the pot. Then let it soak for 20 minutes or so.
+
+## Aromatics and acids
+
+- White wine
+- Lemons, halved
+- Oranges, halved
+- Old Bay seasoning (not optional)
+- Garlic cloves, many
+- Bay leaves
+- Onion wedges
+
 ## Ingredients and their cook times
 
 **Potatoes:** 1/4 to 1/2 lb. per person. 20-25 minutes, depending on size.
@@ -33,6 +45,10 @@ Fill the pot 3/4 full of water, bring to a boil. Add aromatics, salt, and acid. 
 **Mussels:** 3-6 per person. 5 minutes. Wash and de-beard before cooking.
 
 **Shrimp:** 4-6 per person. 3 minutes. The bigger, the better.
+
+**Snow Crab Legs:** 3-4 per person. 3 minutes.
+
+**Scallops:** varies per person. 3 minutes.
 
 # Vegetarian cooking principles
 
