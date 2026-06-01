@@ -8,8 +8,6 @@ This list is books that I want to read. Some are recommendations from others and
 ## Fiction
 
 - Beasts of Extraordinary Circumstance; Ruth Emmie Lang
-- Closer to the Heart; Mercedes Lackey
-- Closer to the Chest; Mercedes Lackey
 - The Hills Have Spies; Mercedes Lackey
 - Eye Spy; Mercedes Lackey
 - Spy, Spy Again; Mercedes Lackey
