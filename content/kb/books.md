@@ -16,6 +16,7 @@ I started doing this in 2019, so previous years are not included.
 5. _Closer to the Heart_ by Mercedes Lackey
 6. _A Parade of Horribles_ by Matt Dinniman
 7. _Closer to the Chest_ by Mercedes Lackey
+8. _The Hills Have Spies_ by Mercedes Lackey
 
 ## 2025
 
