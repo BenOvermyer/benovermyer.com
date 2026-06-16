@@ -2,7 +2,6 @@
 title = "Buddha Bowls"
 [taxonomies]
 meal_types = ["breakfast"]
-ingredients = ["quinoa", "hummus", "lemon juice", "baby kale", "beets", "edamame", "avocado", "sunflower seeds"]
 +++
 
 # Ingredients

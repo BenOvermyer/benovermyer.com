@@ -2,7 +2,6 @@
 title = "Pop's Sausage Gravy"
 [taxonomies]
 meal_types = ["breakfast"]
-ingredients = ["jimmy dean pork sage sausage", "sage", "onion", "butter", "flour", "black pepper", "salt", "red pepper flakes", "chicken base or bullion", "skim milk", "lipton onion soup mix", "bacon"]
 +++
 
 This is my dad's recipe. He makes biscuits and gravy every special occasion.

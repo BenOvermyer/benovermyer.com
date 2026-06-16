@@ -2,7 +2,6 @@
 title = "Bean and Sausage Stew"
 [taxonomies]
 meal_types = ["dinner"]
-ingredients = ["olive oil", "onion", "turkey kielbasa", "garlic cloves", "pinto beans", "white beans", "black beans", "vegetable stock", "dried oregano", "bay leaf", "frank's red hot", "black pepper", "tomato paste"]
 +++
 
 # Ingredients

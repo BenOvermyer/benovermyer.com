@@ -2,7 +2,6 @@
 title = "Hungarian Mushroom Soup"
 [taxonomies]
 meal_types = ["dinner"]
-ingredients = ["salted butter", "onion", "mushrooms", "vegetable stock", "dry white wine", "dill", "thyme", "hungarian paprika", "worcestershire sauce", "salt", "all-purpose flour", "whole milk", "sour cream", "lemon juice", "italian parsley"]
 +++
 
 I made this one lazy Sunday since we had a bunch of dried mushrooms Sarah got for Christmas.

@@ -3,7 +3,6 @@ title = "Harissa"
 description = "A North African condiment and hot sauce"
 [taxonomies]
 meal_types = ["side"]
-ingredients = ["dried chilies", "salt", "garlic", "smoked paprika", "lemon juice", "brown sugar", "coriander seeds", "caraway seeds", "cumin seeds", "tomato paste", "olive oil"]
 +++
 
 # Ingredients

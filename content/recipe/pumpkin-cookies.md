@@ -2,7 +2,6 @@
 title = "Pumpkin Cookies"
 [taxonomies]
 meal_types = ["dessert"]
-ingredients = ["canned pumpkin", "white sugar", "vegetable oil", "egg", "all-purpose flour", "baking powder", "cinnamon", "salt", "baking soda", "milk", "vanilla extract", "semisweet chocolate chips", "chopped walnuts"]
 +++
 
 # Ingredients

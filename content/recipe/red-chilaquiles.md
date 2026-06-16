@@ -2,7 +2,6 @@
 title = "Red Chilaquiles"
 [taxonomies]
 meal_types = ["breakfast"]
-ingredients = []
 +++
 
 # Ingredients

@@ -3,7 +3,6 @@ title = "Rice and Peas"
 description = "A quick dish derived from a Jamaican classic"
 [taxonomies]
 meal_types = ["dinner"]
-ingredients = ["rice", "thyme", "garlic", "scallion", "salt", "pepper", "red kidney beans", "coconut milk", "habanero pepper"]
 +++
 
 A quick dish derived from a Jamaican classic.

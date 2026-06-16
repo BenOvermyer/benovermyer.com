@@ -2,7 +2,6 @@
 title = "Hummus"
 [taxonomies]
 meal_types = ["side"]
-ingredients = ["chickpeas", "olive oil", "baking soda", "cold water", "tahini", "salt", "lemon juice", "ice"]
 +++
 
 This hummus recipe comes from the "Zaatari" cookbook by Karen E. Fisher and the inhabitants of the Zaatari refugee camp in Jordan.

@@ -2,7 +2,6 @@
 title = "Spiced Cider"
 [taxonomies]
 meal_types = ["cocktail"]
-ingredients = ["spiced rum", "apple cider", "angostura bitters", "lemon juice", "ginger ale", "apple slice"]
 +++
 
 # Ingredients

@@ -17,7 +17,6 @@ generate_feeds = true
 taxonomies = [
     {name = "tags", feed = true},
     {name = "meal_types", feed = true},
-    {name = "ingredients", feed = true},
 ]
 
 [markdown.highlighting]

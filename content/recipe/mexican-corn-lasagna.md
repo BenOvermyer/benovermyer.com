@@ -2,7 +2,6 @@
 title = "Mom's Mexican Corn Lasagna"
 [taxonomies]
 meal_types = ["dinner"]
-ingredients = ["ground beef", "corn", "tomato sauce", "picante salsa", "chili powder", "cumin", "cottage cheese", "eggs", "parmesan", "oregano", "garlic salt", "corn tortillas", "cheddar", "cotija"]
 +++
 
 # Ingredients

@@ -2,7 +2,6 @@
 title = "Tofu stir-fry with peanut sauce"
 [taxonomies]
 meal_types = ["dinner"]
-ingredients = ["coconut milk", "peanut butter", "soy sauce", "brown sugar", "lime juice", "Sriracha", "chili powder", "olive oil", "carrots", "tofu", "garlic", "ginger", "baby spinach", "basmati rice"]
 +++
 
 # Ingredients

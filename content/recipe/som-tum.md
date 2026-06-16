@@ -2,7 +2,6 @@
 title = "Som Tum"
 [taxonomies]
 meal_types = ["lunch"]
-ingredients = ["garlic", "thai bird's eye chilies", "dried shrimp", "palm sugar", "roasted peanuts", "green papaya", "cherry tomatoes", "green beans", "lime juice", "fish sauce"]
 +++
 
 # Ingredients

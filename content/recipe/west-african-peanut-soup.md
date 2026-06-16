@@ -2,7 +2,6 @@
 title = "West African Peanut Soup"
 [taxonomies]
 meal_types = ["dinner"]
-ingredients = ["vegetable broth", "red onion", "ginger", "garlic", "salt", "collard greens", "unsalted peanut butter", "tomato paste", "sriracha", "peanuts"]
 +++
 
 # Ingredients

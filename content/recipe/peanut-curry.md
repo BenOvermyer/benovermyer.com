@@ -2,7 +2,6 @@
 title = "Peanut Curry"
 [taxonomies]
 meal_types = ["breakfast"]
-ingredients = ["maesri panang curry paste", "coconut milk", "chicken breast", "green bell pepper", "white onion", "crunchy peanut butter", "crushed peanuts", "olive oil", "ground kaffir lime leaves", "thai chili peppers", "sea salt"]
 +++
 
 # Ingredients

@@ -2,7 +2,6 @@
 title = "Harira soup"
 [taxonomies]
 meal_types = ["lunch", "dinner"]
-ingredients = ["olive oil", "onion", "celery", "carrot", "salt", "garlic", "black pepper", "turmeric", "cumin", "ginger", "cinnamon", "cayenne", "crushed tomatoes", "tomato paste", "cilantro", "green lentils", "red lentils", "chickpeas", "vegetable broth", "angel hair"]
 +++
 
 # Ingredients

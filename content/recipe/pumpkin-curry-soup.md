@@ -2,7 +2,6 @@
 title = "Pumpkin Curry Soup"
 [taxonomies]
 meal_types = ["dinner"]
-ingredients = ["vegetable oil", "onion", "garlic", "minced ginger", "lemongrass powder", "thai red curry paste", "pumpkin pureé", "vegetable broth", "coconut milk", "lime juice"]
 +++
 
 I first made this for an Autumnal Equinox dinner in 2024.

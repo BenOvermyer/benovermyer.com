@@ -2,7 +2,6 @@
 title = "Greek Bean Soup"
 [taxonomies]
 meal_types = ["lunch", "dinner"]
-ingredients = ["cannelini beans", "mirepoix", "garlic", "diced tomatoes", "parsley", "dill", "oregano", "basil", "vegetable stock"]
 +++
 
 This is my variation of a recipe I found online called "Greek Bean Soup" by user sb2boston.

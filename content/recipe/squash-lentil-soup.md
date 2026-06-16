@@ -2,25 +2,6 @@
 title = "Squash Lentil Soup"
 [taxonomies]
 meal_types = ["dinner"]
-ingredients = [
-	"olive oil",
-	"yellow onion",
-	"garlic",
-	"fresh ginger",
-	"sea salt",
-	"ground turmeric",
-	"ground cumin",
-	"ground black pepper",
-	"crushed red pepper flakes",
-	"butternut squash",
-	"brown lentils",
-	"chicken stock",
-	"coconut milk",
-	"lemon",
-	"white vinegar",
-	"granulated sugar",
-	"fresh parsley"
-]
 +++
 
 The author of the original version of this recipe was Julie Andrews. I've made several modifications to it.

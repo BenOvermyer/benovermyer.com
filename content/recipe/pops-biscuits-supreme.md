@@ -2,7 +2,6 @@
 title = "Pop's Biscuits Supreme"
 [taxonomies]
 meal_types = ["breakfast"]
-ingredients = ["flour", "salt", "baking powder", "cream of tartar", "sugar", "shortening", "milk"]
 +++
 
 These are the biscuits my dad makes for his biscuits and gravy.

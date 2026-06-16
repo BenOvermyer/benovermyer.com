@@ -2,7 +2,6 @@
 title = "Coconut Lentil Curry"
 [taxonomies]
 meal_types = ["dinner"]
-ingredients = ["olive oil", "garlic", "ginger", "onion", "curry powder", "brown lentils", "vegetable broth", "coconut milk", "spinach", "jasmine rice", "cilantro"]
 +++
 
 We found the original version of this recipe on a website called "Budget Bytes." Below

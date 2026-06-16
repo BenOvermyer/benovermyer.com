@@ -2,7 +2,6 @@
 title = "Moroccan Cauliflower"
 [taxonomies]
 meal_types = ["dinner"]
-ingredients = []
 +++
 
 ## Ingredients

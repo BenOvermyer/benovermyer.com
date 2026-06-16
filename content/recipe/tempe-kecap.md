@@ -2,7 +2,6 @@
 title = "Tempe Kecap"
 [taxonomies]
 meal_types = ["dinner"]
-ingredients = ["tempeh", "high heat oil", "shallots", "garlic", "fresno chile peppers", "habanero peppers", "lemongrass", "kaffir lime", "bay leaf", "bell peppers", "peanuts", "kecap manis", "palm sugar", "soy sauce", "lime juice", "rice"]
 +++
 
 We tried this Indonesian dish on a vegetarian week. With a few tweaks
