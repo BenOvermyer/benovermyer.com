@@ -8,9 +8,6 @@ This list is books that I want to read. Some are recommendations from others and
 ## Fiction
 
 - Beasts of Extraordinary Circumstance; Ruth Emmie Lang
-- The Hills Have Spies; Mercedes Lackey
-- Eye Spy; Mercedes Lackey
-- Spy, Spy Again; Mercedes Lackey
 - Gryphon in Light; Mercedes Lackey
 - Gryphon's Valor; Mercedes Lackey
 - Beyond; Mercedes Lackey
