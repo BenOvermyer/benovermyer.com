@@ -17,6 +17,8 @@ I started doing this in 2019, so previous years are not included.
 6. _A Parade of Horribles_ by Matt Dinniman
 7. _Closer to the Chest_ by Mercedes Lackey
 8. _The Hills Have Spies_ by Mercedes Lackey
+9. _Eye Spy_ by Mercedes Lackey
+10. _Spy, Spy Again_ by Mercedes Lackey
 
 ## 2025
 
