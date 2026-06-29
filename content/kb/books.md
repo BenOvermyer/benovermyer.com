@@ -19,6 +19,7 @@ I started doing this in 2019, so previous years are not included.
 8. _The Hills Have Spies_ by Mercedes Lackey
 9. _Eye Spy_ by Mercedes Lackey
 10. _Spy, Spy Again_ by Mercedes Lackey
+11. _Take a Thief_ by Mercedes Lackey
 
 ## 2025
 
