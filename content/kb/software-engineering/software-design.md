@@ -32,6 +32,8 @@ These are nine principles that are meant to guide object-oriented software desig
 
 **Polymorphism:** Responsibility for defining the variation of behavior based on type should be given to the class for which the variation happens.
 
+**Protected Variations:** Identify points of instability or variation in the system and wrap them with interfaces or abstractions. Use polymorphism to create implementations of those interfaces/abstractions.
+
 ### Tools and Links
 
 - [Software Design Pattern (Wikipedia)](https://en.wikipedia.org/wiki/Software_design_pattern)
