@@ -28,6 +28,14 @@ html {
   margin-inline: auto;
 }
 
+.content-container {
+  container: content / inline-size;
+}
+
+.nav-container {
+  container: nav / inline-size;
+}
+
 div.banner {
   place-content: center;
   position: absolute;
@@ -46,7 +54,7 @@ div.banner {
     50%/80px 100%;
 }
 
-@media (max-width: 600px) {
+@container content (max-width: 600px) {
   html {
     font-size: 6vw;
   }
