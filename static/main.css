@@ -22,7 +22,7 @@
 html {
   background-color: var(--paper);
   font-family: "griffos", serif;
-  font-size: 1.5vw;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
   max-width: 70ch;
   padding: unquote("calc(1vmin + .5rem)");
   margin-inline: auto;
@@ -56,11 +56,31 @@ div.banner {
 
 @container content (max-width: 600px) {
   html {
-    font-size: 6vw;
+    font-size: clamp(0.95rem, 3.5vw, 1.1rem);
   }
 
   div.banner {
-    height: 25vh;
+    height: 8vh;
+  }
+
+  nav ul {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  nav ul::-webkit-scrollbar {
+    display: none;
+  }
+
+  nav ul li a {
+    display: inline-block;
+    min-height: 44px;
+    min-width: 44px;
+    line-height: 44px;
+    padding: 0 0.5rem;
+    white-space: nowrap;
   }
 }
 
