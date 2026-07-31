@@ -1,0 +1,22 @@
+{% macro page_title(title) %}
+<h1 class="page-title">
+	{{ title }}
+    <span class="spot-leaf" aria-hidden="true"></span>
+</h1>
+{% endmacro %}
+
+{% macro blog_post_list(pages) %}
+<ul>
+	{% for page in pages %}
+	<li>{{ page.date|date(format="%B %e, %Y") }} - <a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
+	{% endfor %}
+</ul>
+{% endmacro %}
+
+{% macro page_list(pages) %}
+<ul>
+	{% for page in pages %}
+	<li><a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
+	{% endfor %}
+</ul>
+{% endmacro %}

@@ -1,13 +1,11 @@
 {% extends "base.html" %}
+{% import "macros.html" as macros %}
 
 {% block socialmediatitle %}{{ taxonomy.name | replace(from="_", to=" ") | title }}{% endblock %}
 {% block title %}{{ taxonomy.name | replace(from="_", to=" ") | title }}{% endblock %}
 
 {% block content %}
-<h1 class="page-title">
-	{{ taxonomy.name | replace(from="_", to=" ") | title }}
-    <span class="spot-leaf" aria-hidden="true"></span>
-</h1>
+{{ macros::page_title(title=taxonomy.name | replace(from="_", to=" ") | title) }}
 
 <ul>
 	{% for term in terms %}

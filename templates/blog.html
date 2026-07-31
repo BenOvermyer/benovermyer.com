@@ -1,19 +1,13 @@
 {% extends "base.html" %}
+{% import "macros.html" as macros %}
 
 {% block socialmediatitle %}{{ section.title }}{% endblock %}
 {% block title %}{{ section.title }}{% endblock %}
 
 {% block content %}
-<h1 class="page-title">
-	{{ section.title }}
-    <span class="spot-leaf" aria-hidden="true"></span>
-</h1>
+{{ macros::page_title(title=section.title) }}
 
 <p>This is my blog. I don't write about anything in particular; just what takes my fancy at the moment.</p>
 
-<ul>
-	{% for page in section.pages %}
-	<li>{{ page.date|date(format="%B %e, %Y") }} - <a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
-	{% endfor %}
-</ul>
+{{ macros::blog_post_list(pages=section.pages) }}
 {% endblock content %}

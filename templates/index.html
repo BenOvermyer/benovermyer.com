@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% import "macros.html" as macros %}
 
 {% block socialmediatitle %}Ben Overmyer, the Coder{% endblock %}
 {% block title %}Ben Overmyer, the Coder{% endblock %}
@@ -49,11 +50,7 @@
     | slice(end=5)
 %}
 
-<ul>
-{% for post in blog_posts %}
-    <li>{{ post.date | date(format="%B %e, %Y") }}: <a href="{{ post.permalink }}">{{ post.title }}</a></li>
-{% endfor %}
-</ul>
+{{ macros::blog_post_list(pages=blog_posts) }}
 
 <h2>Selected Blog Posts</h2>
 
