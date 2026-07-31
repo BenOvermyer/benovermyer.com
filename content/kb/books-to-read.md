@@ -28,6 +28,7 @@ This list is books that I want to read. Some are recommendations from others and
 - Tehanu; Ursula K. Le Guin
 - The Other Wind; Ursula K. Le Guin
 - The Daughter of Odren; Ursula K. Le Guin
+- Molly Fyde and the Parsona Rescue; Hugh Howey
 
 ## Nonfiction
 
