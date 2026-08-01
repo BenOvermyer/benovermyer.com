@@ -1,21 +1,23 @@
 {% extends "base.html" %}
 {% import "macros.html" as macros %}
 
-{% block socialmediatitle %}Ben Overmyer, the Coder{% endblock %}
-{% block title %}Ben Overmyer, the Coder{% endblock %}
+{% block socialmediatitle %}Ben Overmyer, Human{% endblock %}
+{% block title %}Ben Overmyer, Human{% endblock %}
+
+{% block hero %}
+<header class="hero">
+    <h1>Ben Overmyer</h1>
+	<p class="subtitle">Software Developer, Artist, Gamer, Tinkerer, Wrangler of Cats</p>
+</header>
+{% endblock %}
 
 {% block content %}
 
-<header>
-    <h1>Ben Overmyer</h1>
-	<p class="subtitle">Coder, Artist, Cat Dad, Gamer</p>
-
-    <picture>
-        <source srcset="https://files.benovermyer.com/images/2025-07-19-me.webp" type="image/webp">
-        <source srcset="https://files.benovermyer.com/images/2025-07-19-me.jpg" type="image/jpeg">
-        <img src="https://files.benovermyer.com/images/2025-07-19-me.jpg" alt="Photo of Ben" width="512" height="512" class="photo" />
-    </picture>
-</header>
+<picture>
+    <source srcset="https://files.benovermyer.com/images/2025-07-19-me.webp" type="image/webp">
+    <source srcset="https://files.benovermyer.com/images/2025-07-19-me.jpg" type="image/jpeg">
+    <img src="https://files.benovermyer.com/images/2025-07-19-me.jpg" alt="Photo of Ben" width="512" height="512" class="photo" />
+</picture>
 
 <p>
 	Hi, I'm Ben. I make things. Often for the web, but not always.

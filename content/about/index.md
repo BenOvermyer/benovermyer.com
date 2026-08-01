@@ -1,5 +1,5 @@
 +++
-title = "About"
+title = "About Me"
 description = "About Ben Overmyer"
 +++
 
@@ -21,7 +21,7 @@ I've travelled the world, lived abroad, and usually only ever lived in one place
 
 My particular focus in the professional world is automation, observability, and systems architecture. Complex systems and their interactions are amazing things.
 
-I started my professional career as a developer, not a system administrator. Now I'm an engineer specializing in platforms. I love driving innovation, understanding of systems, and reliability. It's a fascinating domain.
+I started my professional career as a developer, not a system administrator. Now I'm an engineer specializing in entire platforms. I love driving innovation, understanding of systems, and reliability. It's a fascinating domain.
 
 ## Personal Specifics
 

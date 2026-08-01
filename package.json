@@ -1,12 +1,15 @@
 {
     "license": "CC-BY-SA",
     "scripts": {
-        "build": "cp node_modules/katex/dist/katex.min.* static/js/"
+        "build": "cp node_modules/katex/dist/katex.min.* static/js/",
+        "test": "playwright test",
+        "test:update": "playwright test --update-snapshots"
     },
     "dependencies": {
         "katex": "^0.16.21"
     },
     "devDependencies": {
-        "@biomejs/biome": "^1.9.4"
+        "@biomejs/biome": "^1.9.4",
+        "@playwright/test": "^1.57.0"
     }
 }

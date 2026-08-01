@@ -1,8 +1,10 @@
 {% macro page_title(title) %}
-<h1 class="page-title">
-	{{ title }}
-    <span class="spot-leaf" aria-hidden="true"></span>
-</h1>
+{% set chars = title | split(pat="") %}
+<div class="page-title">
+	<h1>
+		<span class="initial-cap">{{ chars[1] | upper }}</span><span class="title-text">{{ chars | slice(start=2) | join(sep="") }}</span>
+	</h1>
+</div>
 {% endmacro %}
 
 {% macro blog_post_list(pages) %}

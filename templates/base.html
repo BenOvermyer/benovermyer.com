@@ -69,21 +69,24 @@
 
     <body>
         <div class="banner"></div>
-        <div class="nav-container">
-            <nav>
-                <ul>
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/about">About</a></li>
-                    <li><a href="/blog">Blog</a></li>
-                    <li><a href="/recipe">Recipes</a></li>
-                    <li><a href="/resume">Resumé</a></li>
-                    <li><a href="/work">Works</a></li>
-                    <li><a href="/kb">KB</a></li>
-                    <li><a href="/links">Links</a></li>
-                </ul>
-            </nav>
+        {% block hero %}{% endblock %}
+        <div class="layout-wrapper">
+            <div class="nav-container">
+                <nav>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/blog">The Blog</a></li>
+                        <li><a href="/recipe">Recipes</a></li>
+                        <li><a href="/resume">Resumé</a></li>
+                        <li><a href="/work">My Works</a></li>
+                        <li><a href="/kb">Knowledge Base</a></li>
+                        <li><a href="/links">Links</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <section class="content-container">{% block content %} {% endblock %}</section>
         </div>
-        <section class="content-container">{% block content %} {% endblock %}</section>
         <footer>
             <p>
                 This site is made with

@@ -3,3 +3,6 @@ node_modules
 .DS_Store
 public
 .venv
+tests/visual.spec.ts-snapshots
+test-results
+playwright-report

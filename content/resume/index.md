@@ -9,11 +9,17 @@ The chief aim of any web technologist is to make a particular part of the web mo
 
 **Preferred Programming Languages:** TypeScript, Python, Go, PHP
 
-**Ancillary Skills:** Team leadership, mentoring, architectural design, tailoring communication of important information to different audiences
+**Ancillary Skills:** Team leadership, mentoring, architectural design, tailoring communication of important information to different audiences, getting LLMs to do my bidding
 
 ## Work History
 
-This work history only includes my professional career and does not include my role at [Silver Gryphon Games](https://silvergryphongames.com), a tabletop game company I co-founded and ran with my friend Kevin until 2023.
+This work history only includes my professional career and does not include my role at Silver Gryphon Games, a now-defunct tabletop game company I co-founded and ran with my friend Kevin until 2023.
+
+### Full-Stack Engineering Intern at RespAI
+
+_June 2026 to present_
+
+I am currently an intern at RespAI, working on a way to keep firefighters from dying of cancer using sensors and AI. Most of my day-to-day is planning, verification, and design. Claude does most of the coding, and I make sure what it produces is correct and meets the requirements of the project.
 
 ### Backend Engineer Intern at Nutraforge
 
