@@ -50,6 +50,18 @@ After all the ingredients are cooked, immediately turn off the heat and dump a b
 
 **Scallops:** varies per person. 3 minutes.
 
+# Making Chili
+
+Use fresh spices, and bloom them by adding them to the oil or rendered fat early on, after the meat but before all the other ingredients.
+
+Render and brown the meat slowly. Take your time with this step. The longer it takes, the better the flavor will be.
+
+If you use dried beans instead of canned, it will have a better texture. Soak the beans overnight the day before cooking, and pre-cook them before you add them to the chili.
+
+Use more than one kind of meat. Use chuck roast or another roast for the main protein, and add chorizo or bacon as a secondary protein.
+
+A sweet component like diced carrots can broaden the flavor.
+
 # Vegetarian cooking principles
 
 These are some principles of cooking vegetarian food. Since switching to the Mediterranean diet in an effort to be healthier, this has become very important to me.
