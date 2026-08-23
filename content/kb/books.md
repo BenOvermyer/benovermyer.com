@@ -22,6 +22,8 @@ I started doing this in 2019, so previous years are not included.
 11. _Take a Thief_ by Mercedes Lackey
 12. _The Wizard of Earthsea_ by Ursula K. Le Guin
 13. _The Last Colony_ by John Scalzi
+14. _The Human Division_ by John Scalzi
+15. _Monk and Robot_ by Becky Chambers
 
 ## 2025
 
