@@ -6,3 +6,4 @@ public
 tests/visual.spec.ts-snapshots
 test-results
 playwright-report
+.claude/worktrees
