@@ -15,8 +15,8 @@ build_search_index = false
 generate_feeds = true
 
 taxonomies = [
-    {name = "tags", feed = true},
-    {name = "meal_types", feed = true},
+    {name = "tags"},
+    {name = "mealtypes"},
 ]
 
 [markdown.highlighting]

@@ -16,7 +16,7 @@ In March, one of them accepted my application: [Memorial University of Newfoundl
 
 It was around this time that I completed the most complex painting I've ever done. It was a painting of my sister's eleven cats, and originally meant as a Christmas gift. Still, a nice achievement, and she ended up loving it.
 
-{{ dress_image(path="blog/2025/12/2025-year-in-review/tashas-cats-2025.jpg", alt="A painting of eleven cats", caption="The painting of Tasha's cats") }}
+{{<dress_image path="blog/2025/12/2025-year-in-review/tashas-cats-2025.jpg" alt="A painting of eleven cats" caption="The painting of Tasha's cats" />}}
 
 For the next few months, we watched as Trump ran roughshod over all the rules and rights that normally guide the government and began systematically destroying the United States. Then it came time to give notice at our jobs and prepare for the two-week drive it would take to get to our new home in St. John's, Newfoundland.
 
@@ -24,7 +24,7 @@ For the next few months, we watched as Trump ran roughshod over all the rules an
 
 That drive took us to some amazing places with great views. Under other circumstances, it would have been a wonderful experience. However, I had our two cats and a ton of possessions crammed into my Kia Seltos, and the cats _hated_ that drive. I will never put them through that again.
 
-{{ dress_image(path="blog/2025/12/2025-year-in-review/cats-before-trip-2025.jpg", alt="A photo of our cats", caption="Mojave and Kalahari a few days before we took the trip")}}
+{{<dress_image path="blog/2025/12/2025-year-in-review/cats-before-trip-2025.jpg" alt="A photo of our cats" caption="Mojave and Kalahari a few days before we took the trip" />}}
 
 Still, we got to our destination safely, with everyone and everything intact. We moved into our new place in mid August. The UHaul U-Box arrived more or less on time, and we got everything that we'd brought with us sorted out. The majority of our stuff is still back in Wilmington, North Carolina, though, in a big storage unit. We can't bring all that up until we get permanent resident status. That won't happen until after I've graduated and we've both spent a year living and working here.
 
@@ -46,7 +46,7 @@ Alcohol... well, quitting alcohol didn't happen. While I didn't drink as much th
 
 The daily walking habit never formed. However, I did start walking more in St. John's compared to Wilmington, since there are a number of [amazing trails](https://www.alltrails.com/trail/canada/newfoundland-and-labrador/quidi-vidi-lake-loop) here that are really close to our house. It should be easy to establish a walking habit going forward. I can even walk to campus in about an hour and fifteen minutes, which is ambitious but doable.
 
-{{ dress_image(path="blog/2025/12/2025-year-in-review/newfoundland-trail-2025.jpg", alt="Photo of one of the trails near our house", caption="One of the trails near our house")}}
+{{<dress_image path="blog/2025/12/2025-year-in-review/newfoundland-trail-2025.jpg" alt="Photo of one of the trails near our house" caption="One of the trails near our house" />}}
 
 ## Books read
 

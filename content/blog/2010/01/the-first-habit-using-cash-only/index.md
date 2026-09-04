@@ -3,7 +3,7 @@ title = "The First Habit: Using Cash Only"
 date = 2010-01-01
 +++
 
-{{ dress_image(path="blog/2010/01/the-first-habit-using-cash-only/gianttwenty.jpg", alt="A close up of a twenty-dollar bill")}}
+{{<dress_image path="blog/2010/01/the-first-habit-using-cash-only/gianttwenty.jpg" alt="A close up of a twenty-dollar bill" />}}
 
 The idea of this period’s habit is to move away from using credit cards or debit cards and use cash almost exclusively. The reason behind it is because I tend to spend money very freely and very rapidly. While I usually take care of bills before spending money on frivolous things, I also fall victim to impulse buys on a frequent basis.
 

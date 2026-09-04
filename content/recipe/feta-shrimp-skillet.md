@@ -1,7 +1,7 @@
 +++
 title = "Feta Shrimp Skillet"
 [taxonomies]
-meal_types = ["lunch", "dinner"]
+mealtypes = ["lunch", "dinner"]
 +++
 
 # Ingredients

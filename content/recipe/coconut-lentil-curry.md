@@ -1,7 +1,7 @@
 +++
 title = "Coconut Lentil Curry"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 We found the original version of this recipe on a website called "Budget Bytes." Below

@@ -26,11 +26,11 @@ I rewrote the treasure generator first. I assumed it relied on the fewest depend
 
 The next part of the rewrite was the encounter generator. At time of writing, I'm still working on the side effects of rewriting this subsystem. I rebuilt all of the underlying mob system. This includes the [characters library](https://codeberg.org/ironarachne/ironarachne/src/branch/main/src/lib/characters), which is used by a ton of other things. The [religion generator](https://ironarachne.com/fantasy/religion), for example, relies on the characters library. So does the family generator. I've already rewritten the family generator and I'm working on the religion generator. I'm trying to limit myself to just making it work with the new system instead of adding features, but the new family generator includes a family tree image. I couldn't help it.
 
-{{ dress_image(path="blog/2026/02/iron-arachnes-eighth-anniversary/family-tree.png", alt="An image of a fictional family tree", caption="The family tree images are pretty basic so far") }}
+{{<dress_image path="blog/2026/02/iron-arachnes-eighth-anniversary/family-tree.png" alt="An image of a fictional family tree" caption="The family tree images are pretty basic so far" />}}
 
 Also, I didn't need to do this, but I added a little bit of new functionality to the heraldry generator, along with many new charges. These new charges are AI-generated placeholders until I can find a real human artist to recreate them.
 
-{{ dress_image(path="blog/2026/02/iron-arachnes-eighth-anniversary/paly-vert-and-gules-a-housecat-regardant-or.png", alt="A heraldic device displaying a yellow housecat on a green and red striped shield", caption="One of the new charges, a housecat") }}
+{{<dress_image path="blog/2026/02/iron-arachnes-eighth-anniversary/paly-vert-and-gules-a-housecat-regardant-or.png" alt="A heraldic device displaying a yellow housecat on a green and red striped shield" caption="One of the new charges, a housecat" />}}
 
 Once I finish fixing the side effects of rewriting the characters library, I'll finish the encounter generator. I built a new combat and magic system unique to Iron Arachne and added a translation library for turning those stats into Dungeons & Dragons stats. This is an experiment that may lead to more generators in the future.
 

@@ -1,9 +1,8 @@
 {% extends "index.html" %}
-{% import "macros.html" as macros %}
 
 {% block content %}
 {% set nice_name = term.name | replace(from="_", to=" ") | title %}
 {% set page_title = "Pages for " ~ nice_name %}
-{{ macros::page_title(title=page_title) }}
-{{ macros::page_list(pages=term.pages) }}
+{{<page_title title={page_title} />}}
+{{<page_list pages={term.pages} />}}
 {% endblock content %}

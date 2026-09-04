@@ -1,7 +1,7 @@
 +++
 title = "Pumpkin Cookies"
 [taxonomies]
-meal_types = ["dessert"]
+mealtypes = ["dessert"]
 +++
 
 # Ingredients

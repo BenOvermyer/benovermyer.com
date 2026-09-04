@@ -1,7 +1,7 @@
 +++
 title = "Black Bean Corn Chili"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 This is my sister's transcription of a recipe for a chili that was served at my parents' restaurant Scotto's

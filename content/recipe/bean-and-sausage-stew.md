@@ -1,7 +1,7 @@
 +++
 title = "Bean and Sausage Stew"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 # Ingredients

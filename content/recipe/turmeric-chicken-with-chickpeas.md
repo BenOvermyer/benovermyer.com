@@ -1,7 +1,7 @@
 +++
 title = "Turmeric Chicken with Chickpeas"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 This was taken from [Food52](https://food52.com/recipes/83166-turmeric-chicken-recipe-with-crispy-chickpeas), with some modifications.
 

@@ -1,7 +1,7 @@
 +++
 title = "Som Tum"
 [taxonomies]
-meal_types = ["lunch"]
+mealtypes = ["lunch"]
 +++
 
 # Ingredients

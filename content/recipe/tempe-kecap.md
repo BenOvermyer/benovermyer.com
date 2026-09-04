@@ -1,7 +1,7 @@
 +++
 title = "Tempe Kecap"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 We tried this Indonesian dish on a vegetarian week. With a few tweaks

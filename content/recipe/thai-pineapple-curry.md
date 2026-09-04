@@ -1,7 +1,7 @@
 +++
 title = "Thai Pineapple Curry"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 This would probably be better with shrimp.
 

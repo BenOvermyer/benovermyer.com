@@ -3,7 +3,7 @@ title = "Eiridia, My Fantasy Setting"
 date = 2011-06-25
 +++
 
-{{ dress_image(path="blog/2011/06/eiridia-my-fantasy-setting/eiridia-cover.jpg", alt="The black-and-white lineart by Aaron Nakahara for Eiridia's cover, depicting a hero with a magic sword fighting a four-armed monster") }}
+{{<dress_image path="blog/2011/06/eiridia-my-fantasy-setting/eiridia-cover.jpg" alt="The black-and-white lineart by Aaron Nakahara for Eiridia's cover, depicting a hero with a magic sword fighting a four-armed monster" />}}
 
 Just over eleven years ago, I began the setting that will see publication next year. It has evolved and gone through dozens of sweeping changes. The result is something that generates excitement when I talk about it with others, and that makes me really happy. There is no greater joy for a writer than to see his works enjoyed by others.
 

@@ -1,7 +1,7 @@
 +++
 title = "Cornbread"
 [taxonomies]
-meal_types = ["breakfast", "lunch", "dinner"]
+mealtypes = ["breakfast", "lunch", "dinner"]
 +++
 
 # Ingredients

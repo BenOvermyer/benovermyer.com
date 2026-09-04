@@ -2,7 +2,7 @@
 title = "Shakshuka"
 description = "A traditional Middle Eastern dish"
 [taxonomies]
-meal_types = ["breakfast"]
+mealtypes = ["breakfast"]
 +++
 
 This is a traditional Middle Eastern/North African dish. Sometimes I make it for breakfast.

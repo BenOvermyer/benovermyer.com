@@ -1,7 +1,7 @@
 +++
 title = "Eggnog"
 [taxonomies]
-meal_types = ["cocktail"]
+mealtypes = ["cocktail"]
 +++
 
 # Ingredients

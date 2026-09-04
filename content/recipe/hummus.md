@@ -1,7 +1,7 @@
 +++
 title = "Hummus"
 [taxonomies]
-meal_types = ["side"]
+mealtypes = ["side"]
 +++
 
 This hummus recipe comes from the "Zaatari" cookbook by Karen E. Fisher and the inhabitants of the Zaatari refugee camp in Jordan.

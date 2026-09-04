@@ -1,7 +1,7 @@
 +++
 title = "Buddha Bowls"
 [taxonomies]
-meal_types = ["breakfast"]
+mealtypes = ["breakfast"]
 +++
 
 # Ingredients

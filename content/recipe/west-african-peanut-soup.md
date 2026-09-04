@@ -1,7 +1,7 @@
 +++
 title = "West African Peanut Soup"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 # Ingredients

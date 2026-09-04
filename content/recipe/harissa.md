@@ -2,7 +2,7 @@
 title = "Harissa"
 description = "A North African condiment and hot sauce"
 [taxonomies]
-meal_types = ["side"]
+mealtypes = ["side"]
 +++
 
 # Ingredients

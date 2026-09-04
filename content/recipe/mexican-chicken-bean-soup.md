@@ -1,7 +1,7 @@
 +++
 title = "Mexican-inspired chicken and bean soup"
 [taxonomies]
-meal_types = ["lunch", "dinner"]
+mealtypes = ["lunch", "dinner"]
 +++
 
 The original version of this was too thick. I thinned it out with more chicken broth.

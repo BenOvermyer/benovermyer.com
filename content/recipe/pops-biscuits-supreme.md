@@ -1,7 +1,7 @@
 +++
 title = "Pop's Biscuits Supreme"
 [taxonomies]
-meal_types = ["breakfast"]
+mealtypes = ["breakfast"]
 +++
 
 These are the biscuits my dad makes for his biscuits and gravy.

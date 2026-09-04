@@ -1,0 +1,4 @@
+{% component resize_image(path: string, alt: string = "") %}
+{% set image = resize_image(path=path, width=750, op="fit_width") %}
+<img src="{{ image.url }}" {% if alt %}alt="{{ alt }}"{% endif %} class="photo" />
+{% endcomponent resize_image %}

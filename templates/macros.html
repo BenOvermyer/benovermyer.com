@@ -1,24 +1,24 @@
-{% macro page_title(title) %}
+{% component page_title(title: string) %}
 {% set chars = title | split(pat="") %}
 <div class="page-title">
 	<h1>
-		<span class="initial-cap">{{ chars[1] | upper }}</span><span class="title-text">{{ chars | slice(start=2) | join(sep="") }}</span>
+		<span class="initial-cap">{{ chars[1] | upper }}</span><span class="title-text">{{ chars[2:] | join(sep="") }}</span>
 	</h1>
 </div>
-{% endmacro %}
+{% endcomponent page_title %}
 
-{% macro blog_post_list(pages) %}
+{% component blog_post_list(pages) %}
 <ul>
 	{% for page in pages %}
 	<li>{{ page.date|date(format="%B %e, %Y") }} - <a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
 	{% endfor %}
 </ul>
-{% endmacro %}
+{% endcomponent blog_post_list %}
 
-{% macro page_list(pages) %}
+{% component page_list(pages) %}
 <ul>
 	{% for page in pages %}
 	<li><a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
 	{% endfor %}
 </ul>
-{% endmacro %}
+{% endcomponent page_list %}

@@ -1,7 +1,7 @@
 +++
 title = "Cauliflower and Chickpea Curry"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 # Ingredients

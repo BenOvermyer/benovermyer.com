@@ -10,9 +10,9 @@ jobs:
       - name: Check out repository code
         uses: actions/checkout@v4
 
-      - uses: https://github.com/taiki-e/install-action@v2.75.23
+      - uses: https://github.com/taiki-e/install-action@v2.87.4
         with:
-          tool: zola@0.22.0
+          tool: zola@0.23.4
           checksum: true
 
       - name: Build

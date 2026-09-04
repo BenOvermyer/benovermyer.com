@@ -1,7 +1,7 @@
 +++
 title = "Black Bean Burritos with Avocado Mango Salsa"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 # Ingredients

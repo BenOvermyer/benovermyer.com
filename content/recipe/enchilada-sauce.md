@@ -2,7 +2,7 @@
 title = "Enchilada sauce"
 description = "A basic enchilada sauce"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 ## Ingredients

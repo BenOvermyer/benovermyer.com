@@ -4,7 +4,7 @@ date = 2013-08-03
 description = 'My thoughts on the reveal of EverQuest Next'
 +++
 
-{{ resize_image(path='blog/2013/08/everquest-next-revealed/EQN_logo_color1.jpg') }}
+{{<resize_image path='blog/2013/08/everquest-next-revealed/EQN_logo_color1.jpg' />}}
 
 I'm writing this just a couple minutes after watching the EverQuest Next reveal video on Twitch. I couldn't watch it live yesterday, but it was totally worth the wait. For an hour and a half, I was on the edge of my chair. The introduction was a beautiful piece of sand performance art, which I otherwise won't talk about. The rest of the video was an introduction into what will probably be the single most revolutionary MMORPG to come out since 2003.
 
@@ -14,7 +14,7 @@ All of the races have been redone, and we were treated to concept art for severa
 
 The art style for characters is exaggerated, even slightly cartoony. I'm really OK with that, especially since they're building SOEmote into the game from the beginning. It's easy to see the expressions of the players themselves on their characters, and that's marvelous for a roleplayer, but also for immersion and socializing in general.
 
-{{ resize_image(path='blog/2013/08/everquest-next-revealed/everquestnext_07.jpg') }}
+{{<resize_image path='blog/2013/08/everquest-next-revealed/everquestnext_07.jpg' />}}
 
 Movement is fantastic. Characters slide, leap, vault, grab, and otherwise interact with the terrain in a very natural way. With EQN's “active movement system,” players are free to really enjoy moving around in the world. There are items and spells that allow additional ways to move, like the Boots of the Zephyr in the video that allowed the players to float gently downward. Brilliant stuff.
 

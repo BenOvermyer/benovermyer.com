@@ -1,11 +1,10 @@
 {% extends "base.html" %}
-{% import "macros.html" as macros %}
 
 {% block socialmediatitle %}{{ page.title }} by Ben Overmyer{% endblock %}
 {% block title %}{{ page.title }} by Ben Overmyer{% endblock %}
 
 {% block content %}
-{{ macros::page_title(title=page.title) }}
+{{<page_title title={page.title} />}}
 <p class="blog-date">{{ page.date|date(format="%B %e, %Y") }}</p>
 <div class="blog-content">
 {{ page.content | safe }}

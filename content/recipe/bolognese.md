@@ -1,7 +1,7 @@
 +++
 title = "Bolognese sauce"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 # Ingredients

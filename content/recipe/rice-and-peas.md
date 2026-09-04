@@ -2,7 +2,7 @@
 title = "Rice and Peas"
 description = "A quick dish derived from a Jamaican classic"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 A quick dish derived from a Jamaican classic.

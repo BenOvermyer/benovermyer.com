@@ -1,15 +1,14 @@
 {% extends "base.html" %}
-{% import "macros.html" as macros %}
 
 {% block socialmediatitle %}{{ section.title }}{% endblock %}
 {% block title %}{{ section.title }}{% endblock %}
 
 {% block content %}
-{{ macros::page_title(title=section.title) }}
+{{<page_title title={section.title} />}}
 
 <p>{{ section.description }}</p>
 
 <h2>Pages in this section</h2>
 
-{{ macros::page_list(pages=section.pages|sort(attribute="title")) }}
+{{<page_list pages={section.pages | sort(attribute="title")} />}}
 {% endblock content %}

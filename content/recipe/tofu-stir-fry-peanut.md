@@ -1,7 +1,7 @@
 +++
 title = "Tofu stir-fry with peanut sauce"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 # Ingredients

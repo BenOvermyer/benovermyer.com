@@ -1,5 +1,5 @@
 +++
-title = "Heraldry"
+title = "General Heraldry Notes"
 description = "Notes on heraldry"
 +++
 

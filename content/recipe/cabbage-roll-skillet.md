@@ -2,7 +2,7 @@
 title = "Cabbage roll skillet"
 description = "A variation on cabbage rolls, in skillet form!"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 ## Ingredients

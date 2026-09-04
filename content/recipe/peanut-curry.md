@@ -1,7 +1,7 @@
 +++
 title = "Peanut Curry"
 [taxonomies]
-meal_types = ["breakfast"]
+mealtypes = ["breakfast"]
 +++
 
 # Ingredients

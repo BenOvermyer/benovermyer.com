@@ -3,7 +3,7 @@ title = 'Why I left Guild Wars 2 for EverQuest 2'
 date = 2012-11-18
 +++
 
-{{ resize_image(path='blog/2012/11/why-i-left-guild-wars-2-for-everquest-2/himbri-2012-11-18.jpg') }}
+{{<resize_image path='blog/2012/11/why-i-left-guild-wars-2-for-everquest-2/himbri-2012-11-18.jpg' />}}
 
 Last week, I left the Guild Wars 2 guild that I'd been in since before launch. There are a number of reasons why, but the primary catalyst was that I just wasn't playing as often as I used to, or engaging in the community as much as I had been. Prior to release, I was very active on the guild forums, wrote a couple blog posts for the guild's blog, and was generally very excited for the launch of the game we were so highly anticipating. After release, that level of excitement stayed steady for a little while, then began a slow but steady decline. The “new car smell” had left Guild Wars 2 for me, and while it was still fun, I wasn't as dedicated to it as I had been. My guild found my level of inactivity unacceptable, and I decided to leave rather than attempt to force myself to spend time in an area I no longer had interest in. As a result, I found myself once again drifting between MMOs. I played Planetside 2's beta for a bit, Wizardry Online's beta, DC Universe Online, Star Trek Online, and finally, Everquest 2. It was Everquest 2 that finally brought me back into the fold as a regular player, and the bugs in Guild Wars 2's Lost Coast event that put the final nail in that game's coffin for me.
 

@@ -8,7 +8,7 @@ Today is the last day of March and the last day I'll be writing about the MMORPG
 
 This post is a retrospective and has little to do with tabletop RPGs. If you're just looking for new ways to experience your favorite RPG, come back next week – I've got something very interesting planned!
 
-{{ resize_image(path='blog/2013/03/being-defiant-finishing-out-rifts-free-tier/rift-sidious.jpg') }}
+{{<resize_image path='blog/2013/03/being-defiant-finishing-out-rifts-free-tier/rift-sidious.jpg' />}}
 
 Generally, it takes me about one month to get bored of an MMORPG. I'll steep myself in the lore, powerlevel up to about 75-90% of endgame, get involved in crafting, and then… burn out. The novelty factor wears off, and I stop playing.
 
@@ -16,7 +16,7 @@ Most of the time, it's not a conscious decision to stop playing. I'll just go a 
 
 A rare handful of MMORPGs keep my interest for longer than that. The list so far has been Star Wars: Galaxies and World of Warcraft. Now, I'm adding Rift to the list.
 
-{{ resize_image(path='blog/2013/03/being-defiant-finishing-out-rifts-free-tier/rift-amun.jpg') }}
+{{<resize_image path='blog/2013/03/being-defiant-finishing-out-rifts-free-tier/rift-amun.jpg' />}}
 
 I originally reinstalled the game because it was going to be free and I'd heard good things about Dimensions. So, I did, and started this blog series to tie the game to tabletop gaming. It just clicked. The novelty factor has worn off, and I'm still playing. That bodes well for its longevity, and I'm going to resubscribe.
 

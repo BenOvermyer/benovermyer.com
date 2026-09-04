@@ -1,7 +1,7 @@
 +++
 title = "Hungarian Mushroom Soup"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 I made this one lazy Sunday since we had a bunch of dried mushrooms Sarah got for Christmas.

@@ -1,7 +1,7 @@
 +++
 title = "Tasha's Coconut Vegetable Curry"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 # Ingredients

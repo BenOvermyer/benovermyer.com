@@ -1,7 +1,7 @@
 +++
 title = "Mom's Mexican Corn Lasagna"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 # Ingredients

@@ -1,7 +1,7 @@
 +++
 title = "Pumpkin Curry Soup"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 I first made this for an Autumnal Equinox dinner in 2024.

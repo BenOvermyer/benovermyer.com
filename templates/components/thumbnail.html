@@ -1,0 +1,4 @@
+{% component thumbnail(path: string, alt: string = "") %}
+{% set image = resize_image(path=path, width=64, height=64, op="fill") %}
+<a href="{{ path }}"><img src="{{ image.url }}" {% if alt %}alt="{{ alt }}"{% endif %} class="thumbnail" /></a>
+{% endcomponent thumbnail %}

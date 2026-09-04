@@ -1,7 +1,7 @@
 +++
 title = "Cabbage with Zucchini and Ricotta"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 This dish is _really_ good. I made it first because I needed to use up half a cabbage left over from St. Patty's Day.

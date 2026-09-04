@@ -20,9 +20,9 @@ Below is my persona and Order of Precedence.
 
 ## Hlaford Godric Alburne
 
-{{ dress_image(path="content/sca/godric-2010.jpg", alt="A photo of Ben Overmyer in the SCA in 2010", caption="Godric Alburne, fighter, 2010") }}
+{{<dress_image path="content/sca/godric-2010.jpg" alt="A photo of Ben Overmyer in the SCA in 2010" caption="Godric Alburne, fighter, 2010" />}}
 
-{{ dress_image(path="content/sca/registered-device.png", alt="Ben Overmyer's heraldic device in the SCA", caption="My heraldic device") }}
+{{<dress_image path="content/sca/registered-device.png" alt="Ben Overmyer's heraldic device in the SCA" caption="My heraldic device" />}}
 
 ### Awards
 

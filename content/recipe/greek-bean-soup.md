@@ -1,7 +1,7 @@
 +++
 title = "Greek Bean Soup"
 [taxonomies]
-meal_types = ["lunch", "dinner"]
+mealtypes = ["lunch", "dinner"]
 +++
 
 This is my variation of a recipe I found online called "Greek Bean Soup" by user sb2boston.

@@ -1,7 +1,7 @@
 +++
 title = "Channa Masala"
 [taxonomies]
-meal_types = ["lunch", "dinner"]
+mealtypes = ["lunch", "dinner"]
 +++
 
 # Ingredients

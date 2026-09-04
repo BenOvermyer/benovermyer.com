@@ -3,7 +3,7 @@ title = "SWTOR First Impressions: The Sith Sorcerer"
 date = 2012-01-23
 +++
 
-{{ dress_image(path="blog/2012/01/swtor-first-impressions-the-sith-sorcerer/scin.png", alt="A screenshot of my character Scin from Star Wars: the Old Republic") }}
+{{<dress_image path="blog/2012/01/swtor-first-impressions-the-sith-sorcerer/scin.png" alt="A screenshot of my character Scin from Star Wars: the Old Republic" />}}
 
 Star Wars: The Old Republic. Its very name has made many a gamer shiver in delight. I was no exception.
 

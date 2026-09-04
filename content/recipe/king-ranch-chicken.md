@@ -1,7 +1,7 @@
 +++
 title = "King Ranch Chicken"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 # Ingredients

@@ -1,7 +1,7 @@
 +++
 title = "Squash Lentil Soup"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 The author of the original version of this recipe was Julie Andrews. I've made several modifications to it.

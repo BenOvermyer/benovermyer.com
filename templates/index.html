@@ -1,5 +1,4 @@
 {% extends "base.html" %}
-{% import "macros.html" as macros %}
 
 {% block socialmediatitle %}Ben Overmyer, Human{% endblock %}
 {% block title %}Ben Overmyer, Human{% endblock %}
@@ -32,7 +31,7 @@
 	<a href="https://ironarachne.com">Iron Arachne</a>.
 </p>
 <p>
-    You can find me on Mastodon at {% include "shortcodes/mastodon.html" %}<a rel="me" href="https://floss.social/@skysong">@skysong@floss.social</a>.
+    You can find me on Mastodon at {{<mastodon />}}<a rel="me" href="https://floss.social/@skysong">@skysong@floss.social</a>.
 </p>
 <p>
     Other places to find me:
@@ -47,12 +46,9 @@
 
 <h2>Most Recent Blog Posts</h2>
 
-{% set blog_posts = get_section(path="blog/_index.md")
-    | get(key="pages")
-    | slice(end=5)
-%}
+{% set blog_posts = (get_section(path="blog/_index.md") | get(key="pages"))[:5] %}
 
-{{ macros::blog_post_list(pages=blog_posts) }}
+{{<blog_post_list pages={blog_posts} />}}
 
 <h2>Selected Blog Posts</h2>
 

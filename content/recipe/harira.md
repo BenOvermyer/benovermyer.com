@@ -1,7 +1,7 @@
 +++
 title = "Harira soup"
 [taxonomies]
-meal_types = ["lunch", "dinner"]
+mealtypes = ["lunch", "dinner"]
 +++
 
 # Ingredients

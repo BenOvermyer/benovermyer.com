@@ -1,7 +1,7 @@
 +++
 title = "Pop's Sausage Gravy"
 [taxonomies]
-meal_types = ["breakfast"]
+mealtypes = ["breakfast"]
 +++
 
 This is my dad's recipe. He makes biscuits and gravy every special occasion.

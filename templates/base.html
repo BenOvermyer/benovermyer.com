@@ -6,7 +6,7 @@
         <meta name="referrer" content="no-referrer" />
         <meta
             name="description"
-            content="{% if page.description %}{{ page.description }}{% else %}The personal website of Ben Overmyer{% endif %}"
+            content="{% if page?.description %}{{ page.description }}{% else %}The personal website of Ben Overmyer{% endif %}"
         />
         <meta
             name="viewport"
@@ -20,11 +20,11 @@
         />
         <meta
             property="og:url"
-            content="{% if page.permalink %}{{ page.permalink | safe }}{% else %}https://benovermyer.com/{% endif %}"
+            content="{% if page?.permalink %}{{ page.permalink | safe }}{% else %}https://benovermyer.com/{% endif %}"
         />
         <meta
             property="og:description"
-            content="{% if page.description %}{{ page.description }}{% else %}{% endif %}"
+            content="{% if page?.description %}{{ page.description }}{% else %}{% endif %}"
         />
         <meta property="og:type" content="website" />
 
@@ -48,7 +48,7 @@
             type="text/css"
             href="{{ get_url(path='main.css') | safe }}"
         />
-        {% if page.extra.render_math %}
+        {% if page?.extra?.render_math %}
         <script
             defer
             src="{{ get_url(path='js/katex.min.js') | safe }}"

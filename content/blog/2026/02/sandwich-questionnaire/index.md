@@ -6,7 +6,7 @@ description = "A brief questionnaire on my thoughts about sandwiches"
 
 This is part of a blog post title trade with Zachary Kai. We swapped title ideas, and I got this one. You can see [his original version](https://zacharykai.net/notes/sandwiches) on his blog. I spent a few days refining this post. My answers to several of the questions changed rather a lot during that time.
 
-{{ dress_image(path="blog/2026/02/sandwich-questionnaire/bimo-luki-mH8EXhWyKbs-unsplash.jpg", alt="A photo of a sub sandwich on a wooden cutting board", caption="Photo courtesy of Bimo Luki on Unsplash")}}
+{{<dress_image path="blog/2026/02/sandwich-questionnaire/bimo-luki-mH8EXhWyKbs-unsplash.jpg" alt="A photo of a sub sandwich on a wooden cutting board" caption="Photo courtesy of Bimo Luki on Unsplash" />}}
 
 _How Many Sandwiches Do You Eat Per Week?_
 

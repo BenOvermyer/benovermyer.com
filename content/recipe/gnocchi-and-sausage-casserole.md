@@ -1,7 +1,7 @@
 +++
 title = "Gnocchi and sausage casserole"
 [taxonomies]
-meal_types = ["dinner"]
+mealtypes = ["dinner"]
 +++
 
 # Ingredients

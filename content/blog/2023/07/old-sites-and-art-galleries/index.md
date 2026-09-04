@@ -11,7 +11,7 @@ This was a great idea. I did the same and recovered most (but not all) of my sit
 put them online at [old-sites.benovermyer.com](https://old-sites.benovermyer.com/). It stretches
 back to when I was in high school in the late 90s.
 
-{{ dress_image(path="blog/2023/07/old-sites-and-art-galleries/my-first-site.png", alt="A screenshot of my first website from 1997", caption="My first website, circa 1997") }}
+{{<dress_image path="blog/2023/07/old-sites-and-art-galleries/my-first-site.png" alt="A screenshot of my first website from 1997" caption="My first website, circa 1997" />}}
 
 Seeing my old "art gallery" pages from the early 2000s made me want to rework my "art portfolio" part
 of my _current_ site. I stopped having an art gallery when I discovered DeviantArt, which made it easy

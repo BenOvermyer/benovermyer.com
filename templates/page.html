@@ -1,11 +1,10 @@
 {% extends "base.html" %}
-{% import "macros.html" as macros %}
 
 {% block socialmediatitle %}{{ page.title }}, from Ben Overmyer{% endblock %}
 {% block title %}{{ page.title }} | Ben's Site{% endblock %}
 
 {% block content %}
-{{ macros::page_title(title=page.title) }}
+{{<page_title title={page.title} />}}
 
 {{ page.content | safe }}
 {% endblock content %}
