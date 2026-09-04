@@ -19,7 +19,7 @@ This work history only includes my professional career and does not include my r
 
 _June 2026 to present_
 
-I am currently an intern at RespAI, working on a way to keep firefighters from dying of cancer using sensors and AI. Most of my day-to-day is planning, verification, and design. Claude does most of the coding, and I make sure what it produces is correct and meets the requirements of the project.
+I am currently an intern at RespAI, working on a way to keep firefighters from dying of cancer using sensors and AI. Most of my day-to-day is planning, verification, and design. As a full-stack engineer, I touch all domains. Claude does most of the coding, and I make sure what it produces is correct, performant, and meets the requirements of the project.
 
 ### Backend Engineer Intern at Nutraforge
 
@@ -43,7 +43,7 @@ I worked as a senior DevOps consultant to enable enterprise clients to meet thei
 
 _November 2017 to May 2018_
 
-I helped build and automate systems to keep Spok at the forefront of secure communications technology. My focus was on monitoring and alerting systems, but I also worked extensively with AWS and Jenkins CI/CD. I discovered, helped mitigate, and recovered from an AWS breach.
+I helped build and automate systems to keep Spok at the forefront of secure healthcare communications technology. My focus was on monitoring and alerting systems, but I also worked extensively with AWS and Jenkins CI/CD. I discovered and helped mitigate the effects from an AWS breach.
 
 ### Digital Manager, Operations at the Minneapolis Star Tribune
 
