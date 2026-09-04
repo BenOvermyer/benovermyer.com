@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block socialmediatitle %}{{ section.title }}{% endblock %}
+{% block title %}{{ section.title }}{% endblock %}
+
+{% block content %}
+{{<page_title title={section.title} />}}
+
+{% if section.description %}
+<p class="heraldry-lede">{{ section.description }}</p>
+{% endif %}
+
+{{ section.content | safe }}
+
+{% set by_type = section.pages | group_by(attribute="extra.source_type") %}
+
+{% if section.subsections | length > 0 %}
+<h2>Traditions</h2>
+
+<ul class="tradition-list">
+    {% for subsection in section.subsections | sort %}
+        {% set tradition = get_section(path=subsection) %}
+        <li>
+            <a href="{{ tradition.permalink | safe }}">{{ tradition.title }}</a>
+            {% if tradition.description %}<span class="tradition-desc">{{ tradition.description }}</span>{% endif %}
+        </li>
+    {% endfor %}
+</ul>
+{% endif %}
+
+{% if by_type?.primary %}
+{% set sources = by_type.primary | sort(attribute="extra.sort_key") %}
+<h2>Primary sources</h2>
+
+<p class="heraldry-note">
+    Transcriptions and translations of source texts, each credited to the edition
+    it was taken from. Where a work survives in more than one language, its
+    editions are listed together so they can be read against one another.
+</p>
+
+{% for source in sources %}
+    {% set prev_index = loop.index0 - 1 %}
+    {% if loop.first or sources[prev_index].extra.work != source.extra.work %}
+    <div class="work">
+        <h3 class="work-title">{{ source.extra.work }}</h3>
+        <p class="work-meta">{{ source.extra.work_author }} &middot; {{ source.extra.work_date }}</p>
+        <table class="edition-table">
+            <thead>
+                <tr>
+                    <th>Language</th>
+                    <th>Edition</th>
+                </tr>
+            </thead>
+            <tbody>
+    {% endif %}
+                <tr>
+                    <td>
+                        <a href="{{ source.permalink | safe }}">{{ source.extra.language }}</a>
+                        {% if source.extra?.is_original %}<span class="original-marker">language of composition</span>{% endif %}
+                    </td>
+                    <td>{{ source.extra.edition }}</td>
+                </tr>
+    {% set next_index = loop.index0 + 1 %}
+    {% if loop.last or sources[next_index].extra.work != source.extra.work %}
+            </tbody>
+        </table>
+    </div>
+    {% endif %}
+{% endfor %}
+{% endif %}
+
+{% if by_type?.note %}
+<h2>Notes and essays</h2>
+
+<ul class="heraldry-notes-list">
+    {% for note in by_type.note | sort(attribute="title") %}
+    <li>
+        <a href="{{ note.permalink | safe }}">{{ note.title }}</a>
+        {% if note.description %}<span class="tradition-desc">{{ note.description }}</span>{% endif %}
+    </li>
+    {% endfor %}
+</ul>
+{% endif %}
+{% endblock content %}

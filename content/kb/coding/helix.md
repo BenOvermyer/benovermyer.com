@@ -16,7 +16,7 @@ Search for the definition of a function (g+d, but make sure the right LSPs are i
 
 Search for usages of a function (g+r, again, make sure LSPs are installed)
 
-Syntax highlighting (supported by default, use hx --health from CLI to see installed LSPs)
+Syntax highlighting (supported by default, use `hx --health` from CLI to see installed LSPs)
 
 Multiple cursors ("miw" to select the current word, then "*" to select occurrences, and then "n" for next occurrence...)
 

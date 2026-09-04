@@ -32,7 +32,7 @@ This keyboard is what I use for my Mac Mini. It works well, though I do wish the
 
 This keyboard has a beautiful aesthetic, sturdy construction, and a typefeel that I just adore. It's great for gaming and typing.
 
-## Dell S3220DGF 32" 2K monitor
+## Dell S3220DGF 32\" 2K monitor
 
 **Website:** [Dell 32 Curved Gaming Monitor - S3220DGF](https://www.dell.com/en-us/shop/dell-32-curved-gaming-monitor-s3220dgf/apd/210-atyt/monitors-monitor-accessories)
 

@@ -1,6 +1,9 @@
 +++
 title = "General Heraldry Notes"
-description = "Notes on heraldry"
+description = "Brief notes on heraldry; short facts and reminders for future work"
+[extra]
+source_type = "note"
+sort_key = "general-heraldry-notes"
 +++
 
 Heraldry here refers to not just the formal system of individual symbology developed in Europe in the 12th century, but also to field signs and vexillology in general.

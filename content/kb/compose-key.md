@@ -14,20 +14,20 @@ Here are some common Compose Key sequences:
 
 | Sequence | Character |
 |----------|-----------|
-| ' + e | é |
-| " + o | ó |
-| ~ + n | ñ |
-| , + c | ç |
-| ^ + e | ê |
-| - + e | ē |
-| o + a | å |
-| ! + ! | ¡ |
-| ? + ? | ¿ |
-| s + s | ß |
-| a + e | æ |
-| e + e | ə |
-| 1 + 2 | ½ |
-| 3 + 4 | ¼ |
+| `' + e` | é |
+| `" + o` | ó |
+| `~ + n` | ñ |
+| `, + c` | ç |
+| `^ + e` | ê |
+| `- + e` | ē |
+| `o + a` | å |
+| `! + !` | ¡ |
+| `? + ?` | ¿ |
+| `s + s` | ß |
+| `a + e` | æ |
+| `e + e` | ə |
+| `1 + 2` | ½ |
+| `3 + 4` | ¼ |
 
 There are like five thousand of these. You can see the full list in this file:
 

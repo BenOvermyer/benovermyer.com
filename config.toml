@@ -19,6 +19,9 @@ taxonomies = [
     {name = "mealtypes"},
 ]
 
+[markdown]
+smart_punctuation = true
+
 [markdown.highlighting]
 theme = "dracula"
 
