@@ -10,14 +10,25 @@ jobs:
       - name: Check out repository code
         uses: actions/checkout@v4
 
-      - uses: https://github.com/taiki-e/install-action@v2.87.4
+      # install-action is not usable here: it hardcodes RUNNER_OS from the
+      # runner.os context, which the Worktree runner leaves empty, so the
+      # action bails with "unrecognized runner.os ''". Install Zola directly.
+      - name: Install Zola
         env:
-          # The Worktree runner leaves runner.os empty, which install-action
-          # requires since v2.8x. Set it explicitly.
-          RUNNER_OS: Linux
-        with:
-          tool: zola@0.23.4
-          checksum: true
+          ZOLA_VERSION: 0.23.4
+          ZOLA_SHA256: 54d1a347781b2f32330914fcc02def81c7e3ddb6111b36d1cc89c06557aed1de
+        run: |
+          set -euo pipefail
+          tarball="zola-v${ZOLA_VERSION}-x86_64-unknown-linux-gnu.tar.gz"
+          curl -fsSL -o "$tarball" \
+            "https://github.com/getzola/zola/releases/download/v${ZOLA_VERSION}/${tarball}"
+          echo "${ZOLA_SHA256}  ${tarball}" | sha256sum -c -
+          mkdir -p "$HOME/.local/bin"
+          tar -xzf "$tarball" zola
+          install -m755 zola "$HOME/.local/bin/zola"
+          rm -f "$tarball" zola
+          echo "$HOME/.local/bin" >>"$GITHUB_PATH"
+          "$HOME/.local/bin/zola" --version
 
       - name: Build
         run: zola build
