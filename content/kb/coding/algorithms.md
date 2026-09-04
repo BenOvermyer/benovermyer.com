@@ -319,3 +319,51 @@ Interval Scheduling uses a greedy strategy to maximize the number of compatible 
 \State \Return $A$
 \end{algorithmic}
 ```
+
+## Bridson's Poisson Disk Sampling
+
+**Purpose:**  
+Generates a blue noise point distribution in which every pair of samples is at least a distance $r$ apart, in arbitrary dimension.
+
+**Time Complexity:**  
+$O(N)$ to produce $N$ samples, where the constant depends on the rejection limit $k$ (typically $k = 30$).
+
+**Description:**  
+Bridson's algorithm is a modification of naïve dart throwing that avoids the quadratic cost of testing each candidate against every existing sample. It maintains an $n$-dimensional background grid whose cells have side length $r / \sqrt{n}$, so that each cell holds at most one sample and neighbor queries touch only a constant number of cells. Starting from one uniformly random sample, the algorithm keeps an *active list* of samples that may still have room around them. Each iteration picks a random active sample and throws up to $k$ candidates drawn uniformly from the spherical annulus between radius $r$ and $2r$ around it; the annulus is used because points closer than $r$ are invalid and points beyond $2r$ would leave a gap that some other sample must eventually fill. The first candidate that is at least $r$ from every existing sample is emitted and becomes active; if all $k$ candidates fail, the sample is removed from the active list. Since each iteration either adds one sample or removes one, the loop runs exactly $2N - 1$ times, giving linear time. Unlike earlier fast two-dimensional samplers, nothing in the method is specific to the plane, so the same implementation works for three or more dimensions—useful for motion blur, depth of field, and particle placement.
+
+**Pseudocode:**
+
+```latex
+\begin{algorithmic}
+\State \textbf{Input:} Domain in $\mathbb{R}^n$, minimum distance $r$, rejection limit $k$ (typically 30)
+\State \textbf{Output:} Set of samples, each pair at least $r$ apart
+
+\State $G \gets$ background grid of cell size $r / \sqrt{n}$, all cells empty
+\State $x_0 \gets$ point chosen uniformly at random from the domain
+\State insert $x_0$ into $G$
+\State $S \gets \{x_0\}$ \Comment{emitted samples}
+\State $A \gets \{0\}$ \Comment{active list of sample indices}
+
+\While{$A$ is not empty}
+    \State $i \gets$ random index drawn from $A$
+    \State $found \gets \text{false}$
+    \For{$j \gets 1$ to $k$}
+        \State $p \gets$ point chosen uniformly from the annulus $r \le \|p - x_i\| \le 2r$
+        \If{$p$ is inside the domain and no sample within distance $r$ of $p$ in $G$}
+            \State insert $p$ into $G$ and append $p$ to $S$
+            \State add index of $p$ to $A$
+            \State $found \gets \text{true}$
+            \State \textbf{break}
+        \EndIf
+    \EndFor
+    \If{not $found$}
+        \State remove $i$ from $A$
+    \EndIf
+\EndWhile
+
+\State \Return $S$
+\end{algorithmic}
+```
+
+**Reference:**  
+Robert Bridson, [*Fast Poisson Disk Sampling in Arbitrary Dimensions*](https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph07-poissondisk.pdf), SIGGRAPH 2007 sketches.
