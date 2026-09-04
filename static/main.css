@@ -557,7 +557,7 @@
   .blog-content > p:first-of-type::first-letter {
     initial-letter: 2;
     font-weight: 700;
-    margin-top: 1rem;
+    margin-top: 0;
     margin-inline-end: 0.2rem;
   }
 
