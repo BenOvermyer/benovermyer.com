@@ -55,38 +55,67 @@
     }
   }
 
+  /* Body: Literata, variable 300-700 with an optical-size axis. */
   @font-face {
-    font-family: "bellota";
-    src: url("Bellota-Regular-webfont.woff") format("woff");
-    font-weight: normal;
+    font-family: "literata";
+    src: url("Literata-Variable-latin.woff2") format("woff2");
+    font-weight: 300 700;
     font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   }
 
   @font-face {
-    font-family: "bellota";
-    src: url("Bellota-Bold-webfont.woff") format("woff");
-    font-weight: 700;
+    font-family: "literata";
+    src: url("Literata-Variable-latin-ext.woff2") format("woff2");
+    font-weight: 300 700;
     font-style: normal;
+    font-display: swap;
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
   }
 
   @font-face {
-    font-family: "bellota";
-    src: url("Bellota-BoldItalic-webfont.woff") format("woff");
-    font-weight: 700;
+    font-family: "literata";
+    src: url("Literata-VariableItalic-latin.woff2") format("woff2");
+    font-weight: 300 700;
     font-style: italic;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   }
 
   @font-face {
-    font-family: "bellota";
-    src: url("Bellota-Italic-webfont.woff") format("woff");
-    font-weight: normal;
+    font-family: "literata";
+    src: url("Literata-VariableItalic-latin-ext.woff2") format("woff2");
+    font-weight: 300 700;
     font-style: italic;
+    font-display: swap;
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+
+  /* Headings: Fraunces. Upright only; headings are never italic here. */
+  @font-face {
+    font-family: "fraunces";
+    src: url("Fraunces-Variable-latin.woff2") format("woff2");
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  @font-face {
+    font-family: "fraunces";
+    src: url("Fraunces-Variable-latin-ext.woff2") format("woff2");
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
   }
 
   html {
     background-color: var(--paper);
     color: var(--black);
-    font-family: "bellota", serif;
+    font-family: "literata", Georgia, serif;
+    font-optical-sizing: auto;
     font-size: clamp(1rem, 1.5vw, 1.25rem);
     padding: calc(1vmin + 0.5rem);
     margin-inline: auto;
@@ -105,8 +134,14 @@
   h1,
   h2,
   h3,
-  h4 {
-    font-weight: 300;
+  h4,
+  h5,
+  h6 {
+    font-family: "fraunces", Georgia, serif;
+    font-optical-sizing: auto;
+    /* WONK defaults to 1 in the font; 0 keeps the alternate g and a switched off. */
+    font-variation-settings: "SOFT" 40, "WONK" 0;
+    font-weight: 600;
     text-wrap: balance;
   }
 
