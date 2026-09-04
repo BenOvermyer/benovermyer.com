@@ -561,6 +561,83 @@
     margin-inline-end: 0.2rem;
   }
 
+  /* Endnotes. Zola emits a flat run of .footnote-definition divs with no
+     wrapper, and pairs an inline <sup> label with a block <p>, so the number
+     would otherwise sit alone on its own line. The grid restores a hanging
+     indent; the run is titled and ruled off via the first definition. */
+  .footnote-definition {
+    display: grid;
+    grid-template-columns: 2.5ch 1fr;
+    gap: 0 0.75rem;
+    font-size: 0.8rem;
+    color: var(--secondary);
+    margin-block: 0.75rem;
+    scroll-margin-top: 2rem;
+  }
+
+  /* Everything but the label belongs in the text column, so multi-paragraph
+     notes don't drop their later paragraphs into the number gutter. */
+  .footnote-definition > :not(.footnote-definition-label) {
+    grid-column: 2;
+  }
+
+  .footnote-definition p {
+    margin: 0 0 0.5rem;
+  }
+
+  .footnote-definition p:last-child {
+    margin-bottom: 0;
+  }
+
+  .footnote-definition-label {
+    font-family: "fraunces", Georgia, serif;
+    font-variation-settings: "SOFT" 40, "WONK" 0;
+    font-weight: 600;
+    font-size: 1em;
+    color: var(--accent-color);
+    text-align: end;
+    /* A grid item is not inline, so the superscript raise no longer applies. */
+    vertical-align: baseline;
+    top: auto;
+  }
+
+  /* First of the run: ":first-of-type" would match the first sibling *div*,
+     which div.dress-image would steal, so match "not preceded by a note". */
+  .footnote-definition:not(.footnote-definition + .footnote-definition) {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--grey);
+  }
+
+  .footnote-definition:not(.footnote-definition + .footnote-definition)::before {
+    content: "Notes";
+    grid-column: 1 / -1;
+    font-family: "fraunces", Georgia, serif;
+    font-variation-settings: "SOFT" 40, "WONK" 0;
+    font-variant: small-caps;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--black);
+    margin-bottom: 0.75rem;
+  }
+
+  .footnote-definition:target {
+    background: var(--paper-dark);
+    outline: 2px solid var(--highlight);
+    outline-offset: 0.35rem;
+  }
+
+  .footnote-reference a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 600;
+    padding-inline: 0.15em;
+  }
+
+  .footnote-reference a:hover {
+    color: var(--highlight);
+  }
+
   .mastodon-icon {
     display: inline-block;
     width: 1em;
