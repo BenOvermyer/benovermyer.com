@@ -516,6 +516,41 @@
     aspect-ratio: 1;
   }
 
+  /* Old-style text wrap: the photo floats beside the body copy on wider screens
+     and falls back to a centered block on narrow ones. */
+  picture.float-left {
+    display: block;
+    margin-block: 1rem;
+    margin-inline: auto;
+    max-width: min(100%, 18rem);
+  }
+
+  picture.float-left img.photo {
+    display: block;
+    width: 100%;
+    /* Overrides the HTML height attribute so aspect-ratio governs the box. */
+    height: auto;
+    max-width: none;
+    margin: 0;
+  }
+
+  @media (min-width: 601px) {
+    picture.float-left {
+      float: left;
+      float: inline-start;
+      width: 40%;
+      max-width: 14rem;
+      margin-block: 0.25rem 0.5rem;
+      margin-inline: 0 1.25rem;
+    }
+
+    /* Keep later sections from wrapping around the tail of the float. */
+    .content-container h2 {
+      clear: left;
+      clear: inline-start;
+    }
+  }
+
   img.thumbnail {
     display: inline-block;
     padding: 0.125rem;
