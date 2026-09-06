@@ -9,13 +9,14 @@ work = "Tractatus de Insigniis et Armis"
 work_author = "Bartolus de Saxoferrato"
 work_date = "ca. 1355"
 language = "English"
+lang_code = "en"
 is_original = false
 edition = "Cavallar et al., A Grammar of Signs (1994)"
 +++
 
 The following is an English translation of Bartolo da Sassoferrato's _Tractatus de Insigniis et Armis_, originally published ca. 1350. The English translation is care of A Grammar of Signs: Bartolo da Sassoferrato's Tract on Insignia and Coats of Arms by Osvaldo Cavallar et al, published in 1994.
 
-I have made some minor corrections based on [the original Latin text](/heraldry/tractatus-de-insigniis-et-armis-latin).
+I have made some minor corrections based on [the original Latin text](/heraldry/tractatus-de-insigniis-et-armis-latin), which can also be read [beside this translation section by section](/heraldry/tractatus-de-insigniis-et-armis-latin-english).
 
 ---
 

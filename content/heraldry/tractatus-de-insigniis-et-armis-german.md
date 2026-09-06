@@ -9,6 +9,7 @@ work = "Tractatus de Insigniis et Armis"
 work_author = "Bartolus de Saxoferrato"
 work_date = "ca. 1355"
 language = "German"
+lang_code = "de"
 is_original = false
 edition = "Hauptmann (Bonn, 1883)"
 +++
@@ -18,6 +19,8 @@ The German translation of Bartolus de Saxoferrato's _Tractatus de insigniis et a
 The Latin text printed alongside it is transcribed separately in [Tractatus de Insigniis et Armis (Latin)](/heraldry/tractatus-de-insigniis-et-armis-latin). An English translation is available at [Tractatus de Insigniis et Armis (English)](/heraldry/tractatus-de-insigniis-et-armis-english).
 
 The footnotes are Hauptmann's, and give the substance of the legal citations Bartolus refers to. Spelling follows the 1883 printing.
+
+Hauptmann printed the two texts facing one another, and they can be read that way here as well: [Latin and German](/heraldry/tractatus-de-insigniis-et-armis-latin-german), section by section.
 
 ---
 
@@ -160,6 +163,7 @@ The footnotes are Hauptmann's, and give the substance of the legal citations Bar
 {{<section_num n="25" />}} Die darauf folgende edle Farbe ist die Purpur- oder rothe Farbe, die das Feuer darstellt; dieses ist erhaben über die andern Elemente und vornehmer als sie und nächst der Sonne der lichtvollste Körper. Und wegen seines Adels darf Niemand Kleider tragen, die mit seiner Farbe geschmückt sind; so l. 2, 4, 5 C. de vest. holoc. 11, 8[^65] und in diesen Gesetzen ist es ausgesprochen, die genannte Farbe sei vornehmer als die übrigen.
 
 {{<section_num n="26" />}} Die auf die vorgenannten folgende Farbe ist die Azurfarbe; durch sie wird nämlich die edle Luft dargestellt, die ein durchscheinender und durchleuchteter Körper ist und am meisten Licht in sich aufnimmt und sie ist nach dem Feuer das edelste Element. Daher werden die vorgenannten Farben wegen dessen, was sie vorstellen, vornehmer genannt.
+
 {{<section_num n="27" />}} Wie aber die Farben an und für sich vornehmer genannt werden, so sage ich wie das Licht etwas sehr Edles ist, so ist sein Gegentheil, die Finsterniss, etwas sehr Geringes. So ist unter den Farben an und für sich die weisse Farbe vornehmer, weil sie dem Licht am nächsten steht. Die schwarze Farbe ist die geringste, weil sie der Finsterniss am nächsten kommt. Die mittleren Farben aber sind vornehmer und weniger vornehm, je nachdem sie sich mehr oder weniger dem weisslichen oder schwärzlichen nähern. Dies scheint Aristoteles in seinem Buch über die Sinne und Sinneswahrnehmungen gesagt zu haben.[^66]
 
 {{<section_num n="28" />}} Ich sagte, dass diese Wappen zuweilen auf Kleidern getragen werden; dann muss das, was bei dem Wappen der obere Theil ist, dem Kopf des Menschen zugewandt sein; der untere Theil aber den Füssen. Ebenso muss bei dem, was auf der Vorderseite eines Menschen, z. B. auf der Brust abgebildet ist, der vornehmere Theil des Wappens nach rechts gewandt sein. Denn das ist die vornehmere Seite und der Anfangspunkt der Bewegung, wie oben gesagt ist.

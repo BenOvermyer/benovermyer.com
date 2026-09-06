@@ -9,6 +9,7 @@ work = "Tractatus de Insigniis et Armis"
 work_author = "Bartolus de Saxoferrato"
 work_date = "ca. 1355"
 language = "Latin"
+lang_code = "la"
 is_original = true
 edition = "Hauptmann (Bonn, 1883)"
 +++
@@ -18,6 +19,8 @@ The Latin text of Bartolus de Saxoferrato's _Tractatus de insigniis et armis_ (c
 The German translation printed alongside it is transcribed separately in [Tractatus de Insigniis et Armis (German)](/heraldry/tractatus-de-insigniis-et-armis-german). An English translation is available at [Tractatus de Insigniis et Armis (English)](/heraldry/tractatus-de-insigniis-et-armis-english).
 
 Superscript numerals mark Hauptmann's footnotes, which are given only in German and appear in the German transcription.
+
+The text can also be read against a translation section by section: [Latin and English](/heraldry/tractatus-de-insigniis-et-armis-latin-english), or [Latin and German](/heraldry/tractatus-de-insigniis-et-armis-latin-german).
 
 ---
 
@@ -160,6 +163,7 @@ Superscript numerals mark Hauptmann's footnotes, which are given only in German 
 {{<section_num n="25" />}} Sequens color nobilis est color purpureus seu rubeus, qui figurat ignem; qui est super alia elementa et nobilius elementorum est, et corpus post solem secundario luminosum. Et propter eius nobilitatem nulli licet portare vestes comptas eius colore, ut C. de vest. holo. l. 2 et 4 et 5 lib. 11 et in dictis legibus exprimitur, dictum colorem esse nobiliorem aliis.
 
 {{<section_num n="26" />}} Sequens post praedictos color est azureus: per eum enim figuratur nobilis aer, qui est corpus transparens et diaphanum et maxime receptivum lucis, et est elementum sequens post ignem nobilius aliis. Unde praedicti colores propter id, quod repraesentant, dicuntur nobiliores.
+
 {{<section_num n="27" />}} Qualiter autem colores dicuntur nobiliores secundum se, dico, sicut lux est nobilissima, eius contrarium, ut tenebrae sunt vilissimae. Sic in coloribus secundum se color albus est nobilior, quia magis appropinquat luci. Color niger est infimus, quia magis appropinquat tenebris. Colores autem medii sunt nobiliores et minus nobiles secundum plus et minus, quod appropinquant albedini vel nigredini. Istud videtur dictum Aristotelis in lib. de sensu et sensato.
 
 {{<section_num n="28" />}} Dixi, quod quandoque ista arma portantur super vestibus hominum; tunc istud, quod in armis habet se ut pars superior, debet esse versus caput hominis; quod vero habet se ut inferior, versus pedes. Item in eo, quod depingitur in anteriore parte hominis ut in pectore, pars nobilior armorum debet respicere latus dextrum. Est enim illa nobilior pars et principium motuum, ut in praecedentibus dictum est.

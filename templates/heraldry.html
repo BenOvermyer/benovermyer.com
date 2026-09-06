@@ -13,6 +13,7 @@
 {{ section.content | safe }}
 
 {% set by_type = section.pages | group_by(attribute="extra.source_type") %}
+{% set parallels_by_work = by_type?.parallel | default(value=[]) | group_by(attribute="extra.work") %}
 
 {% if section.subsections | length > 0 %}
 <h2>Traditions</h2>
@@ -64,6 +65,12 @@
     {% if loop.last or sources[next_index].extra.work != source.extra.work %}
             </tbody>
         </table>
+        {% if source.extra.work in parallels_by_work %}
+        <p class="parallel-links">
+            Side by side:
+            {% for parallel in parallels_by_work[source.extra.work] | sort(attribute="extra.sort_key") %}<a href="{{ parallel.permalink | safe }}">{{ parallel.extra.languages }}</a>{% if not loop.last %} &middot; {% endif %}{% endfor %}
+        </p>
+        {% endif %}
     </div>
     {% endif %}
 {% endfor %}

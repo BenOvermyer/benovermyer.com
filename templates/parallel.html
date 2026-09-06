@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block socialmediatitle %}{{ page.title }}, from Ben Overmyer{% endblock %}
+{% block title %}{{ page.title }} | Ben's Site{% endblock %}
+{% block bodyclass %}wide{% endblock %}
+
+{% block content %}
+{{<page_title title={page.title} />}}
+
+<div class="parallel-intro">
+{{ page.content | safe }}
+</div>
+
+{#- Both columns are built from the rendered HTML of the single-language pages,
+    so the transcriptions stay the only copy of the text. Sections are split on
+    the paragraph the section_num component opens, which takes that paragraph's
+    <p> with it -- hence the bare <p> reopened below, closed by the content --
+    and drops the anchor, whose id would otherwise appear once per column. -#}
+{% set left = get_page(path=page.extra.left) %}
+{% set right = get_page(path=page.extra.right) %}
+
+{% set fn_marker = '<div class="footnote-definition"' %}
+{% set sec_marker = '<p><a class="section-number" id="s' %}
+
+{#- Hauptmann's notes trail the last section, so lift them out before splitting
+    and print them once, full width, at the foot of the page. -#}
+{% set left_split = left.content | split(pat=fn_marker) %}
+{% set right_split = right.content | split(pat=fn_marker) %}
+{% set left_notes = left_split[1:] | join(sep=fn_marker) %}
+{% set right_notes = right_split[1:] | join(sep=fn_marker) %}
+
+{#- Element 0 of each is the preamble and index, which the parallel view drops. -#}
+{% set left_sections = left_split[0] | split(pat=sec_marker) %}
+{% set right_sections = right_split[0] | split(pat=sec_marker) %}
+
+<div class="parallel">
+    <div class="parallel-head" aria-hidden="true">
+        <span class="parallel-head-num"></span>
+        <span>{{ left.extra.language }}</span>
+        <span>{{ right.extra.language }}</span>
+    </div>
+
+    {% for chunk in left_sections[1:] %}
+    {% set n = loop.index %}
+    {% set left_parts = chunk | split(pat="</a>") %}
+    <section class="parallel-section" id="s{{ n }}">
+        <div class="parallel-num"><a href="#s{{ n }}">{{ n }}.</a></div>
+        <div class="parallel-col" lang="{{ left.extra.lang_code }}">
+            <p class="parallel-lang">{{ left.extra.language }}</p>
+            <p>{{ left_parts[1:] | join(sep="</a>") | safe }}
+        </div>
+        <div class="parallel-col" lang="{{ right.extra.lang_code }}">
+            <p class="parallel-lang">{{ right.extra.language }}</p>
+            {% if right_sections | length > n %}
+            {% set right_parts = right_sections[n] | split(pat="</a>") %}
+            <p>{{ right_parts[1:] | join(sep="</a>") | safe }}
+            {% endif %}
+        </div>
+    </section>
+    {% endfor %}
+</div>
+
+{% if left_notes or right_notes %}
+<div class="parallel-notes">
+    {{ fn_marker | safe }}{{ left_notes | safe }}{{ right_notes | safe }}
+</div>
+{% endif %}
+{% endblock content %}

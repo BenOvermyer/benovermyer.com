@@ -67,7 +67,7 @@
         {% endif %}
     </head>
 
-    <body>
+    <body class="{% block bodyclass %}{% endblock %}">
         <div class="banner"></div>
         {% block hero %}{% endblock %}
         <div class="layout-wrapper">

@@ -799,4 +799,133 @@
     padding-inline: 0.2rem;
   }
 
+
+  /* Parallel texts. Two transcriptions of the same work, matched by section.
+     The stacked form is the base case: on a narrow screen the languages simply
+     alternate down the page, each labelled. Wide viewports get the columns side
+     by side, and the per-section labels give way to one sticky header. */
+  body.wide .layout-wrapper {
+    max-width: 1400px;
+  }
+
+  /* Overrides the 70ch measure, which two columns have to share. */
+  body.wide .content-container {
+    max-width: none;
+  }
+
+  .parallel-links {
+    font-size: 0.9rem;
+    color: var(--secondary);
+    margin-block-start: 0.5rem;
+  }
+
+  .parallel-head {
+    display: none;
+  }
+
+  /* The prose keeps a normal measure, but two columns of it have to share the
+     width, so the parallel body sets its own slightly smaller type. */
+  .parallel {
+    font-size: 0.9em;
+  }
+
+  .parallel-intro {
+    max-width: 70ch;
+  }
+
+  .parallel-section {
+    margin-block: 2rem;
+    scroll-margin-block-start: 1rem;
+  }
+
+  .parallel-section + .parallel-section {
+    border-block-start: 1px solid var(--grey);
+    padding-block-start: 2rem;
+  }
+
+  .parallel-section:target {
+    background: var(--paper-dark);
+    outline: 2px solid var(--highlight);
+    outline-offset: 0.5rem;
+  }
+
+  .parallel-num a {
+    font-weight: 700;
+    color: var(--primary);
+    text-decoration: none;
+  }
+
+  .parallel-num a:hover,
+  .parallel-num a:focus {
+    text-decoration: underline;
+  }
+
+  .parallel-lang {
+    font-family: "fraunces", Georgia, serif;
+    font-variation-settings: "SOFT" 40, "WONK" 0;
+    font-variant: small-caps;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    color: var(--secondary);
+    margin: 0 0 0.25rem;
+  }
+
+  /* Stacked: the second language needs air between it and the first. */
+  .parallel-col + .parallel-col {
+    margin-block-start: 1.25rem;
+  }
+
+  .parallel-col > p:last-child {
+    margin-block-end: 0;
+  }
+
+  .parallel-notes {
+    max-width: 70ch;
+  }
+
+  /* Wider than the 601px body breakpoint: two columns of prose need the room
+     before they are worth splitting. */
+  @media (min-width: 900px) {
+    .parallel-head,
+    .parallel-section {
+      display: grid;
+      grid-template-columns: 2.75rem 1fr 1fr;
+      gap: 0 2.5rem;
+      align-items: start;
+    }
+
+    .parallel-head {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      background: var(--paper);
+      padding-block: 0.5rem;
+      border-block-end: 1px solid var(--grey);
+      font-family: "fraunces", Georgia, serif;
+      font-variation-settings: "SOFT" 40, "WONK" 0;
+      font-variant: small-caps;
+      font-size: 0.95rem;
+      color: var(--secondary);
+    }
+
+    /* The label that carried the number's top margin is hidden here, so match
+       the leading paragraph's own margin to keep the number on its first line. */
+    /* Clear the sticky language header when a section is jumped to. */
+    .parallel-section {
+      scroll-margin-block-start: 3.5rem;
+    }
+
+    .parallel-num {
+      text-align: end;
+      margin-block-start: 1em;
+    }
+
+    .parallel-lang {
+      display: none;
+    }
+
+    .parallel-col + .parallel-col {
+      margin-block-start: 0;
+    }
+  }
 }
