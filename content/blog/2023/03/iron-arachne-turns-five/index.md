@@ -14,7 +14,7 @@ However, the purpose of Iron Arachne has never really been about RPG content gen
 
 With that in mind, here are some of the things I have in various states of completion for Iron Arachne that I might work on in the near future.
 
-- An independent name-generation library to be used by both Iron Arachne and [MUNA](https://muna.ironarachne.com)
+- An independent name-generation library to be used by both Iron Arachne and [MUNA](https://names.ironarachne.com)
 - A character generator for Old School Essentials
 - Name generators independent of character generators
 - An architecture generator for creating architectural styles
