@@ -28,7 +28,7 @@ At the moment, the generator only creates coats of arms with basic fields. It's 
 
 Here's a simple example of a plain field:
 
-![Basic Field](/heraldry-basic-field.svg)
+![Basic Field](/vector_images/heraldry-basic-field.svg)
 
 The tincture generation is being done at a higher level so that the program is aware of which tinctures are used in the entire design. This is so it can avoid violating the first rule.
 
@@ -36,10 +36,10 @@ However, sometimes the divisions are generated in the same color (e.g., _azure_ 
 
 The below image may look identical to the first one, but it's actually divided, just with both halves being _vert_.
 
-![Duplicate Colors in a Division](/heraldry-duplicate-colors.svg)
+![Duplicate Colors in a Division](/vector_images/heraldry-duplicate-colors.svg)
 
 Still, the basic design looks reasonable thus far. Here's a simple _per fess_ example:
 
-![Basic Division](/heraldry-basic-division.svg)
+![Basic Division](/vector_images/heraldry-basic-division.svg)
 
 The source code for the generator is available [on GitHub](https://github.com/ironarachne/heraldry).

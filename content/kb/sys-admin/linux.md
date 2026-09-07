@@ -11,7 +11,7 @@ Engineers verify web server certificates to confirm transport security. OpenSSL 
 openssl s_client -connect <domain name>:443
 ```
 
-You inspect the output for expiration dates and issuer details. Read [Bruce's blog post about verifying certificates](https://rbwilson.ca/how-to-verify-certificates-with-openssl/) for broader context.
+You inspect the output for expiration dates and issuer details.
 
 # Adding Root Certificates
 

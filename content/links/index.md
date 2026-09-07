@@ -26,7 +26,7 @@ Want to link to me? You can use this 88x31 button, if you're so inclined:
 ## Fan Sites
 
 - [AmigaSource](https://www.amigasource.com) - a web directory for the Amiga
-- [Queen's Own](https://dragonlordsnet.com/qo.htm) - the official fan club for Mercedes Lackey's _Valdemar_ novels
+- [Queen's Own](https://queensown.org) - the official fan club for Mercedes Lackey's _Valdemar_ novels
 
 ## Food and Drink
 

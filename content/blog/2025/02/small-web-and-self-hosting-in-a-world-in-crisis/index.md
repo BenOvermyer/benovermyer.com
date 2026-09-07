@@ -52,13 +52,13 @@ few devices. I use [Tailscale](https://tailscale.com/) to control access to that
 ## Other Blog Posts
 
 - [The Small Web is Beautiful](https://benhoyt.com/writings/the-small-web-is-beautiful/)
-- [Introduction to the Small Web Movement](https://smallweb.thecozy.cat/blog/introduction-to-the-small-web-movement/)
 
 ## Resources
 
 - [Awesome Self-Hosted](https://github.com/awesome-selfhosted/awesome-selfhosted): a list of self-hosted alternatives
 - [Fedi Tips](https://fedi.tips/): more information about what the "Fediverse" and federated services are
 - [Gemini](https://portal.mozz.us/gemini/geminiprotocol.net/): about the Gemini protocol, an alternative to the Web
+- [Sovereign Web Resources](https://thecozy.cat/sovereignweb/resources/): a collection of resources for the sovereign web
 
 ## Services
 

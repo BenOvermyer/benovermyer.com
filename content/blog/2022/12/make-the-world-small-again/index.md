@@ -38,9 +38,8 @@ I run one such web directory. It's called [RPGGen](https://rpggen.dev), and it's
 
 - [href.cool](https://href.cool/)
 - [Indieseek](https://indieseek.xyz/)
-- [Fauna Top Sites](http://www.faunatopsites.com/)
 
-Incidentally, I discovered all three of these through Wiby.
+Incidentally, I discovered all of these through Wiby.
 
 ## Social Media
 
