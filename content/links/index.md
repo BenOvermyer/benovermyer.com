@@ -91,3 +91,9 @@ Want to link to me? You can use this 88x31 button, if you're so inclined:
 - [Seventh Sanctum](https://www.seventhsanctum.com/)
 - [Springhole Worldbuilding Generators](http://www.springhole.net/writing_roleplaying_randomators/worldbuilding.htm)
 - [WorldMaster](http://www.wintertreeredux.com/index.shtml) — one of the (maybe THE) first programmatic generators out there
+
+## Banner Mosaic
+
+The following are sites represented by 88x31 banner links, like the one for my site above. Each one goes to a cool site, I promise.
+
+<a href="https://pxlarea.com/x17y35" title="pixel_area · X17 Y35"><svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31"><rect x="0.5" y="0.5" width="87" height="30" rx="2" fill="#2d2b30" stroke="#3a3840"/><g fill="#44424a"><rect x="2" y="2" width="8" height="8" rx="1.5"/><rect x="11.5" y="2" width="8" height="8" rx="1.5"/><rect x="21" y="2" width="8" height="8" rx="1.5" fill="#4d9bff"/><rect x="2" y="11.5" width="8" height="8" rx="1.5"/><rect x="11.5" y="11.5" width="8" height="8" rx="1.5" fill="#35d24a"/><rect x="21" y="11.5" width="8" height="8" rx="1.5"/><rect x="2" y="21" width="8" height="8" rx="1.5" fill="#ff4d4d"/><rect x="11.5" y="21" width="8" height="8" rx="1.5"/><rect x="21" y="21" width="8" height="8" rx="1.5"/></g><text x="59" y="14.3" text-anchor="middle" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-weight="600" font-size="14" textLength="52" lengthAdjust="spacingAndGlyphs"><tspan fill="#ececf0">pixel</tspan><tspan fill="#8a8490">_</tspan><tspan fill="#ececf0">area</tspan></text><text x="54.5" y="26.7" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,monospace" font-weight="500" font-size="11" fill="#ffec27">17</text><circle cx="59" cy="23.1" r="1.15" fill="#ffec27"/><text x="63.5" y="26.7" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,monospace" font-weight="500" font-size="11" fill="#ffec27">35</text></svg></a>
