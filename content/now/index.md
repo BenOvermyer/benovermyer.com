@@ -3,15 +3,15 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** September 7, 2026
+**Updated:** September 12, 2026
 
 ### What I’m reading
 
-- Unsouled by Will Wight
+- The End of All Things by John Scalzi
 
 ### What I'm listening to
 
-- [Jazz from a Korean craft beer bar](https://www.youtube.com/watch?v=CHRWua94l8g)
+- Fantasia by Lucid Keys
 
 ### What I’m watching
 
@@ -24,11 +24,9 @@ description = "My current focus and what I'm working on"
 ### What I’m making
 
 - A painting of St. John's
+- A game for a game jam
 
 ### What I'm playing
 
-- Overwatch
 - Final Fantasy XIV
-- Fields of Mistria
-- Monster Train 2
-- Down with the Ship
+- No Man's Sky
