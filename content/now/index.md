@@ -3,15 +3,15 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** September 12, 2026
+**Updated:** September 19, 2026
 
 ### What I’m reading
 
-- The End of All Things by John Scalzi
+- We Resist by Scott Overmyer
 
 ### What I'm listening to
 
-- Fantasia by Lucid Keys
+- A fan.
 
 ### What I’m watching
 
@@ -19,11 +19,10 @@ description = "My current focus and what I'm working on"
 
 ### What I'm learning
 
-- World visual identity systems
+- Procedural generation systems
 
 ### What I’m making
 
-- A painting of St. John's
 - A game for a game jam
 
 ### What I'm playing
