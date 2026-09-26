@@ -3,15 +3,15 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** September 19, 2026
+**Updated:** September 26, 2026
 
 ### What I’m reading
 
-- We Resist by Scott Overmyer
+- Downbelow Station by C.J. Cherryh
 
 ### What I'm listening to
 
-- A fan.
+- New Trick by Rosé
 
 ### What I’m watching
 
@@ -20,12 +20,15 @@ description = "My current focus and what I'm working on"
 ### What I'm learning
 
 - Procedural generation systems
+- Japanese mon
+- How to make use of AI agents
 
 ### What I’m making
 
-- A game for a game jam
+- Notes on a "Regions" update for Iron Arachne
 
 ### What I'm playing
 
 - Final Fantasy XIV
 - No Man's Sky
+- Valheim
