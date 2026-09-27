@@ -1,0 +1,3 @@
+{% component sidenote(id: string, text: string) %}
+<sup class="sidenote-reference"><a id="sidenote-ref-{{ id }}" href="#sidenote-{{ id }}" data-sidenote-reference aria-label="Side note">†</a></sup><span id="sidenote-{{ id }}" class="sidenote" data-sidenote role="note"><span class="sidenote-number" aria-hidden="true">†</span> {{ text }} <a class="sidenote-backref" href="#sidenote-ref-{{ id }}" aria-label="Back to side note reference">↩</a></span>
+{% endcomponent sidenote %}

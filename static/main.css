@@ -596,15 +596,31 @@
     & div.caption {
       font-size: 0.75rem;
       font-style: italic;
+      font-family: inherit;
       text-align: center;
+      white-space: normal;
+      overflow-wrap: anywhere;
     }
   }
 
   .blog-content > p:first-of-type::first-letter {
-    initial-letter: 2;
+    float: left;
+    font-size: 3.25em;
     font-weight: 700;
-    margin-top: 0;
-    margin-inline-end: 0.2rem;
+    line-height: 0.8;
+    margin-block: 0.08em 0;
+    margin-inline-end: 0.12em;
+  }
+
+  @supports (initial-letter: 2) {
+    .blog-content > p:first-of-type::first-letter {
+      float: none;
+      font-size: inherit;
+      line-height: inherit;
+      initial-letter: 2;
+      margin-top: 0;
+      margin-inline-end: 0.2rem;
+    }
   }
 
   /* Endnotes. Zola emits a flat run of .footnote-definition divs with no
@@ -682,6 +698,133 @@
 
   .footnote-reference a:hover {
     color: var(--highlight);
+  }
+
+  .sidenote-reference {
+    font-size: 0.7em;
+    vertical-align: super;
+    line-height: 0;
+  }
+
+  .sidenote-reference a {
+    color: var(--accent-color);
+    font-weight: 700;
+    text-decoration: none;
+    padding-inline: 0.1em;
+  }
+
+  .sidenote-reference a:hover,
+  .sidenote-reference a:focus-visible {
+    color: var(--highlight);
+  }
+
+  .sidenote {
+    color: var(--secondary);
+    font-size: 0.82em;
+  }
+
+  .sidenote-number {
+    color: var(--accent-color);
+    font-family: "fraunces", Georgia, serif;
+    font-weight: 600;
+  }
+
+  .sidenote-backref {
+    color: var(--accent-color);
+    font-size: 0.85em;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .sidenotes-endnotes {
+    clear: both;
+    margin-block: 2.5rem 1rem;
+    padding-block-start: 1.25rem;
+    border-block-start: 1px solid var(--grey);
+  }
+
+  .sidenotes-endnotes h2 {
+    font-variant: small-caps;
+    font-size: 1.1rem;
+    margin-block: 0 0.75rem;
+  }
+
+  .sidenotes-endnotes ol {
+    padding-inline-start: 1.75rem;
+  }
+
+  .sidenotes-endnotes li {
+    padding-inline-start: 0.25rem;
+    margin-block: 0.75rem;
+  }
+
+  .sidenotes-endnotes .sidenote {
+    font-size: 0.82em;
+  }
+
+  .sidenotes-endnotes .sidenote-number {
+    display: none;
+  }
+
+  .sidenote-rail {
+    display: none;
+  }
+
+  @media (min-width: 1400px) {
+    body.has-sidenotes .layout-wrapper {
+      max-width: 1400px;
+    }
+
+    body.has-sidenotes .content-container {
+      max-width: none;
+    }
+
+    body.has-sidenotes .page-title,
+    body.has-sidenotes .blog-date {
+      max-width: 70ch;
+    }
+
+    .blog-layout.has-sidenotes {
+      display: grid;
+      grid-template-columns: minmax(0, 60ch) minmax(15rem, 1fr);
+      align-items: start;
+      gap: 1.25rem;
+    }
+
+    .blog-layout.has-sidenotes .sidenote-rail {
+      display: block;
+      position: relative;
+      min-width: 0;
+      align-self: stretch;
+    }
+
+    .sidenote-rail h2 {
+      font-variant: small-caps;
+      font-size: 1.1rem;
+      margin-block: 0 0.75rem;
+      padding-block-end: 0.5rem;
+      border-block-end: 1px solid var(--grey);
+    }
+
+    .sidenote-rail-content {
+      position: relative;
+    }
+
+    .sidenote-rail-content .sidenote {
+      position: absolute;
+      inset-inline: 0;
+      display: block;
+      margin: 0;
+      padding: 0.5rem 0.65rem;
+      border-inline-start: 2px solid var(--accent-color);
+      background: var(--paper-dark);
+      font-size: 0.68em;
+      line-height: 1.45;
+    }
+
+    .sidenotes-endnotes {
+      display: none;
+    }
   }
 
   .mastodon-icon {

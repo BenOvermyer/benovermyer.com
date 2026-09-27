@@ -6,10 +6,17 @@
 {% block content %}
 {{<page_title title={page.title} />}}
 <p class="blog-date">{{ page.date|date(format="%B %e, %Y") }}</p>
-<div class="blog-content">
-{{ page.content | safe }}
+<div class="blog-layout">
+    <div class="blog-content">
+    {{ page.content | safe }}
+    </div>
+    <aside class="sidenote-rail" aria-label="Side notes">
+        <h2>Side notes</h2>
+        <div class="sidenote-rail-content"></div>
+    </aside>
 </div>
 
 <div class="bubbles-vote"></div>
+<script src="{{ get_url(path='js/sidenotes.js') | safe }}" defer></script>
 <script src="https://bubbles.town/vote.js" defer></script>
 {% endblock content %}
