@@ -12,6 +12,8 @@ Heraldry here refers to not just the formal system of individual symbology devel
 
 The earliest known work of heraldic jurisprudence was _De Insigniis et Armis_, written around 1350 CE by Bartolus de Saxoferrato.
 
+Wikipedia has a good overview of heraldry: [Heraldry](https://en.wikipedia.org/wiki/Heraldry).
+
 # Japanese heraldry
 
 Japanese heraldry originated in the mid-Heian period (900-1000 CE). Like Western heraldry, it was restricted to the nobility.
