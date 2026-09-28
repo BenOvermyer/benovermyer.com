@@ -5,6 +5,25 @@ test.describe("blog article rendering", () => {
 		await page.goto("/blog/2026/09/iron-arachne-workshop-update/");
 	});
 
+	test("gryphon variants render in OSR stat blocks", async ({ page }) => {
+		await page.goto("/blog/2018/11/on-gryphons-and-their-kin/");
+		const blocks = page.locator(".osr-stat-block");
+		await expect(blocks).toHaveCount(5);
+		await expect(blocks.nth(0).getByRole("heading", { name: "Common" })).toBeVisible();
+		await expect(blocks.nth(0).locator("dt")).toHaveCount(10);
+		await expect(blocks.nth(0).locator("dd").nth(2)).toHaveText(
+			"Normal move: 90' (30'); flying: 240' (80')",
+		);
+		await expect(blocks.nth(0).locator("dd").nth(6)).toHaveText("Fighter: 3");
+
+		const borders = await blocks.first().evaluate((element) => {
+			const style = getComputedStyle(element);
+			return [style.borderBlockStartWidth, style.borderBlockStartColor];
+		});
+		expect(borders[0]).toBe("3px");
+		expect(borders[1]).not.toBe("rgba(0, 0, 0, 0)");
+	});
+
 	test("image captions render as wrapping body text", async ({ page }) => {
 		const caption = page.locator(".dress-image .caption");
 		await expect(caption).toHaveText(

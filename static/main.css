@@ -623,6 +623,55 @@
     }
   }
 
+  .osr-stat-block {
+    margin-block: 1.5rem;
+    padding: 0.65rem 1rem 0.85rem;
+    border-block: 3px solid var(--accent-color);
+    background: var(--paper-dark);
+    font-size: 0.85em;
+    line-height: 1.45;
+    break-inside: avoid;
+  }
+
+  .osr-stat-block h2 {
+    margin: 0 0 0.4rem;
+    padding-block-end: 0.3rem;
+    border-block-end: 1px solid var(--accent-color);
+    color: var(--accent-color);
+    font-size: 1.35rem;
+    font-variant: small-caps;
+    letter-spacing: 0.035em;
+  }
+
+  .osr-stat-block h2::first-letter {
+    color: inherit;
+  }
+
+  .osr-stat-block dl {
+    display: grid;
+    grid-template-columns: minmax(8.5rem, max-content) minmax(0, 1fr);
+    column-gap: 1rem;
+    row-gap: 0.08rem;
+    margin: 0;
+  }
+
+  .osr-stat-block dl > div {
+    display: contents;
+  }
+
+  .osr-stat-block dt {
+    font-weight: 700;
+    color: var(--tertiary);
+  }
+
+  .osr-stat-block dt::after {
+    content: ":";
+  }
+
+  .osr-stat-block dd {
+    margin: 0;
+  }
+
   /* Endnotes. Zola emits a flat run of .footnote-definition divs with no
      wrapper, and pairs an inline <sup> label with a block <p>, so the number
      would otherwise sit alone on its own line. The grid restores a hanging

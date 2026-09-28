@@ -1,0 +1,12 @@
+{# Pass stats as Label::Value pairs separated by ||, e.g. "Armor Class::5||Hit Dice::7". #}
+{% component stat_block(title: string, stats: string) %}
+<section class="osr-stat-block">
+<h2>{{ title }}</h2>
+<dl>
+{% for stat in stats | split(pat="||") %}
+{% set pair = stat | split(pat="::") %}
+<div><dt>{{ pair[0] }}</dt><dd>{{ pair[1] }}</dd></div>
+{% endfor %}
+</dl>
+</section>
+{% endcomponent stat_block %}

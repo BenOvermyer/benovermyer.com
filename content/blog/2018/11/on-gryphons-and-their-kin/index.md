@@ -6,70 +6,15 @@ As one of the founders of [Silver Gryphon Games](https://silvergryphongames.com)
 
 # Gryphon
 
-## Common
+{{<stat_block title="Common" stats="Armor Class::5||Hit Dice::7||Move::Normal move: 90' (30'); flying: 240' (80')||Attacks::2 claws/1 bite||Damage::1-8/1-8/2-12||No. Appearing::1 (1-2)||Save As::Fighter: 3||Morale::9||Treasure Type::V||Alignment::Neutral" />}}
 
-Armor Class: 5
-Hit Dice: 7
-Move: Normal move: 90' (30'); flying: 240' (80')
-Attacks: 2 claws/1 bite
-Damage: 1-8/1-8/2-12
-No. Appearing: 1 (1-2)
-Save As: Fighter: 3
-Morale: 9
-Treasure Type: V
-Alignment: Neutral
+{{<stat_block title="Gryfalcon" stats="Armor Class::5||Hit Dice::6||Move::Normal move: 90' (30'); flying: 280' (100')||Attacks::2 claws/1 bite||Damage::1-6/1-6/2-8||No. Appearing::1 (1-2)||Save As::Fighter: 3||Morale::9||Treasure Type::U||Alignment::Neutral" />}}
 
-## Gryfalcon
+{{<stat_block title="Opinicus" stats="Armor Class::5||Hit Dice::7||Move::Normal move: 120' (40'); flying: 240' (80')||Attacks::2 claws/1 bite||Damage::1-8/1-8/2-12||No. Appearing::1 (1-2)||Save As::Fighter: 3||Morale::9||Treasure Type::V||Alignment::Neutral" />}}
 
-Armor Class: 5
-Hit Dice: 6
-Move: Normal move: 90' (30'); flying: 280' (100')
-Attacks: 2 claws/1 bite
-Damage: 1-6/1-6/2-8
-No. Appearing: 1 (1-2)
-Save As: Fighter: 3
-Morale: 9
-Treasure Type: U
-Alignment: Neutral
+{{<stat_block title="Demigryph" stats="Armor Class::5||Hit Dice::7||Move::120' (40')||Attacks::2 claws/1 bite||Damage::1-6/1-6/1-10||No. Appearing::1 (1-2)||Save As::Fighter: 3||Morale::9||Treasure Type::U||Alignment::Neutral" />}}
 
-## Opinicus
-
-Armor Class: 5
-Hit Dice: 7
-Move: Normal move: 120' (40'); flying: 240' (80')
-Attacks: 2 claws/1 bite
-Damage: 1-8/1-8/2-12
-No. Appearing: 1 (1-2)
-Save As: Fighter: 3
-Morale: 9
-Treasure Type: V
-Alignment: Neutral
-
-## Demigryph
-
-Armor Class: 5
-Hit Dice: 7
-Move: 120' (40')
-Attacks: 2 claws/1 bite
-Damage: 1-6/1-6/1-10
-No. Appearing: 1 (1-2)
-Save As: Fighter: 3
-Morale: 9
-Treasure Type: U
-Alignment: Neutral
-
-## Hippogriff
-
-Armor Class: 5
-Hit Dice: 7
-Move: Normal move: 90' (30'); flying: 240' (80')
-Attacks: 2 claws/1 bite
-Damage: 1-8/1-8/2-12
-No. Appearing: 1 (1-2)
-Save As: Fighter: 3
-Morale: 9
-Treasure Type: U
-Alignment: Neutral
+{{<stat_block title="Hippogriff" stats="Armor Class::5||Hit Dice::7||Move::Normal move: 90' (30'); flying: 240' (80')||Attacks::2 claws/1 bite||Damage::1-8/1-8/2-12||No. Appearing::1 (1-2)||Save As::Fighter: 3||Morale::9||Treasure Type::U||Alignment::Neutral" />}}
 
 Gryphons are powerful predators, but generally avoid fights unless very hungry. They are found in all manner of climates, but tend to prefer mountainous areas. All variations of gryphon except the demigryph will build their nests (called aeries) in high-up places that are easily defended and difficult for non-flyers to reach. Gryphons are social, intelligent creatures and will sometimes be found in small communities of gryphons. They mate for life, and if their mate dies, they will rarely take another mate, instead living the rest of their life alone. Some cultures use gryphons as fighting-beasts or as mounts. Because they are intelligent creatures, gryphons in this capacity are usually willing participants in this arrangement, but not always. A person having a gryphon as a mount will usually have a strong bond with that creature, and vice versa.
 
