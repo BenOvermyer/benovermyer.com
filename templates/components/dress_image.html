@@ -1,12 +1,17 @@
 {% component dress_image(path: string, alt: string = "", caption: string = "") %}
+{% if path is ending_with(pat=".svg") %}
+{% set image_url = get_url(path=path) %}
+{% else %}
 {% set meta = get_image_metadata(path=path) %}
 {% if meta.width > 750 %}
 {% set image = resize_image(path=path, width=750, op="fit_width") %}
 {% else %}
 {% set image = resize_image(path=path, width=meta.width, op="fit_width") %}
 {% endif %}
+{% set image_url = image.url %}
+{% endif %}
 <div class="dress-image">
-<img src="{{ image.url }}" {% if alt %}alt="{{ alt }}"{% endif %} />
+<img src="{{ image_url }}" {% if alt %}alt="{{ alt }}"{% endif %} />
 {% if caption %}
 <div class="caption">{{ caption }}</div>
 {% endif %}
