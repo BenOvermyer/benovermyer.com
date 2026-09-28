@@ -110,7 +110,7 @@ test.describe("blog article rendering", () => {
 		const endnotes = page.locator(".sidenotes-endnotes");
 
 		await expect(endnotes).toBeVisible();
-		await expect(endnotes.locator("h2")).toHaveText("Side notes");
+		await expect(endnotes.locator("h2")).toHaveText("End notes");
 		await expect(page.locator(".sidenote-rail")).toBeHidden();
 		await expect(endnotes.locator("li #sidenote-browser-storage")).toBeVisible();
 		await expect(endnotes.locator("li #sidenote-region-map-generator")).toBeVisible();

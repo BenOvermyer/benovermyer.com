@@ -38,6 +38,7 @@
 
 	function placeNotes() {
 		if (desktopLayout.matches) {
+			heading.textContent = "Side notes";
 			document.body.classList.add("has-sidenotes");
 			layout.classList.add("has-sidenotes");
 			for (const note of notes) {
@@ -52,6 +53,7 @@
 			return;
 		}
 
+		heading.textContent = "End notes";
 		document.body.classList.remove("has-sidenotes");
 		layout.classList.remove("has-sidenotes");
 		list.replaceChildren();
