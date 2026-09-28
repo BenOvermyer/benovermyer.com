@@ -1,6 +1,8 @@
 +++
 title = 'Heraldry Generation Pt. 3: Animal Charges and Windows Builds'
 date = 2018-05-05
+[taxonomies]
+tags = ["heraldry"]
 +++
 Since the last entry, I've made several changes to both the program logic and its features.
 

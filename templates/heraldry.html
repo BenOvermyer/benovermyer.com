@@ -12,6 +12,19 @@
 
 {{ section.content | safe }}
 
+{% set tags = get_taxonomy(kind="tags") %}
+{% for tag in tags.items %}
+    {% if tag.name == "heraldry" %}
+        {% set blog_posts = tag.pages | sort(attribute="date") | reverse %}
+        <h2>From the blog</h2>
+        <ul class="heraldry-blog-list">
+            {% for post in blog_posts %}
+            <li>{{ post.date | date(format="%B %-d, %Y") }} - <a href="{{ post.permalink | safe }}">{{ post.title }}</a></li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+{% endfor %}
+
 {% set by_type = section.pages | group_by(attribute="extra.source_type") %}
 {% set parallels_by_work = by_type?.parallel | default(value=[]) | group_by(attribute="extra.work") %}
 

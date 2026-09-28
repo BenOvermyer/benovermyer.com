@@ -3,7 +3,7 @@ title = "Iron Arachne's eighth anniversary"
 date = 2026-02-22
 description = "Reflections on eight years of working on Iron Arachne, and what's in the works"
 [taxonomies]
-tags = ["iron arachne"]
+tags = ["iron arachne", "heraldry"]
 +++
 
 Today is the 8th anniversary of the launch of [Iron Arachne](https://ironarachne.com). In those eight years, I've built some things I'm pretty proud of. The [planet generator](https://ironarachne.com/planet) and the [culture generator](https://ironarachne.com/culture) stand out most. There's still a lot of things I want to improve, and the list keeps growing. I daresay the list of things to do is increasing faster than the rate at which I do them.

@@ -2,6 +2,8 @@
 title = "Tech plans for January 2026"
 date = 2026-01-02
 description = "My tech-related plans for the first month of the year"
+[taxonomies]
+tags = ["heraldry"]
 +++
 
 This is a look into my tech-related plans for January. Originally I considered making this a "tech plans for 2026" post, but I have a feeling my plans are going to change as the year progresses.

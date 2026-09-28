@@ -1,6 +1,8 @@
 +++
 title = 'Heraldry Generation Pt. 2: Go, Divisions, and Charges'
 date = 2018-03-21
+[taxonomies]
+tags = ["heraldry"]
 +++
 This iteration had some dramatic changes. Specifically, I rewrote the entire program in Go. That part actually didn't take as much time as I'd thought. The resulting program is a bit messy, though, and I'll talk about that in a minute. First, let me tell you about the heraldry changes.
 

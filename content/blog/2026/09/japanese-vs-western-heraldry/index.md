@@ -1,6 +1,8 @@
 +++
 title = "What Heraldry and Japanese Mon Can Teach Us About Building Visual-Identity Generators"
 date = 2026-09-28
+[taxonomies]
+tags = ["heraldry"]
 +++
 
 I spend a lot of time thinking about heraldry, but perhaps not in quite the same way that a heraldic historian does. For Iron Arachne, I have to think about heraldry as a system that can be represented in software. That changes the questions I ask. It's easy enough to assemble a catalog of lions, eagles, crosses, swords, flowers, and crowns and randomly select from it {{<sidenote id="catalog" text="This is pretty much what the very first version of the heraldry generator did. The heraldry generator is older than Iron Arachne itself, in fact, and none of the original code is part of the current site." />}}.

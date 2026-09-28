@@ -1,6 +1,8 @@
 +++
 title = 'Heraldry Generation Pt. 1: Basics'
 date = 2018-03-12
+[taxonomies]
+tags = ["heraldry"]
 +++
 Awhile back I noted that I was beginning to work on a random fantasy setting generation project. This is the first piece of that.
 
