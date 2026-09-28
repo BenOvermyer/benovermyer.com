@@ -2,6 +2,8 @@
 title = "Uvinji"
 date = 2020-11-03
 +++
+{{<dress_image path="content/blog/2020/11/uvinji/uvinji.png" alt="A screenshot of Uvinji" caption="Uvinji, my Vulpera Shaman, standing in Durotar at sunset" />}}
+
 As soon as the pre-expansion patch launched, I fired up World of Warcraft with the intent to create my new main character and begin my adventure anew.
 
 Well, that first night there was a bit of a hiccup, as everyone else had the same idea. It took a lot longer to unlock the Vulpera allied race than I thought it would, as there was a quest chain for me to complete and it was very buggy. On top of that, I kept getting logged out. Eventually, I gave up for the night and logged back in the next day. Everything went smoothly after that.
