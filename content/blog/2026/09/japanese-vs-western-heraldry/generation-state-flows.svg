@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#46566d" />
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #202a37; }
+      .section { font-size: 20px; font-weight: 700; letter-spacing: 1.4px; fill: #34445b; }
+      .state { fill: #fff; stroke: #aeb9c7; stroke-width: 2; }
+      .label { font-size: 18px; font-weight: 600; text-anchor: middle; }
+      .connector { fill: none; stroke: #46566d; stroke-width: 2.5; marker-end: url(#arrow); }
+      .optional { fill: none; stroke: #718096; stroke-width: 2.5; stroke-dasharray: 7 6; marker-end: url(#arrow); }
+      .hint { font-size: 16px; fill: #596779; }
+    </style>
+  </defs>
+  <rect width="900" height="590" rx="18" fill="#f5f3ed" />
+
+  <text class="section" x="28" y="42">WESTERN ARMS</text>
+  <text class="hint" x="28" y="66">Earlier choices constrain later ones; an ordinary is optional.</text>
+
+  <g>
+    <rect class="state" x="20" y="114" width="92" height="76" rx="12" />
+    <rect class="state" x="128" y="114" width="92" height="76" rx="12" />
+    <rect class="state" x="236" y="114" width="92" height="76" rx="12" />
+    <rect class="state" x="344" y="114" width="92" height="76" rx="12" />
+    <rect class="state" x="452" y="114" width="92" height="76" rx="12" />
+    <rect class="state" x="560" y="114" width="92" height="76" rx="12" />
+    <rect class="state" x="668" y="114" width="92" height="76" rx="12" />
+    <rect class="state" x="776" y="114" width="104" height="76" rx="12" />
+
+    <text class="label" x="66" y="158">Field</text>
+    <text class="label" x="174" y="146"><tspan x="174">Field</tspan><tspan x="174" dy="20">tincture</tspan></text>
+    <text class="label" x="282" y="146"><tspan x="282">Ordinary</tspan><tspan x="282" dy="20">(optional)</tspan></text>
+    <text class="label" x="390" y="146"><tspan x="390">Ordinary</tspan><tspan x="390" dy="20">tincture</tspan></text>
+    <text class="label" x="498" y="158">Charge(s)</text>
+    <text class="label" x="606" y="146"><tspan x="606">Charge</tspan><tspan x="606" dy="20">tincture</tspan></text>
+    <text class="label" x="714" y="158">Arrange</text>
+    <text class="label" x="828" y="158">Complete</text>
+
+    <path class="connector" d="M 113 152 H 122" />
+    <path class="connector" d="M 221 152 H 230" />
+    <path class="connector" d="M 329 152 H 338" />
+    <path class="connector" d="M 437 152 H 446" />
+    <path class="connector" d="M 545 152 H 554" />
+    <path class="connector" d="M 653 152 H 662" />
+    <path class="connector" d="M 761 152 H 770" />
+
+    <path class="optional" d="M 174 114 C 210 76 462 76 498 114" />
+    <path d="M 174 190 C 245 214 535 214 606 190" fill="none" stroke="#718096" stroke-width="2" stroke-dasharray="4 5" />
+    <text class="hint" x="390" y="239" text-anchor="middle">field tincture constrains charge tincture</text>
+  </g>
+
+  <line x1="24" y1="272" x2="876" y2="272" stroke="#d2d8df" stroke-width="2" />
+
+  <text class="section" x="28" y="310">JAPANESE MON</text>
+  <text class="hint" x="28" y="334">Repetition, symmetry, and enclosure create branches in the design process.</text>
+
+  <rect class="state" x="24" y="412" width="100" height="76" rx="12" />
+  <text class="label" x="74" y="456">Motif</text>
+  <path class="connector" d="M 125 450 H 163" />
+
+  <path d="M 205 408 L 252 450 L 205 492 L 158 450 Z" fill="#fff" stroke="#aeb9c7" stroke-width="2" />
+  <text class="label" x="205" y="456">Repeat?</text>
+  <path class="connector" d="M 252 450 C 280 450 278 397 310 397" />
+  <path class="connector" d="M 252 450 C 280 450 278 503 310 503" />
+
+  <rect class="state" x="310" y="360" width="112" height="74" rx="12" />
+  <text class="label" x="366" y="390"><tspan x="366">Single</tspan><tspan x="366" dy="20">motif</tspan></text>
+  <rect class="state" x="310" y="466" width="112" height="74" rx="12" />
+  <text class="label" x="366" y="496"><tspan x="366">Repeat /</tspan><tspan x="366" dy="20">radial</tspan></text>
+
+  <path class="connector" d="M 423 397 C 449 397 445 450 470 450" />
+  <path class="connector" d="M 423 503 C 449 503 445 450 470 450" />
+  <rect class="state" x="470" y="412" width="112" height="76" rx="12" />
+  <text class="label" x="526" y="442"><tspan x="526">Symmetry +</tspan><tspan x="526" dy="20">orientation</tspan></text>
+
+  <path class="connector" d="M 583 450 H 606" />
+  <path d="M 650 407 L 694 450 L 650 493 L 606 450 Z" fill="#fff" stroke="#aeb9c7" stroke-width="2" />
+  <text class="label" x="650" y="445"><tspan x="650">Enclose?</tspan><tspan x="650" dy="18">optional</tspan></text>
+  <path class="connector" d="M 694 450 C 710 450 700 381 712 381" />
+  <path class="optional" d="M 650 494 C 664 542 690 498 712 498" />
+
+  <rect class="state" x="718" y="350" width="90" height="62" rx="12" />
+  <text class="label" x="763" y="388">Enclosure</text>
+  <path class="connector" d="M 763 413 V 457" />
+  <rect class="state" x="718" y="464" width="90" height="68" rx="12" />
+  <text class="label" x="763" y="493"><tspan x="763">Embellish</tspan><tspan x="763" dy="20">(if needed)</tspan></text>
+  <path class="connector" d="M 809 498 H 824" />
+  <rect class="state" x="826" y="460" width="62" height="76" rx="12" />
+  <text class="label" x="857" y="504" font-size="16">Done</text>
+</svg>

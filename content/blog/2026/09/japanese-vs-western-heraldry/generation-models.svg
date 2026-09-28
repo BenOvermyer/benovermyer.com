@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#46566d" />
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #202a37; }
+      .section { font-size: 20px; font-weight: 700; letter-spacing: 1.4px; fill: #34445b; }
+      .card-title { font-size: 19px; font-weight: 700; }
+      .detail { font-size: 17px; }
+      .card { fill: #fff; stroke: #d2d8df; stroke-width: 2; }
+      .flow { fill: none; stroke: #46566d; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="900" height="510" rx="18" fill="#f5f3ed" />
+
+  <text class="section" x="28" y="42">WESTERN HERALDRY</text>
+  <rect class="card" x="24" y="62" width="254" height="166" rx="12" />
+  <rect class="card" x="323" y="62" width="254" height="166" rx="12" />
+  <rect class="card" x="622" y="62" width="254" height="166" rx="12" />
+  <path class="flow" d="M 282 145 H 315" />
+  <path class="flow" d="M 581 145 H 614" />
+
+  <text class="card-title" x="44" y="94">Rules</text>
+  <rect x="46" y="111" width="58" height="68" rx="5" fill="#fff" stroke="#34445b" stroke-width="2" />
+  <rect x="50" y="115" width="50" height="30" rx="2" fill="#183da8" />
+  <rect x="50" y="149" width="20" height="26" rx="3" fill="#d2ae43" />
+  <rect x="75" y="149" width="25" height="26" rx="3" fill="#a4473d" />
+  <text class="detail" x="118" y="133">field</text>
+  <text class="detail" x="118" y="159">tincture</text>
+  <text class="detail" x="118" y="185">charges</text>
+
+  <text class="card-title" x="343" y="94">Blazon</text>
+  <text class="detail" x="343" y="135">“Azure, a lion</text>
+  <text class="detail" x="343" y="161">rampant Or.”</text>
+  <text x="343" y="195" font-size="16" fill="#5d6877">structured description</text>
+
+  <text class="card-title" x="642" y="94">Rendered arms</text>
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAD4AAABECAMAAADupnbRAAAAJFBMVEX///8gKTkFIX0HMboFJ5MUKGJiWh2nlBjpzh7NthuHeRcGMsLx7psDAAAAAXRSTlMAQObYZgAAAfVJREFUWMPtltu2IyEIRMWmCnD+/39nYedcJo2JmbyGl1yW24IC7W7S3whp/Xgj+gf/4B/8g5+hANFfxvUGk+YUfQ1XCOYnPcKDfAlXoSWOqR4R89e+OkZQj6MDQpoFkSZgE1cxD2TBnVm8ja75BZs4QA+qpvzwGNZJRQzdwjN986CYWbiTVOIA9/FDbHCMMDOPAZ3Vcx/vIrTEw4x6TLTv4wdEjJkCiZwAKZvXmyxaqpJu086uS917WeM5MW7ugXMv3cUVWW24hTGtz3Vl2w9prah7TovbYNKeDeuMSr61dv0XFh5BArOAkFnLuMprhSs4guhz7GcamHyNVyeW0O+t4uQrvLdWe/fLBbq7EZX10lrl3Y8JeVn4nPtCPJ2rvPvKIbt+4qrFKp34YnBU4sw69yglZu7L7FM8T+oSP+nVqVHOiYPfWlf5/lA+UjaTyCJW4kvzusXAAcnZs0v++o0X8goozztatUuB/9DV3JOMuM35nyxjLV7I57DHrWBVzFO/Ei/MB/g1+PnU8XG3ov+DF+l/z1ni953TdhfHOiCCu+3v6eWdV4Zc8FdeM3orQndpbe0NfkFv8kt6i39Ab/AP6af8E/pJ//oz+iG/Qbe2eg1U2aFXBjwt+1cCV3pXunRgq+pVBS/kfbVw27Jqg/+G5wZP4L9DBS3hSoQxKAAAAABJRU5ErkJggg==" x="728" y="104" width="66" height="112" preserveAspectRatio="xMidYMid meet" />
+
+  <text class="section" x="28" y="278">JAPANESE MON</text>
+  <rect class="card" x="24" y="298" width="254" height="174" rx="12" />
+  <rect class="card" x="323" y="298" width="254" height="174" rx="12" />
+  <rect class="card" x="622" y="298" width="254" height="174" rx="12" />
+  <path class="flow" d="M 282 386 H 315" />
+  <path class="flow" d="M 581 386 H 614" />
+
+  <text class="card-title" x="44" y="331">Motif</text>
+  <g transform="translate(151 415)" fill="#315b42" stroke="#244632" stroke-width="2">
+    <path d="M 0 0 C -28 -10 -32 -44 0 -64 C 32 -44 28 -10 0 0 Z" />
+    <path d="M 0 -3 L 0 -46" fill="none" stroke="#f5f3ed" stroke-width="2" />
+  </g>
+  <text x="96" y="455" font-size="16" fill="#5d6877">one stylized leaf</text>
+
+  <text class="card-title" x="343" y="331">Transform + repeat</text>
+  <g transform="translate(450 407)" fill="#315b42" stroke="#244632" stroke-width="1.5">
+    <path d="M 0 0 C -20 -7 -23 -31 0 -46 C 23 -31 20 -7 0 0 Z" />
+    <path d="M 0 -2 L 0 -34" fill="none" stroke="#f5f3ed" stroke-width="1.5" />
+  </g>
+  <g transform="translate(450 407) rotate(120)" fill="#315b42" stroke="#244632" stroke-width="1.5">
+    <path d="M 0 0 C -20 -7 -23 -31 0 -46 C 23 -31 20 -7 0 0 Z" />
+    <path d="M 0 -2 L 0 -34" fill="none" stroke="#f5f3ed" stroke-width="1.5" />
+  </g>
+  <g transform="translate(450 407) rotate(240)" fill="#315b42" stroke="#244632" stroke-width="1.5">
+    <path d="M 0 0 C -20 -7 -23 -31 0 -46 C 23 -31 20 -7 0 0 Z" />
+    <path d="M 0 -2 L 0 -34" fill="none" stroke="#f5f3ed" stroke-width="1.5" />
+  </g>
+  <text x="386" y="455" font-size="16" fill="#5d6877">rotate three instances</text>
+
+  <text class="card-title" x="642" y="331">Composed mon</text>
+  <circle cx="749" cy="396" r="53" fill="none" stroke="#34445b" stroke-width="3" />
+  <g transform="translate(749 396)" fill="#315b42" stroke="#244632" stroke-width="1.5">
+    <path d="M 0 0 C -20 -7 -23 -31 0 -46 C 23 -31 20 -7 0 0 Z" />
+    <path d="M 0 -2 L 0 -34" fill="none" stroke="#f5f3ed" stroke-width="1.5" />
+  </g>
+  <g transform="translate(749 396) rotate(120)" fill="#315b42" stroke="#244632" stroke-width="1.5">
+    <path d="M 0 0 C -20 -7 -23 -31 0 -46 C 23 -31 20 -7 0 0 Z" />
+    <path d="M 0 -2 L 0 -34" fill="none" stroke="#f5f3ed" stroke-width="1.5" />
+  </g>
+  <g transform="translate(749 396) rotate(240)" fill="#315b42" stroke="#244632" stroke-width="1.5">
+    <path d="M 0 0 C -20 -7 -23 -31 0 -46 C 23 -31 20 -7 0 0 Z" />
+    <path d="M 0 -2 L 0 -34" fill="none" stroke="#f5f3ed" stroke-width="1.5" />
+  </g>
+  <text x="28" y="496" font-size="16" fill="#5d6877">Two useful computational models; neither is a complete description of its historical tradition.</text>
+</svg>
