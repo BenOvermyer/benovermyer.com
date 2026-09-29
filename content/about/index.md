@@ -23,6 +23,8 @@ My particular focus in the professional world is automation, observability, and 
 
 I started my professional career as a developer, not a system administrator. Now I'm an engineer specializing in entire platforms. I love driving innovation, understanding of systems, and reliability. It's a fascinating domain.
 
+For my work history, see the [short résumé](@/resume/index.md) or [full curriculum vitae](@/cv/index.md).
+
 ## Personal Specifics
 
 **Politics:** If we're talking political organization, then I'm a pragmatist. Whatever system does the most good while doing the least harm, that's what I'm currently in favor of. Theocrats and autocrats have no place in the perfect world.

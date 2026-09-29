@@ -92,23 +92,21 @@
     unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
   }
 
-  /* Headings: Fraunces. Upright only; headings are never italic here. */
+  /* A font by Jos Buivenga (exljbris) -> www.exljbris.com */
   @font-face {
-    font-family: "fraunces";
-    src: url("Fraunces-Variable-latin.woff2") format("woff2");
-    font-weight: 300 700;
+    font-family: "diavlo";
+    src: url("Diavlo-Book.otf") format("opentype");
+    font-weight: 400;
     font-style: normal;
     font-display: swap;
-    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   }
 
   @font-face {
-    font-family: "fraunces";
-    src: url("Fraunces-Variable-latin-ext.woff2") format("woff2");
-    font-weight: 300 700;
+    font-family: "diavlo";
+    src: url("Diavlo-Bold.otf") format("opentype");
+    font-weight: 600 700;
     font-style: normal;
     font-display: swap;
-    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
   }
 
   html {
@@ -137,10 +135,7 @@
   h4,
   h5,
   h6 {
-    font-family: "fraunces", Georgia, serif;
-    font-optical-sizing: auto;
-    /* WONK defaults to 1 in the font; 0 keeps the alternate g and a switched off. */
-    font-variation-settings: "SOFT" 40, "WONK" 0;
+    font-family: "diavlo", "Trebuchet MS", sans-serif;
     font-weight: 600;
     text-wrap: balance;
   }
@@ -701,8 +696,7 @@
   }
 
   .footnote-definition-label {
-    font-family: "fraunces", Georgia, serif;
-    font-variation-settings: "SOFT" 40, "WONK" 0;
+    font-family: "diavlo", "Trebuchet MS", sans-serif;
     font-weight: 600;
     font-size: 1em;
     color: var(--accent-color);
@@ -723,8 +717,7 @@
   .footnote-definition:not(.footnote-definition + .footnote-definition)::before {
     content: "Notes";
     grid-column: 1 / -1;
-    font-family: "fraunces", Georgia, serif;
-    font-variation-settings: "SOFT" 40, "WONK" 0;
+    font-family: "diavlo", "Trebuchet MS", sans-serif;
     font-variant: small-caps;
     font-size: 1.1rem;
     font-weight: 600;
@@ -774,7 +767,7 @@
 
   .sidenote-number {
     color: var(--accent-color);
-    font-family: "fraunces", Georgia, serif;
+    font-family: "diavlo", "Trebuchet MS", sans-serif;
     font-weight: 600;
   }
 
@@ -1064,8 +1057,7 @@
   }
 
   .parallel-lang {
-    font-family: "fraunces", Georgia, serif;
-    font-variation-settings: "SOFT" 40, "WONK" 0;
+    font-family: "diavlo", "Trebuchet MS", sans-serif;
     font-variant: small-caps;
     font-size: 0.85rem;
     letter-spacing: 0.04em;
@@ -1104,8 +1096,7 @@
       background: var(--paper);
       padding-block: 0.5rem;
       border-block-end: 1px solid var(--grey);
-      font-family: "fraunces", Georgia, serif;
-      font-variation-settings: "SOFT" 40, "WONK" 0;
+      font-family: "diavlo", "Trebuchet MS", sans-serif;
       font-variant: small-caps;
       font-size: 0.95rem;
       color: var(--secondary);
