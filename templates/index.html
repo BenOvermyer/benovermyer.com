@@ -38,48 +38,50 @@
     </ul>
 </p>
 
+<h2>Explore the site</h2>
+
+<ul>
+    <li><a href="/work">Things I've made</a> - software, tabletop games, art, and published work. Start with my <a href="/work/software">open-source projects</a> or <a href="/work/rpg/">RPGs</a>.</li>
+    <li><a href="/blog">Writing</a> - posts about projects, games, software, and the web. The topic guides below offer a few starting points.</li>
+    <li><a href="/kb">Working notes</a> - a knowledge base of subjects I'm learning about, from <a href="/kb/game-design">game design</a> to <a href="/kb/software-engineering">software engineering</a>.</li>
+    <li><a href="/heraldry">Heraldry</a> - notes, a glossary, and historical source texts for a subject I keep returning to.</li>
+    <li><a href="/recipe">Recipes</a> - things I've cooked and adjusted over time.</li>
+    <li><a href="/about">About me</a> - more background and contact information. For a snapshot of what I'm doing now, see <a href="/now">Now</a>.</li>
+</ul>
+
 <h2>Most Recent Blog Posts</h2>
 
 {% set blog_posts = (get_section(path="blog/_index.md") | get(key="pages"))[:5] %}
 
 {{<blog_post_list pages={blog_posts} />}}
 
-<h2>Selected Blog Posts</h2>
+<h2>Read by topic</h2>
 
+<h3>Worldbuilding and Iron Arachne</h3>
+<p>Follow the ideas and tools behind my generators, from words and planets to connected campaign worlds.</p>
 <ul>
-    <li><a href="/blog/2023/12/upgrading-the-star-and-planet-generators-on-iron-arachne/">Upgrading the star and planet generators on Iron Arachne</a></li>
-    <li><a href="/blog/2022/12/old-school-baroque/">Old School Baroque</a></li>
     <li><a href="/blog/2022/07/word-generation-in-ironarachne/">Word generation in Iron Arachne</a></li>
+    <li><a href="/blog/2023/12/upgrading-the-star-and-planet-generators-on-iron-arachne/">Upgrading the star and planet generators</a></li>
+    <li><a href="/blog/2026/09/iron-arachne-workshop-update/">The Iron Arachne Workshop update</a></li>
 </ul>
 
-<h2>My stuff</h2>
-
+<h3>Heraldry and game design</h3>
+<p>How visual traditions, rules, and tabletop games shape the things I make.</p>
 <ul>
-    <li><a href="kb/books">Books I've read</a></li>
-    <li><a href="kb/favorite-tools">Favorite tools</a></li>
-    <li><a href="/heraldry">Heraldry</a> - notes and primary sources on heraldry around the world</li>
-    <li><a href="kb/movies">Movies</a> - movies that I want to see, or particular lists of movies</li>
-    <li><a href="kb/people">People of interest</a></li>
-    <li><a href="kb/uses">Uses</a> - the tools and things I use most</li>
+    <li><a href="/blog/2018/03/heraldry-generation-pt-1-basics/">Heraldry generation: the basics</a></li>
+    <li><a href="/blog/2022/12/old-school-baroque/">Old School Baroque</a></li>
+    <li><a href="/blog/2026/09/japanese-vs-western-heraldry/">What heraldry and Japanese mon can teach us about generators</a></li>
 </ul>
 
-<h2>Knowledge Base</h2>
-
-The following are a few links to topics of my <a href="/kb">knowledge base</a>. These
-are subjects I find interesting and have written notes about.
-
+<h3>The web and personal publishing</h3>
+<p>Thoughts on making a home for your work online and keeping the small web alive.</p>
 <ul>
-    <li><a href="kb/math">Math</a></li>
-    <li><a href="kb/coding">Coding</a></li>
-    <li><a href="kb/craft-skills">Craft skills</a></li>
-    <li><a href="kb/food-and-drink">Food and drink</a></li>
-    <li><a href="kb/game-design">Game design</a></li>
-    <li><a href="kb/geography">Geography</a></li>
-    <li><a href="kb/linguistics">Linguistics</a></li>
-    <li><a href="kb/places">Places</a></li>
-    <li><a href="kb/rhetoric">Rhetoric</a></li>
-    <li><a href="kb/sys-admin">System administration</a></li>
+    <li><a href="/blog/2020/09/on-blogging-versus-social-media/">On blogging versus social media</a></li>
+    <li><a href="/blog/2025/02/small-web-and-self-hosting-in-a-world-in-crisis/">The small web and self-hosting</a></li>
+    <li><a href="/blog/2026/04/building-a-custom-native-editor-for-my-blog/">Building a native editor for my blog</a></li>
 </ul>
+
+<p>For a more personal look around, see <a href="/uses">what I use</a>, <a href="/links">sites I recommend</a>, or the <a href="/kb/books">books I've read</a>.</p>
 
 <input type="hidden" name="proof-of-lol" value="proven90c5bb" />
 
