@@ -3,7 +3,7 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** September 26, 2026
+**Updated:** October 3, 2026
 
 ### What I’m reading
 
@@ -11,24 +11,23 @@ description = "My current focus and what I'm working on"
 
 ### What I'm listening to
 
-- New Trick by Rosé
+- Echoes of the Cosmos by Gustavo Denouard
 
 ### What I’m watching
 
-- Star Trek: Deep Space Nine
+- nothing
 
 ### What I'm learning
 
 - Procedural generation systems
-- Japanese mon
-- How to make use of AI agents
+- Brazilian Portuguese
 
 ### What I’m making
 
-- Notes on a "Regions" update for Iron Arachne
+- The Regions update for Iron Arachne
+- A sci-fi 4X game...
 
 ### What I'm playing
 
 - Final Fantasy XIV
-- No Man's Sky
-- Valheim
+- Overwatch
