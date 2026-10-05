@@ -1,3 +1,6 @@
 # My Personal Website
 
 I used the static site generator [Zola](https://www.getzola.org) to make this process easier.
+
+Heraldry source authoring: [primary-source metadata scheme](docs/heraldry-primary-source-metadata.md)
+and [front-matter template](docs/templates/heraldry-primary-source.md).
