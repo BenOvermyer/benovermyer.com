@@ -3,7 +3,7 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** October 3, 2026
+**Updated:** October 10, 2026
 
 ### What I’m reading
 
@@ -11,11 +11,11 @@ description = "My current focus and what I'm working on"
 
 ### What I'm listening to
 
-- Echoes of the Cosmos by Gustavo Denouard
+- the sound of an air purifier
 
 ### What I’m watching
 
-- nothing
+- Avatar: Seven Havens
 
 ### What I'm learning
 
