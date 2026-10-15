@@ -3,7 +3,7 @@ title = "Software"
 description = "Open-source projects, tools, and older software experiments by Ben Overmyer"
 +++
 
-I build software for worldbuilding, tabletop games, publishing, and the occasional problem that catches my attention. Most of these projects have public source code. This is a selection rather than a complete list; more experiments live on [GitHub](https://github.com/BenOvermyer) and [Codeberg](https://codeberg.org/benovermyer).
+I build software for worldbuilding, tabletop games, publishing, and the occasional problem that catches my attention. Most of these projects have public source code. This is a selection rather than a complete list; more experiments live on [GitHub](https://github.com/BenOvermyer).
 
 ## Worldbuilding and tabletop tools
 

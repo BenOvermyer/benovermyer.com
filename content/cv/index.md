@@ -121,7 +121,7 @@ I co-founded and helped run Silver Gryphon Games, a tabletop game company. My wo
 
 ### Independent Software
 
-I build open-source software, including [Iron Arachne](https://codeberg.org/ironarachne/ironarachne), a collection of worldbuilding generators. My [software projects](@/work/software.md) page has more detail.
+I build open-source software, including [Iron Arachne](https://github.com/ironarachne/ironarachne), a collection of worldbuilding generators. My [software projects](@/work/software.md) page has more detail.
 
 ## Education
 
