@@ -1,11 +1,13 @@
 {
     "license": "CC-BY-SA",
     "scripts": {
-        "build": "cp node_modules/katex/dist/katex.min.* static/js/",
+        "vendor:rng": "mkdir -p static/js/vendor/ironarachne-rng && cp node_modules/@ironarachne/rng/dist/*.js node_modules/@ironarachne/rng/LICENSE static/js/vendor/ironarachne-rng/",
+        "build": "npm run vendor:rng && cp node_modules/katex/dist/katex.min.* static/js/",
         "test": "playwright test",
         "test:update": "playwright test --update-snapshots"
     },
     "dependencies": {
+        "@ironarachne/rng": "^3.0.1",
         "katex": "^0.16.21"
     },
     "devDependencies": {

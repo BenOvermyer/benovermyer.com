@@ -1,0 +1,132 @@
+/*
+ * Halloween: letters that loop through a drip, release a droplet and fade
+ * back. Loaded on demand by js/seasonal/halloween-blood.js.
+ *
+ * Each span sets --blood-cycle (its whole loop length) and --blood-delay (a
+ * negative offset so letters are out of phase). The drip fills the first
+ * quarter of the loop (see ACTIVE_FRACTION in the script); the remaining
+ * three quarters are a lull at the letter's normal colour. The three
+ * animations below share those two variables so the phases stay in step.
+ */
+
+:root {
+	--blood-ink: #8a0303;
+	--blood-trail-start: #8a0303;
+	--blood-trail-end: #400000;
+	--blood-droplet: #6a0000;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--blood-ink: #d9534a;
+		--blood-trail-start: #c23b32;
+		--blood-trail-end: #7a1c17;
+		--blood-droplet: #d9534a;
+	}
+}
+
+.blood-letter {
+	position: relative;
+	color: var(--blood-normal);
+	animation: blood-tint var(--blood-cycle, 15s) linear var(--blood-delay, 0s)
+		infinite;
+}
+
+@keyframes blood-tint {
+	0% {
+		color: var(--blood-normal);
+	}
+	3% {
+		color: var(--blood-ink);
+	}
+	15% {
+		color: var(--blood-ink);
+	}
+	25%,
+	100% {
+		color: var(--blood-normal);
+	}
+}
+
+/* The drip stretching down out of the letter. */
+.blood-letter::after {
+	content: "";
+	position: absolute;
+	inset-block-start: 0.72em;
+	inset-inline-start: 50%;
+	width: var(--blood-width, 2px);
+	height: var(--blood-length, 12px);
+	margin-inline-start: calc(var(--blood-width, 2px) / -2);
+	border-radius: 0 0 999px 999px;
+	background: linear-gradient(
+		to bottom,
+		var(--blood-trail-start),
+		var(--blood-trail-end)
+	);
+	transform: scaleY(0);
+	transform-origin: top center;
+	animation: blood-trail var(--blood-cycle, 15s) ease-in var(--blood-delay, 0s)
+		infinite;
+	pointer-events: none;
+}
+
+@keyframes blood-trail {
+	0% {
+		transform: scaleY(0);
+		opacity: 0;
+	}
+	2.5% {
+		opacity: 1;
+	}
+	10% {
+		transform: scaleY(1);
+		opacity: 1;
+	}
+	13.8% {
+		transform: scaleY(1);
+		opacity: 1;
+	}
+	22% {
+		transform: scaleY(1);
+		opacity: 0;
+	}
+	25%,
+	100% {
+		transform: scaleY(0.2);
+		opacity: 0;
+	}
+}
+
+/* The droplet that separates from the tip of the trail and falls away. */
+.blood-letter::before {
+	content: "";
+	position: absolute;
+	inset-block-start: calc(0.72em + var(--blood-length, 12px));
+	inset-inline-start: 50%;
+	width: var(--blood-drop-size, 3px);
+	height: var(--blood-drop-size, 3px);
+	margin-inline-start: calc(var(--blood-drop-size, 3px) / -2);
+	border-radius: 50%;
+	background: var(--blood-droplet);
+	opacity: 0;
+	animation: blood-droplet var(--blood-cycle, 15s) ease-in
+		var(--blood-delay, 0s) infinite;
+	pointer-events: none;
+}
+
+@keyframes blood-droplet {
+	0%,
+	11% {
+		opacity: 0;
+		transform: translateY(0) scale(0.5);
+	}
+	13% {
+		opacity: 1;
+		transform: translateY(1px) scale(1);
+	}
+	25%,
+	100% {
+		opacity: 0;
+		transform: translateY(var(--blood-fall, 20px)) scale(0.8);
+	}
+}

@@ -49,6 +49,10 @@
             type="text/css"
             href="{{ get_url(path='main.css') | safe }}"
         />
+        <script
+            type="module"
+            src="{{ get_url(path='js/seasonal/index.js') | safe }}"
+        ></script>
         {% if page?.extra?.render_math %}
         <script
             defer
