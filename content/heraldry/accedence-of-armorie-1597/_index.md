@@ -99,12 +99,12 @@ completed_scope = "Whole work: front matter through the colophon."
 [extra.illustrations]
 presence = "yes"
 status = "complete"
-notes = "The edition is illustrated with numerous in-text woodcut coats of arms, four armorial achievements, a folding woodcut plate, and an allegorical title border. Every illustration noted in the transcription has been reproduced here from the Getty scan, from the title page to the folded plate, with one exception: the billets and gouttes shields of fol. 93v did not print in this copy and are noted in place rather than reproduced. Where the source prints a woodcut that the transcription had not separately noted, a placeholder has been supplied (fols. 31r and 36r). The buckles of fol. 95v is faint but legible enough to reproduce as-is. Replacements from a cleaner copy for all three are tracked in issue #2."
+notes = "The edition is illustrated with numerous in-text woodcut coats of arms, four armorial achievements, a folding woodcut plate, and an allegorical title border. Every illustration noted in the transcription has been reproduced here, from the title page to the folded plate. Most are taken from the Getty Research Institute copy of the 1597 edition. Three impressions did not print cleanly there, so the billets and gouttes shields of fol. 93v and the buckles shield of fol. 95v are reproduced from the clean impressions in the 1576 edition ('The Accedens of Armory', STC 15391, Internet Archive item bim_early-english-books-1475-1640_the-accedens-of-armory-_legh-berard_1576). Where the source prints a woodcut that the transcription had not separately noted, a placeholder has been supplied (fols. 31r and 36r)."
 
 [extra.illustrations.rights]
 status = "public-domain"
-basis = "The woodcuts were printed in London in 1597 and no copyright subsists in them. The Getty Research Institute scan is recorded as public domain."
-evidence_urls = ["https://archive.org/details/accedenceofarmor00legh"]
+basis = "The woodcuts were printed in London in 1576 and 1597 and no copyright subsists in them. The scans used, the Getty Research Institute copy of the 1597 edition and the Internet Archive copy of the 1576 edition, are recorded as public domain."
+evidence_urls = ["https://archive.org/details/accedenceofarmor00legh", "https://archive.org/details/bim_early-english-books-1475-1640_the-accedens-of-armory-_legh-berard_1576"]
 jurisdiction = "US"
 checked = 2026-10-14
 +++

@@ -179,9 +179,9 @@ Cotes commixt with two of the honorable Or-dinaries.
 
 {{<woodcut path="heraldry/accedence-of-armorie-1597/fol-93r-03.jpg" alt="A shield Gules, a fretty engrailed." />}} The field Geules, a Frette engrailed Ermine, If this Fret be of mo peeces then ye here see, then altereth it from the same name, & is blazed dyapre, and so commeth it, of all other things aboue number as for an example.
 
-{{<folio id="fol-93v" label="Fol. 93v" />}} [The billets shield: the impression is illegible in the source scan.] He beareth Geules, billet Or. In some cote, ye shall haue billets, vnder the number of tenne, then shall you tell the number what it is.
+{{<folio id="fol-93v" label="Fol. 93v" />}} {{<woodcut path="heraldry/accedence-of-armorie-1597/fol-93v-01.jpg" alt="A shield Gules, billets." />}} He beareth Geules, billet Or. In some cote, ye shall haue billets, vnder the number of tenne, then shall you tell the number what it is.
 
-[The gouttes shield: the impression is illegible in the source scan.] He bereth or, gutte geuls, It is at your choise, whe-ther ye wil say Geules or not, for Geuls is the pro-per colour of drops. To perfit you in blazon here-after shal follow ix, súdry escocheõs in triãgle which of all men in tricking, tel-ling, shewing & blazing, are noe otherwise named then as here shal follow.
+{{<woodcut path="heraldry/accedence-of-armorie-1597/fol-93v-02.jpg" alt="A shield Or, gouttes." />}} He bereth or, gutte geuls, It is at your choise, whe-ther ye wil say Geules or not, for Geuls is the pro-per colour of drops. To perfit you in blazon here-after shal follow ix, súdry escocheõs in triãgle which of all men in tricking, tel-ling, shewing & blazing, are noe otherwise named then as here shal follow.
 
 _Nine sundrie things borne in triangle._
 
