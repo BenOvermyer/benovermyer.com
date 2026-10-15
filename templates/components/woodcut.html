@@ -1,0 +1,4 @@
+{% component woodcut(path: string, alt: string = "") %}
+{% set image = resize_image(path=path, width=420, op="fit_width") %}
+<img src="{{ image.url }}" {% if alt %}alt="{{ alt }}"{% endif %} class="woodcut" loading="lazy" />
+{% endcomponent woodcut %}

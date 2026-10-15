@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block socialmediatitle %}{{ section.title }}{% endblock %}
+{% block title %}{{ section.title }}{% endblock %}
+
+{% block content %}
+{{<page_title title={section.title} />}}
+
+{% if section.description %}
+<p class="heraldry-lede">{{ section.description }}</p>
+{% endif %}
+
+{% if section.pages | length > 0 %}
+<nav class="work-contents" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+        {% for part in section.pages %}
+        <li>
+            <a href="{{ part.permalink | safe }}">{{ part.title }}</a>
+        </li>
+        {% endfor %}
+    </ol>
+</nav>
+{% endif %}
+
+{{ section.content | safe }}
+{% endblock content %}

@@ -918,6 +918,14 @@
     max-width: 60ch;
   }
 
+  img.woodcut {
+    display: block;
+    max-width: min(320px, 70%);
+    height: auto;
+    margin-block: 1rem;
+    margin-inline: auto;
+  }
+
   .tradition-list,
   .heraldry-notes-list {
     list-style: none;
@@ -961,6 +969,23 @@
   .edition-table {
     width: 100%;
     max-width: 40rem;
+  }
+
+  .work-contents {
+    max-width: 40rem;
+    margin-block: 1.75rem;
+
+    & h2 {
+      margin-block-end: 0.4rem;
+    }
+
+    & ol {
+      padding-inline-start: 1.4rem;
+    }
+
+    & li {
+      padding-block: 0.2rem;
+    }
   }
 
   .original-marker {

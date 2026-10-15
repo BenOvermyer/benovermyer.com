@@ -28,16 +28,24 @@
 {% set by_type = section.pages | group_by(attribute="extra.source_type") %}
 {% set parallels_by_work = by_type?.parallel | default(value=[]) | group_by(attribute="extra.work") %}
 
-{% if section.subsections | length > 0 %}
+{% set_global has_tradition = false %}
+{% for subsection in section.subsections | sort %}
+    {% set sub = get_section(path=subsection) %}
+    {% if sub.extra?.source_type == "tradition" %}{% set_global has_tradition = true %}{% endif %}
+{% endfor %}
+
+{% if has_tradition %}
 <h2>Traditions</h2>
 
 <ul class="tradition-list">
     {% for subsection in section.subsections | sort %}
         {% set tradition = get_section(path=subsection) %}
+        {% if tradition.extra?.source_type == "tradition" %}
         <li>
             <a href="{{ tradition.permalink | safe }}">{{ tradition.title }}</a>
             {% if tradition.description %}<span class="tradition-desc">{{ tradition.description }}</span>{% endif %}
         </li>
+        {% endif %}
     {% endfor %}
 </ul>
 {% endif %}
@@ -76,6 +84,18 @@
                 </tr>
     {% set next_index = loop.index0 + 1 %}
     {% if loop.last or sources[next_index].extra.work != source.extra.work %}
+                {% for subsection in section.subsections | sort %}
+                    {% set sub = get_section(path=subsection) %}
+                    {% if sub.extra?.source_type == "primary" and sub.extra?.work == source.extra.work %}
+                <tr>
+                    <td>
+                        <a href="{{ sub.permalink | safe }}">{{ sub.extra.language }}</a>
+                        {% if sub.extra?.is_original %}<span class="original-marker">language of composition</span>{% endif %}
+                    </td>
+                    <td>{{ sub.extra.edition }}</td>
+                </tr>
+                    {% endif %}
+                {% endfor %}
             </tbody>
         </table>
         {% if source.extra.work in parallels_by_work %}
