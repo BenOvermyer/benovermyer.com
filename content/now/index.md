@@ -3,7 +3,7 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** October 17, 2026
+**Updated:** October 24, 2026
 
 ### What I’m reading
 
@@ -11,7 +11,7 @@ description = "My current focus and what I'm working on"
 
 ### What I’m listening to
 
-- Skogsrået by Sync24
+- silence
 
 ### What I’m watching
 
@@ -26,10 +26,10 @@ description = "My current focus and what I'm working on"
 ### What I’m making
 
 - The Regions update for Iron Arachne
-- A sci-fi 4X game
+- A mecha autobattler
 
 ### What I'm playing
 
 - Final Fantasy XIV
 - Overwatch
-- RuneScape: Dragonwilds
+- Dune: Awakening
