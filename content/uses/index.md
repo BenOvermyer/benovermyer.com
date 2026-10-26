@@ -42,9 +42,9 @@ I replaced my old ultrawidescreen monitor with this. It has a more common aspect
 
 # Lifestyle Software
 
-## Vivaldi
+## Firefox
 
-I used Firefox for years, but after Mozilla decided to push generative AI on everyone, I switched to Vivaldi. It's been a surprisingly good experience, especially after I decided to lean in to its unique features. I particularly like the "profiles" feature, which lets me set up separate browser instances for work, study, and personal use.
+Well, I used Vivaldi for awhile, but ultimately I gave up on its quirks and went back to Firefox. Thankfully, Firefox supports the equivalent of profiles now, so I can keep work, school, and personal browsing separate.
 
 ## Bandcamp and Strawberry
 
