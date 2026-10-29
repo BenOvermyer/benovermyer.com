@@ -1,12 +1,13 @@
 import { type Page, expect, test } from "@playwright/test";
 
-// A post with plenty of prose to choose letters from.
+// A post with several headings to choose letters from.
 const ARTICLE = "/blog/2026/09/iron-arachne-workshop-update/";
 // A post with fenced code blocks, and one with OSR stat blocks.
 const CODE_ARTICLE = "/blog/2022/07/word-generation-in-ironarachne/";
 const STAT_ARTICLE = "/blog/2018/11/on-gryphons-and-their-kin/";
 
-const drips = (page: Page) => page.locator(".blog-content .blood-letter");
+const headings = ".page-title h1, .blog-content :is(h1, h2, h3, h4, h5, h6)";
+const drips = (page: Page) => page.locator(".blood-letter");
 
 test.describe("seasonal effects", () => {
 	test("can be disabled with ?seasonal=off", async ({ page }) => {
@@ -29,7 +30,7 @@ test.describe("seasonal effects", () => {
 		await expect(page.locator(".blood-letter")).toHaveCount(0);
 	});
 
-	test("roughly a tenth of the article's letters are chosen", async ({
+	test("roughly a tenth of the heading letters are chosen", async ({
 		page,
 	}) => {
 		await page.goto(`${ARTICLE}?seasonal=halloween`);
@@ -37,14 +38,113 @@ test.describe("seasonal effects", () => {
 
 		const chosen = await drips(page).count();
 		const letters = await page
-			.locator(".blog-content")
-			.evaluate((el) => (el.textContent?.match(/\p{L}/gu) ?? []).length);
+			.locator(headings)
+			.evaluateAll((elements) =>
+				elements.reduce(
+					(total, el) =>
+						total + (el.textContent?.match(/\p{L}/gu) ?? []).length,
+					0,
+				),
+			);
 
-		// The script also skips sidenotes, stat blocks and the drop cap, so its
-		// pool is a little smaller than a raw text count.
+		// Allow for rounding when choosing from the smaller heading pool.
 		const ratio = chosen / letters;
 		expect(ratio).toBeGreaterThan(0.05);
 		expect(ratio).toBeLessThan(0.15);
+	});
+
+	test("only post titles and article headings are touched", async ({
+		page,
+	}) => {
+		await page.goto(`${ARTICLE}?seasonal=halloween&seasonalDensity=1`);
+		await expect(
+			page.locator(".page-title h1 .blood-letter").first(),
+		).toBeVisible();
+		await expect(
+			page.locator(".blog-content h2 .blood-letter").first(),
+		).toBeVisible();
+		expect(
+			await drips(page).evaluateAll((letters) =>
+				letters.every((letter) =>
+					letter.closest(
+						".page-title h1, .blog-content :is(h1, h2, h3, h4, h5, h6)",
+					),
+				),
+			),
+		).toBe(true);
+		await expect(page.locator(".blog-content p .blood-letter")).toHaveCount(0);
+	});
+
+	test("headings outside blog posts are untouched", async ({ page }) => {
+		await page.goto("/?seasonal=halloween&seasonalDensity=1");
+		await expect(page.locator("h1").first()).toBeVisible();
+		await expect(drips(page)).toHaveCount(0);
+	});
+
+	test("each heading starts with a visible drip", async ({ page }) => {
+		await page.goto("/blog/2026/10/noise-for-terrain/?seasonal=halloween");
+		await expect(
+			page.locator(".page-title h1 .blood-letter").first(),
+		).toBeVisible();
+		const starts = await page.locator(headings).evaluateAll((elements) =>
+			elements.map((heading) =>
+				[...heading.querySelectorAll<HTMLElement>(".blood-letter")].some(
+					(letter) => {
+						const cycle = Number.parseFloat(
+							letter.style.getPropertyValue("--blood-cycle"),
+						);
+						const delay = -Number.parseFloat(
+							letter.style.getPropertyValue("--blood-delay"),
+						);
+						return (
+							delay / cycle >= 0.025 &&
+							delay / cycle <= 0.105 &&
+							getComputedStyle(letter, "::after").animationName ===
+								"blood-trail"
+						);
+					},
+				),
+			),
+		);
+		expect(starts.length).toBeGreaterThan(1);
+		expect(starts.every(Boolean)).toBe(true);
+	});
+
+	test("every heading drips again each cycle within ten seconds", async ({
+		page,
+	}) => {
+		await page.goto("/blog/2026/10/noise-for-terrain/?seasonal=halloween");
+		await expect(page.locator(".blood-letter").first()).toBeVisible();
+		await expect(page.locator(".blood-letter").first()).toHaveCSS(
+			"animation-name",
+			"blood-tint",
+		);
+		const repeats = await page.locator(headings).evaluateAll((elements) =>
+			elements.map((heading) => {
+				const letter = heading.querySelector<HTMLElement>(".blood-letter");
+				if (!letter) return false;
+				const animations = letter.getAnimations({ subtree: true });
+				const trail = animations.find(
+					(animation) =>
+						(animation as CSSAnimation).animationName === "blood-trail",
+				);
+				if (!trail?.effect) return false;
+				const timing = trail.effect.getTiming();
+				const duration = Number(timing.duration);
+				if (duration > 10000 || timing.iterations !== Infinity) return false;
+				for (let cycle = 1; cycle <= 3; cycle++) {
+					for (const animation of animations) {
+						animation.pause();
+						animation.currentTime = duration * (cycle + 0.2) + timing.delay;
+					}
+					if (Number(getComputedStyle(letter, "::after").opacity) <= 0)
+						return false;
+				}
+				return true;
+			}),
+		);
+		expect(repeats.length).toBeGreaterThan(1);
+		expect(repeats.every(Boolean)).toBe(true);
 	});
 
 	test("density scales the number of chosen letters", async ({ page }) => {

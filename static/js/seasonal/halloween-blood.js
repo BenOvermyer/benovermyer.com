@@ -1,7 +1,7 @@
 import { RNG } from "../vendor/ironarachne-rng/index.js";
 
 /**
- * Halloween: a random share of the letters in the article prose flush blood
+ * Halloween: a random share of the letters in blog post headings flush blood
  * red, drip, release a falling droplet, then fade back. Each chosen letter
  * loops the whole sequence on its own randomised cycle, offset by a random
  * phase, so drips ripple across the page continuously rather than in lockstep.
@@ -14,8 +14,8 @@ import { RNG } from "../vendor/ironarachne-rng/index.js";
 const HAS_LETTER = /\p{L}/u;
 const LETTERS = /\p{L}/gu;
 
-// Only touch running prose; leave stat blocks, code, images and sidenotes be.
-const PROSE = "p, h1, h2, h3, h4, h5, h6, li, blockquote, figcaption, dd, dt";
+// Only touch post titles and article headings; leave running prose alone.
+const HEADINGS = "h1, h2, h3, h4, h5, h6";
 const SKIP =
 	"pre, code, script, style, .math, [data-sidenote], .osr-stat-block, .dress-image";
 
@@ -37,7 +37,7 @@ const DEFAULTS = {
 
 // Share of each letter's loop spent dripping; the rest is a lull. The
 // keyframe percentages in the stylesheet are built around this value.
-const ACTIVE_FRACTION = 0.25;
+const ACTIVE_FRACTION = 0.5;
 
 const STYLE_ID = "seasonal-halloween-blood";
 
@@ -53,19 +53,28 @@ export default function halloweenBlood(options = {}) {
 
 	ensureStylesheet();
 
-	const candidates = collectLetters(container);
-	const count = Math.min(
-		Math.round(candidates.length * settings.density),
-		settings.maxLetters,
-	);
-	const chosen = rng.shuffle(candidates).slice(0, count);
-
+	const headings = [
+		...document.querySelectorAll(".page-title h1"),
+		...container.querySelectorAll(HEADINGS),
+	];
 	const spans = [];
-	for (const [node, letters] of groupByNode(chosen)) {
-		// Wrap from the end so earlier character offsets stay valid.
-		letters.sort((a, b) => b.index - a.index);
-		for (const letter of letters) {
-			spans.push(wrapLetter(node, letter, rng, settings));
+	for (const heading of headings) {
+		const candidates = collectLetters(heading);
+		const count = Math.min(
+			settings.density > 0
+				? Math.max(1, Math.round(candidates.length * settings.density))
+				: 0,
+			settings.maxLetters - spans.length,
+		);
+		const chosen = rng.shuffle(candidates).slice(0, Math.max(0, count));
+		let startActive = true;
+		for (const [node, letters] of groupByNode(chosen)) {
+			// Wrap from the end so earlier character offsets stay valid.
+			letters.sort((a, b) => b.index - a.index);
+			for (const letter of letters) {
+				spans.push(wrapLetter(node, letter, rng, settings, startActive));
+				startActive = false;
+			}
 		}
 	}
 
@@ -91,7 +100,6 @@ function ensureStylesheet() {
 }
 
 function collectLetters(container) {
-	const dropCap = findDropCap(container);
 	const letters = [];
 	const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
 	let node = walker.nextNode();
@@ -99,9 +107,6 @@ function collectLetters(container) {
 	while (node) {
 		if (isEligible(node)) {
 			for (const match of node.nodeValue.matchAll(LETTERS)) {
-				if (dropCap && node === dropCap.node && match.index === dropCap.index) {
-					continue;
-				}
 				letters.push({
 					node,
 					index: match.index,
@@ -123,27 +128,9 @@ function isEligible(node) {
 	const parent = node.parentElement;
 	if (!parent) return false;
 	if (parent.closest(SKIP)) return false;
-	if (!parent.closest(PROSE)) return false;
+	if (!parent.closest(HEADINGS)) return false;
 
 	return HAS_LETTER.test(text);
-}
-
-// The first paragraph has a CSS drop cap on its first letter; wrapping that
-// letter in a span would disturb `::first-letter`, so we leave it alone.
-function findDropCap(container) {
-	const paragraph = container.querySelector(":scope > p");
-	if (!paragraph) return null;
-
-	const walker = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT);
-	let node = walker.nextNode();
-
-	while (node) {
-		const index = node.nodeValue.search(HAS_LETTER);
-		if (index >= 0) return { node, index };
-		node = walker.nextNode();
-	}
-
-	return null;
 }
 
 function groupByNode(letters) {
@@ -159,7 +146,7 @@ function groupByNode(letters) {
 	return groups;
 }
 
-function wrapLetter(node, letter, rng, settings) {
+function wrapLetter(node, letter, rng, settings, startActive) {
 	const span = document.createElement("span");
 	span.className = "blood-letter";
 	span.textContent = letter.char;
@@ -169,7 +156,8 @@ function wrapLetter(node, letter, rng, settings) {
 	span.style.setProperty("--blood-cycle", `${cycle.toFixed(2)}s`);
 	span.style.setProperty(
 		"--blood-delay",
-		`-${rng.float(0, cycle).toFixed(2)}s`,
+		// Start one letter per heading visibly dripping; stagger the others.
+		`-${(startActive ? rng.float(0.03, 0.1) * cycle : rng.float(0, cycle)).toFixed(2)}s`,
 	);
 	span.style.setProperty(
 		"--blood-width",
