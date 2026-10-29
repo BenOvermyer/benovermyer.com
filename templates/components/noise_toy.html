@@ -1,0 +1,17 @@
+{% component noise_toy(kind: string, title: string, caption: string) %}
+<figure class="blog-toy noise-toy" data-noise="{{ kind }}" aria-label="{{ title }} interactive heightmap">
+    <canvas class="toy-viewport" width="480" height="240" role="img" aria-label="{{ title }} heightmap: black is low, white is high. Enable JavaScript to generate the map.">Enable JavaScript to explore this heightmap.</canvas>
+    <fieldset class="toy-panel" disabled>
+        <legend>{{ title }} controls</legend>
+        <div class="toy-controls">
+            <label class="toy-field">Seed <input name="seed" type="number" min="0" max="999999" value="42" step="1"></label>
+            <button type="button" data-new-seed>New seed</button>
+            <label class="toy-field" for="{{ kind }}-size">Feature size <output data-value="size" aria-live="off">48</output><input id="{{ kind }}-size" name="size" type="range" min="12" max="96" value="48" step="1"></label>
+            <label class="toy-field" for="{{ kind }}-layers">Layers <output data-value="layers" aria-live="off">1</output><input id="{{ kind }}-layers" name="layers" type="range" min="1" max="5" value="1" step="1"></label>
+            <label class="toy-toggle"><input name="terrain" type="checkbox"> Terrain colors</label>
+            <label class="toy-field" for="{{ kind }}-sea">Sea level <output data-value="sea" aria-live="off">45%</output><input id="{{ kind }}-sea" name="sea" type="range" min="0" max="100" value="45" step="1" disabled></label>
+        </div>
+    </fieldset>
+    <figcaption>{{ caption }}</figcaption>
+</figure>
+{% endcomponent noise_toy %}

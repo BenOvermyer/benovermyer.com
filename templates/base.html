@@ -53,6 +53,10 @@
             type="module"
             src="{{ get_url(path='js/seasonal/index.js') | safe }}"
         ></script>
+        {% if page?.extra?.interactive_toys %}
+        <link rel="stylesheet" href="{{ get_url(path='blog-toys.css') | safe }}" />
+        <script type="module" src="{{ get_url(path='js/blog-toys.js') | safe }}"></script>
+        {% endif %}
         {% if page?.extra?.render_math %}
         <script
             defer
