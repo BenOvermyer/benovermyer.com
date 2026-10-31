@@ -4,8 +4,8 @@
  *
  * Each span sets --blood-cycle (its whole loop length) and --blood-delay (a
  * negative offset so letters are out of phase). The drip fills the first
- * quarter of the loop (see ACTIVE_FRACTION in the script); the remaining
- * three quarters are a lull at the letter's normal colour. The three
+ * half of the loop (see ACTIVE_FRACTION in the script); the remaining
+ * half is a lull at the letter's normal colour. The three
  * animations below share those two variables so the phases stay in step.
  */
 
@@ -28,7 +28,7 @@
 .blood-letter {
 	position: relative;
 	color: var(--blood-normal);
-	animation: blood-tint var(--blood-cycle, 15s) linear var(--blood-delay, 0s)
+	animation: blood-tint var(--blood-cycle, 8s) linear var(--blood-delay, 0s)
 		infinite;
 }
 
@@ -36,13 +36,13 @@
 	0% {
 		color: var(--blood-normal);
 	}
-	3% {
+	6% {
 		color: var(--blood-ink);
 	}
-	15% {
+	30% {
 		color: var(--blood-ink);
 	}
-	25%,
+	50%,
 	100% {
 		color: var(--blood-normal);
 	}
@@ -65,7 +65,7 @@
 	);
 	transform: scaleY(0);
 	transform-origin: top center;
-	animation: blood-trail var(--blood-cycle, 15s) ease-in var(--blood-delay, 0s)
+	animation: blood-trail var(--blood-cycle, 8s) ease-in var(--blood-delay, 0s)
 		infinite;
 	pointer-events: none;
 }
@@ -75,22 +75,22 @@
 		transform: scaleY(0);
 		opacity: 0;
 	}
-	2.5% {
+	5% {
 		opacity: 1;
 	}
-	10% {
+	20% {
 		transform: scaleY(1);
 		opacity: 1;
 	}
-	13.8% {
+	27.6% {
 		transform: scaleY(1);
 		opacity: 1;
 	}
-	22% {
+	44% {
 		transform: scaleY(1);
 		opacity: 0;
 	}
-	25%,
+	50%,
 	100% {
 		transform: scaleY(0.2);
 		opacity: 0;
@@ -109,22 +109,22 @@
 	border-radius: 50%;
 	background: var(--blood-droplet);
 	opacity: 0;
-	animation: blood-droplet var(--blood-cycle, 15s) ease-in
-		var(--blood-delay, 0s) infinite;
+	animation: blood-droplet var(--blood-cycle, 8s) ease-in var(--blood-delay, 0s)
+		infinite;
 	pointer-events: none;
 }
 
 @keyframes blood-droplet {
 	0%,
-	11% {
+	22% {
 		opacity: 0;
 		transform: translateY(0) scale(0.5);
 	}
-	13% {
+	26% {
 		opacity: 1;
 		transform: translateY(1px) scale(1);
 	}
-	25%,
+	50%,
 	100% {
 		opacity: 0;
 		transform: translateY(var(--blood-fall, 20px)) scale(0.8);

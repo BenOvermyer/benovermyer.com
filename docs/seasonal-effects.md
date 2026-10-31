@@ -27,7 +27,9 @@ across the new year (useful for winter holidays).
 
 Window: October 15 – November 1.
 
-Ten percent of the letters in the blog article prose are chosen at random.
+Ten percent of the letters in blog post titles and article headings are chosen
+at random, with at least one letter per heading when density is above zero
+and the letter cap allows it. Each heading starts with a visible drip and repeats it every 6.8–9.6 seconds.
 Each chosen letter flushes blood red, stretches a drip downward, releases a
 falling droplet, then fades back to normal once the droplet has separated —
 and then loops the whole sequence on its own randomised cycle, offset by a
@@ -35,9 +37,9 @@ random phase, so drips ripple across the page continuously instead of firing
 together. Each choice is wrapped once in a `<span>` and driven entirely by
 infinite CSS animations, so there are no timers to manage.
 
-The drip fills the first quarter of each letter's loop; the rest is a lull at
-the letter's normal colour. Code blocks, stat blocks, images, sidenotes and the
-first-paragraph drop cap are left alone, and the effect is skipped entirely for
+The drip fills the first half of each letter's loop; the rest is a lull at
+the letter's normal colour. Body text, code blocks, stat blocks, images,
+sidenotes and headings on other pages are left alone, and the effect is skipped entirely for
 visitors who prefer reduced motion.
 
 Its settings (defaults in `static/js/seasonal/halloween-blood.js`):
@@ -46,8 +48,8 @@ Its settings (defaults in `static/js/seasonal/halloween-blood.js`):
 | ------------- | ------- | --------------------------------------------------- |
 | `density`     | `0.1`   | Share of eligible letters chosen (`0.1` = 10%).      |
 | `maxLetters`  | `600`   | Safety cap on how many letters are chosen.           |
-| `minDuration` | `3.4`   | Shortest drip, in seconds; the full loop is 4× this. |
-| `maxDuration` | `4.8`   | Longest drip, in seconds; the full loop is 4× this.  |
+| `minDuration` | `3.4`   | Shortest drip, in seconds; the full loop is 2× this. |
+| `maxDuration` | `4.8`   | Longest drip, in seconds; the full loop is 2× this.  |
 | `minWidth`    | `1.2`   | Narrowest drip trail, in pixels.                     |
 | `maxWidth`    | `2.8`   | Widest drip trail, in pixels.                        |
 | `minLength`   | `8`     | Shortest drip trail, in pixels.                      |
