@@ -3,24 +3,24 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** October 24, 2026
+**Updated:** October 31, 2026
 
 ### What I’m reading
 
-- Downbelow Station by C.J. Cherryh
+- Fuzzy Nation by John Scalzi
 
 ### What I’m listening to
 
-- silence
+- The Secret Garden by µ-Ziq & Mrs Jynx
 
 ### What I’m watching
 
 - Avatar: Seven Havens
-- Fairy Tail
+- Wistoria: Wand and Sword
 
 ### What I’m learning
 
-- Procedural generation systems
+- L-systems
 - Brazilian Portuguese
 
 ### What I’m making
@@ -30,6 +30,6 @@ description = "My current focus and what I'm working on"
 
 ### What I'm playing
 
-- Final Fantasy XIV
 - Overwatch
 - Dune: Awakening
+- Monster Train 2
