@@ -27,6 +27,7 @@ I started doing this in 2019, so previous years are not included.
 16. _Unsouled_ by Will Wight
 17. _The End of All Things_ by John Scalzi
 18. _Downbelow Station_ by C. J. Cherryh
+19. _Fuzzy Nation_ by John Scalzi
 
 ## 2025
 
