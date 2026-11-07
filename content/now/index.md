@@ -3,24 +3,23 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** October 31, 2026
+**Updated:** November 7, 2026
 
 ### What I’m reading
 
-- Fuzzy Nation by John Scalzi
+- Redshirts by John Scalzi
 
 ### What I’m listening to
 
-- The Secret Garden by µ-Ziq & Mrs Jynx
+- Ringing Through the Silence by Gustavo Denouard
 
 ### What I’m watching
 
 - Avatar: Seven Havens
-- Wistoria: Wand and Sword
 
 ### What I’m learning
 
-- L-systems
+- 3D modeling in Blender
 - Brazilian Portuguese
 
 ### What I’m making
@@ -30,6 +29,6 @@ description = "My current focus and what I'm working on"
 
 ### What I'm playing
 
-- Overwatch
+- World of Warcraft: Forever
 - Dune: Awakening
 - Monster Train 2
