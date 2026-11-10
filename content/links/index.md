@@ -11,9 +11,8 @@ Want to link to me? You can use this 88x31 button, if you're so inclined:
 
 # My Sites
 
-- [My Now page](https://dungeonhack.omg.lol/now) - what I'm up to right this moment; hosted on my [omg.lol](https://omg.lol) site, and kept up to date.
 - [dungeonHack's Gaming Corner](https://dungeonhack.neocities.org/) - my NeoCities site
-- [Iron Arachne](https://ironarachne.com/) - my primary hobby project.
+- [Iron Arachne](https://ironarachne.com/) - the game studio I'm working on.
 - [Tilde Town ~sithlord](https://tilde.town/~sithlord/) - my "tilde" website where I post random experiments and toys.
 - [Tabletop Role-Playing Game Generators](https://www.rpggen.dev/) - a web directory I maintain for TTRPG content generators.
 
