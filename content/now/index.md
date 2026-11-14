@@ -3,28 +3,28 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** November 7, 2026
+**Updated:** November 14, 2026
 
 ### What I’m reading
 
-- Redshirts by John Scalzi
+- A History of Canada in Ten Maps by Adam Shoalts
 
 ### What I’m listening to
 
-- Ringing Through the Silence by Gustavo Denouard
+- Static Noise of the City I by Gustavo Denouard
 
 ### What I’m watching
 
-- Avatar: Seven Havens
+- nothing right now, I'm between shows
 
 ### What I’m learning
 
 - 3D modeling in Blender
-- Brazilian Portuguese
+- how to create mental maps of the real world
 
 ### What I’m making
 
-- The Regions update for Iron Arachne
+- A simple roguelike
 - A mecha autobattler
 
 ### What I'm playing
@@ -32,3 +32,4 @@ description = "My current focus and what I'm working on"
 - World of Warcraft: Forever
 - Dune: Awakening
 - Monster Train 2
+- Overwatch
