@@ -21,43 +21,57 @@ This page collects my professional roles, business and creative work, and educat
 
 _June 2026 to present_
 
-I work on a sensor- and AI-based system intended to reduce firefighters' cancer risk. My work spans planning, design, full-stack development, and verification. I review AI-generated code for correctness, performance, and alignment with project requirements.
+I work on a sensor- and AI-based system intended to reduce firefighters' cancer risk. My work spans planning, design, full-stack development, and verification. I review AI-generated code for correctness, performance, and alignment with project requirements. I also develop guidelines and guardrails to keep AI agents on task and reduce rework. The stack includes TypeScript and React for web applications, Swift for iOS apps, Python for APIs, GitHub Actions for CI, and AWS for infrastructure.
+
+I set up a local OpenTofu workflow for the project's AWS infrastructure, updated the AWS provider locally to support `aws login`, and identified and reported a missing IAM permission in the developer access role.
 
 ### Backend Engineer Intern at Nutraforge
 
 _September 2025 to December 2025_
 
-While studying at Memorial University, I took an internship working as a backend and devops engineer at Nutraforge. The work was mostly automation and monitoring setup, with some backend development on two of the APIs behind the company's mobile app.
+While studying at Memorial University, I took an internship working as a backend and devops engineer at Nutraforge. The work was mostly automation and monitoring setup, with some backend development on two of the APIs behind the company's mobile app. The stack was Typescript, Node.js, and AWS.
 
 ### Senior Platform Engineer at Apiture
 
 _July 2021 to July 2025_
 
-I helped build and design the platform and infrastructure that underlie Apiture's services. I abstracted away the AWS and Docker infrastructure so app developers could build for the platform and not need to understand infrastructure themselves. Often I wore multiple hats - architect, coder, mentor, troubleshooter, sounding board, and others. Among my achievements here, I architected and built out a Wordpress hosting system that used ECS, EFS, and RDS for backing services and Terraform, Python, and Jenkins for automation.
+I was one of two platform engineering leads, providing technical direction and mentoring to five platform engineers. I built deployment tooling that handled the details of AWS and Docker for application teams. Internally developed services ran in containers on Amazon ECS and Kubernetes.
+
+- **WordPress hosting.** Architected and built a customer-site hosting platform on Amazon ECS, EFS, and RDS. Automated site launches and administration with Terraform, Python, Jenkins, and WP-CLI. Migrated the production database to private subnets and launched six customer sites in a single week.
+- **Continuous delivery.** Maintained the shared Jenkins pipelines for a monorepo used by multiple development teams. Built and maintained containerized Jenkins build agents, added automated pull request creation to the shared Jenkins library, and updated operations pipelines to use prebuilt CLI releases. Worked with the Chief API Officer to integrate automated OpenAPI compliance checks and testing into CI/CD and to evaluate and deploy API gateways.
+- **Observability.** Moved Grafana deployments into Terraform, including replacing a shared instance with the new deployment. Rebuilt the production Vector log collection servers and added Prometheus monitoring for tagged EC2 instances, Jenkins, and F5 BIG-IP load balancers. Rewrote the Pingdom data ingester with unit tests and outlier filtering, and shipped a 12-month uptime history for the status dashboard.
+- **AWS automation and resilience.** Migrated an automated billing workflow to shared infrastructure, converted DynamoDB tables for an internal administration service to global tables across environments, and upgraded login and secrets commands in the internal Go CLI to AWS SDK for Go v2.
+- **Production operations and security.** Participated in the on-call rotation, disaster recovery exercises, and monthly overnight AMI patching. Helped mitigate at least two major attacks using F5 load balancers, implemented OWASP Top 10 protections for hosted sites, and automated ingestion of Qualys scan results.
+- **Engineering practices.** Introduced requirements documents and kickoff meetings for platform projects, wrote RFCs for internal tools and infrastructure changes, and helped interview and onboard platform engineers.
 
 ### DevOps Consultant at Solution Design Group
 
 _May 2018 to July 2021_
 
-I worked as a senior DevOps consultant to enable enterprise clients to meet their cloud infrastructure, automation, and containerization needs. In this capacity, I managed Docker Swarm and Kubernetes, architected infrastructure on AWS and Azure, converted legacy VMs into containerized workloads, and coached clients on best practices. I also ran the internal devops and tabletop games communities and volunteered for additional ad hoc community leadership roles occasionally.
+I worked as a senior DevOps consultant to enable enterprise clients to meet their cloud infrastructure, automation, and containerization needs. In this capacity, I managed Docker Swarm and Kubernetes, architected infrastructure on AWS and Azure, converted legacy VMs into containerized workloads, and coached clients on best practices. I built a command line tool in Go to interact with the Portainer API to enable programmatic automation of Docker Swarm operations. I also ran the internal devops and tabletop games communities and volunteered for additional ad hoc community leadership roles occasionally.
 
 ### DevOps Engineer at Spok, Inc
 
 _November 2017 to May 2018_
 
-I helped build and automate systems to keep Spok at the forefront of secure healthcare communications technology. My focus was on monitoring and alerting systems, but I also worked extensively with AWS and Jenkins CI/CD. I discovered and helped mitigate the effects from an AWS breach.
+I helped build and automate systems to keep Spok at the forefront of secure healthcare communications technology. My focus was on monitoring and alerting systems, but I also worked extensively with AWS and Jenkins CI/CD. I assisted an executive in prototyping and deploying a Matrix-based secure chat solution for use internally. I discovered and helped mitigate the effects from an AWS breach.
 
 ### Digital Manager, Operations at the Minneapolis Star Tribune
 
 _September 2015 to November 2017_
 
-I managed the operations team for the digital department at the Star Tribune. I oversaw and guided the implementation and maintenance of their digital infrastructure, as well as lead initiatives to improve performance, reliability, cost effectiveness, and general awesomeness of the same. As a technical manager, roughly half of my time was spent doing the technical work alongside my direct reports.
+I managed the Star Tribune's digital operations team and spent roughly half my time doing hands-on engineering alongside my direct reports. I oversaw the implementation and maintenance of the digital infrastructure and led initiatives to improve performance, reliability, and cost efficiency.
+
+- **Infrastructure and deployments.** Led the adoption of AWS CloudFormation and started the transition from direct EC2 deployments to Docker containers on Amazon ECS. The APIs that delivered content from the proprietary CMS to the public website eventually moved to ECS.
+- **Content delivery and database operations.** Managed Cloudflare for the public website and was responsible for MongoDB index tuning and backup and restore procedures.
 
 ### Senior Software Engineer at the Minneapolis Star Tribune
 
 _September 2013 to September 2015_
 
-I worked on a variety of systems to keep the [Twin Cities' best newspaper](http://www.startribune.com) on the front edge of the digital frontier. Foremost, I was the lead operations engineer responsible for architecting the infrastructure for the Star Tribune's newly-rebuilt 2015 web platform. I built out AWS infrastructure using Ansible and designed the system to be scalable enough that it was able to weather the onslaught of traffic in the wake of Prince's death.
+I led infrastructure design for the Star Tribune's 2015 website rebuild and provisioned the AWS environment with Ansible. I used Classic Load Balancers to distribute traffic and configured EC2 Auto Scaling groups with CloudWatch alarms and resource-based scaling policies to add capacity. The platform later handled six times its normal daily traffic following Prince's death.
+
+I also built the obituary API from scratch in PHP, using Laravel as the framework. It was one of the APIs that delivered content from the proprietary CMS to the public website.
 
 ### Senior Web Developer at Sportsdigita
 
@@ -75,7 +89,7 @@ In addition to my duties as a lead developer, I managed the IT and development s
 
 _June 2011 to June 2011_
 
-I worked on telecommunications back end software using C# and C++.
+I worked on telecommunications back end software using C# and C++. The role ended when headquarters reversed the local office's decision to hire our group of developers because the hiring had proceeded without corporate approval.
 
 ### Web Developer at Stinger Ghaffarian Technologies (USGS Eros Data Center)
 
