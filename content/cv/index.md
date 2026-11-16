@@ -23,8 +23,6 @@ _June 2026 to present_
 
 I work on a sensor- and AI-based system intended to reduce firefighters' cancer risk. My work spans planning, design, full-stack development, and verification. I review AI-generated code for correctness, performance, and alignment with project requirements. I also develop guidelines and guardrails to keep AI agents on task and reduce rework. The stack includes TypeScript and React for web applications, Swift for iOS apps, Python for APIs, GitHub Actions for CI, and AWS for infrastructure.
 
-I set up a local OpenTofu workflow for the project's AWS infrastructure, updated the AWS provider locally to support `aws login`, and identified and reported a missing IAM permission in the developer access role.
-
 ### Backend Engineer Intern at Nutraforge
 
 _September 2025 to December 2025_

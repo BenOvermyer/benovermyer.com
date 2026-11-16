@@ -15,13 +15,13 @@ I build web applications and the platforms that support them. My background span
 
 _June 2026–present_
 
-Plan, design, develop, and verify a sensor- and AI-based system intended to reduce firefighters' cancer risk. Review AI-generated code for correctness, performance, and project requirements.
+Plan, design, develop, and verify a sensor- and AI-based system intended to reduce firefighters' cancer risk. Review AI-generated code for correctness, performance, and project requirements, and develop guidelines that keep AI agents on task. Work across React and TypeScript web apps, Swift iOS apps, Python APIs, GitHub Actions, and AWS.
 
 ### Backend Engineer Intern · Nutraforge
 
 _September–December 2025_
 
-Built automation and monitoring systems and contributed backend development to two APIs behind the company's mobile app.
+Set up automation and monitoring and contributed backend development to two APIs behind the company's mobile app.
 
 ### Senior Platform Engineer · Apiture
 
@@ -45,7 +45,7 @@ Led operations for the digital department after serving as a senior software eng
 
 ## Skills
 
-**Engineering:** TypeScript, Python, Go, PHP, Svelte, backend development, AWS, Terraform, containers, performance, and observability.
+**Engineering:** TypeScript, Python, Go, PHP, Swift, React, Svelte, backend development, AWS, Terraform, containers, performance, and observability.
 
 **Leadership:** Systems architecture, mentoring, team leadership, and communication across technical and nontechnical audiences.
 
