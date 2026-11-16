@@ -33,7 +33,7 @@ Designed platform services that let application developers work without managing
 
 _May 2018–July 2021_
 
-Helped enterprise clients modernize cloud infrastructure and delivery. Worked across AWS, Azure, Docker Swarm, and Kubernetes; converted legacy virtual machines into containerized workloads and coached client teams.
+Helped enterprise clients modernize cloud infrastructure and delivery. Managed Docker Swarm environments, began testing Kubernetes clusters near the end of my tenure, converted legacy virtual machines into containerized workloads, and coached client teams across AWS and Azure engagements. Earned SDG's top company award in 2019 and 2020; a client expanded its SDG engagement because of my performance.
 
 ### Digital Operations and Software Engineering · Minneapolis Star Tribune
 

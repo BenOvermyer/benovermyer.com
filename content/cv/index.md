@@ -48,7 +48,14 @@ I was one of two platform engineering leads, providing technical direction and m
 
 _May 2018 to July 2021_
 
-I worked as a senior DevOps consultant to enable enterprise clients to meet their cloud infrastructure, automation, and containerization needs. In this capacity, I managed Docker Swarm and Kubernetes, architected infrastructure on AWS and Azure, converted legacy VMs into containerized workloads, and coached clients on best practices. I built a command line tool in Go to interact with the Portainer API to enable programmatic automation of Docker Swarm operations. I also ran the internal devops and tabletop games communities and volunteered for additional ad hoc community leadership roles occasionally.
+I worked as a senior DevOps consultant for enterprise clients, helping them modernize cloud infrastructure, automate deployments, and move legacy VMs to containers. I managed Docker Swarm environments, began testing Kubernetes clusters with one client near the end of my tenure, and coached client teams on operational practices.
+
+- **Azure infrastructure and container operations.** Wrote and maintained Chef cookbooks and recipes for individual Linux servers, including Docker hosts. Managed internal servers and Nginx reverse proxies that routed traffic to Docker hosts, and experimented with Traefik. Troubleshot recurring Docker Swarm overlay network failures, restoring connectivity by moving affected containers to replacement networks.
+- **Containerization.** Wrote Dockerfiles and Docker Compose configurations to move legacy VM workloads into Docker Swarm.
+- **Deployment automation.** Built a Go command line tool that used the Portainer API to deploy and update Docker Swarm services. The tool was used in multiple Azure DevOps pipelines.
+- **AWS and GitLab.** Helped stand up and maintain an internal GitLab instance and its runners, which ran on EC2 and ECS. Worked on GitLab CI/CD pipelines for builds, tests, image publishing, and operational tasks.
+
+I received SDG's top company award in both 2019 and 2020. One client hired additional SDG consultants because it was pleased with my performance. I also ran the internal DevOps and tabletop games communities and occasionally volunteered for other community leadership roles.
 
 ### DevOps Engineer at Spok, Inc
 
