@@ -869,14 +869,22 @@
     }
   }
 
-  .mastodon-icon {
-    display: inline-block;
+  .account-icon {
     width: 1em;
     height: 1em;
-    position: relative;
-    inset-block-start: 0.25em;
-    background: url("mastodon-icon.svg") no-repeat center center;
-    background-size: contain;
+    vertical-align: -0.15em;
+    fill: currentColor;
+    flex: none;
+  }
+
+  .account-icon[fill="none"] {
+    fill: none;
+  }
+
+  .account-list a {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.35em;
   }
 
   table {

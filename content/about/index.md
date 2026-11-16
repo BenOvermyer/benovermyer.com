@@ -11,6 +11,8 @@ You can get in touch with me in a variety of ways. Email is best.
 
 **Mastodon:** {{<mastodon />}}[@skysong@floss.social](https://floss.social/@skysong)
 
+**Bluesky:** {{<bluesky />}}[@benovermyer.com](https://bsky.app/profile/benovermyer.com)
+
 **LinkedIn:** [benovermyer](https://www.linkedin.com/in/benovermyer/) _(included only because most employers expect it)_
 
 ## Professional Background
