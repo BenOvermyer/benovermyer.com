@@ -13,6 +13,10 @@ You can get in touch with me in a variety of ways. Email is best.
 
 **Bluesky:** {{<bluesky />}}[@benovermyer.com](https://bsky.app/profile/benovermyer.com)
 
+**Facebook:** {{<facebook />}}[ben.overmyer](https://www.facebook.com/ben.overmyer)
+
+**Instagram:** {{<instagram />}}[@ben.overmyer](https://www.instagram.com/ben.overmyer/)
+
 **LinkedIn:** [benovermyer](https://www.linkedin.com/in/benovermyer/) _(included only because most employers expect it)_
 
 ## Professional Background
