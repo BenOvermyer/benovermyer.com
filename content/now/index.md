@@ -3,7 +3,7 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** November 14, 2026
+**Updated:** November 21, 2026
 
 ### What I’m reading
 
@@ -11,7 +11,7 @@ description = "My current focus and what I'm working on"
 
 ### What I’m listening to
 
-- Static Noise of the City I by Gustavo Denouard
+- Realms Long Forgotten by Daniel Deluxe
 
 ### What I’m watching
 
