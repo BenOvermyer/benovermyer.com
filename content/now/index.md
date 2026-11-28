@@ -3,7 +3,7 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** November 21, 2026
+**Updated:** November 28, 2026
 
 ### What I’m reading
 
@@ -11,21 +11,21 @@ description = "My current focus and what I'm working on"
 
 ### What I’m listening to
 
-- Realms Long Forgotten by Daniel Deluxe
+- an air purifier
 
 ### What I’m watching
 
-- nothing right now, I'm between shows
+- The Witch from Mercury
 
 ### What I’m learning
 
-- 3D modeling in Blender
-- how to create mental maps of the real world
+- animation in Blender
+- French
 
 ### What I’m making
 
-- A simple roguelike
 - A mecha autobattler
+- A simple roguelike
 
 ### What I'm playing
 
