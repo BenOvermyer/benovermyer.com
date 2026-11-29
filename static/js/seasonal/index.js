@@ -31,6 +31,12 @@ const EFFECTS = [
 		end: [11, 1],
 		load: () => import("./halloween-blood.js"),
 	},
+	{
+		id: "snow",
+		start: [11, 28],
+		end: [2, 29], // Exclusive, so leap day is always outside the season.
+		load: () => import("./snow.js"),
+	},
 ];
 
 function ordinal(month, day) {

@@ -60,6 +60,14 @@ Its settings (defaults in `static/js/seasonal/halloween-blood.js`):
 | `maxFall`     | `30`    | Longest droplet fall, in pixels.                     |
 | `seed`        | page    | RNG seed; defaults to page path plus today's date.   |
 
+### Snow (`snow`)
+
+From November 28 through February 28, small flakes drift behind the text in
+both light and dark mode. A light breeze carries the flakes sideways,
+occasionally easing or changing direction. The dates use the visitor's local time. Visitors
+who prefer reduced motion see the usual background. Preview the effect on
+any page with `?seasonal=snow`.
+
 ## Configuring an effect
 
 Override settings for the whole site by defining `window.seasonalEffects`

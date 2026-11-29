@@ -1,0 +1,49 @@
+.seasonal-snow {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  color: rgb(122 153 174 / 48%);
+}
+
+.snow-wind {
+  position: absolute;
+  inset: 0 -24px;
+  animation: snow-breeze 36s ease-in-out infinite;
+}
+
+.snow-wind > span {
+  position: absolute;
+  top: calc(-1 * var(--size));
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: currentColor;
+  animation: snow-fall linear infinite;
+}
+
+@keyframes snow-breeze {
+  0%, 100% { transform: translateX(0); }
+  22% { transform: translateX(20px); }
+  54%, 62% { transform: translateX(-14px); }
+  82% { transform: translateX(8px); }
+}
+
+@keyframes snow-fall {
+  to {
+    transform: translate(var(--drift), calc(100vh + var(--size)));
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .seasonal-snow {
+    color: rgb(225 238 250 / 42%);
+  }
+}
+
+@media print, (prefers-reduced-motion: reduce) {
+  .seasonal-snow {
+    display: none;
+  }
+}

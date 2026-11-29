@@ -9,6 +9,58 @@ const STAT_ARTICLE = "/blog/2018/11/on-gryphons-and-their-kin/";
 const headings = ".page-title h1, .blog-content :is(h1, h2, h3, h4, h5, h6)";
 const drips = (page: Page) => page.locator(".blood-letter");
 
+test.describe("winter snow", () => {
+	for (const [date, active] of [
+		["2027-11-27", false],
+		["2027-11-28", true],
+		["2028-01-01", true],
+		["2028-02-28", true],
+		["2028-02-29", false],
+		["2028-03-01", false],
+	] as const) {
+		test(`snow is ${active ? "on" : "off"} on ${date}`, async ({ page }) => {
+			await page.clock.setFixedTime(new Date(`${date}T12:00:00`));
+			await page.goto("/", { waitUntil: "networkidle" });
+			await expect(page.locator(".seasonal-snow")).toHaveCount(active ? 1 : 0);
+		});
+	}
+
+	test("flakes fall behind the article and respect reduced motion", async ({ page }) => {
+		await page.goto(`${ARTICLE}?seasonal=snow`);
+		const layer = page.locator(".seasonal-snow");
+		await expect(layer).toHaveAttribute("aria-hidden", "true");
+		await expect(layer).toHaveCSS("pointer-events", "none");
+		await expect(layer).toHaveCSS("z-index", "-1");
+		await expect(layer.locator("span").first()).toHaveCSS("animation-name", "snow-fall");
+		await page.emulateMedia({ reducedMotion: "reduce" });
+		await expect(layer).toBeHidden();
+		await page.reload({ waitUntil: "networkidle" });
+		await expect(layer).toHaveCount(0);
+	});
+
+	test("the breeze carries falling flakes in both directions", async ({ page }) => {
+		await page.goto("/?seasonal=snow");
+		const wind = page.locator(".snow-wind");
+		await expect(wind).toHaveCSS("animation-name", "snow-breeze");
+		const [start, right, left] = await wind.evaluate((element) => {
+			const [breeze] = element.getAnimations();
+			const flake = element.firstElementChild!;
+			// Hold one flake mid-fall to measure only the wind's contribution.
+			const [fall] = flake.getAnimations();
+			fall.pause();
+			fall.currentTime = 5000;
+			breeze.pause();
+			const cycle = Number(breeze.effect!.getTiming().duration);
+			return [0, 0.25, 0.6].map((phase) => {
+				breeze.currentTime = phase * cycle;
+				return flake.getBoundingClientRect().x;
+			});
+		});
+		expect(right).toBeGreaterThan(start);
+		expect(left).toBeLessThan(start);
+	});
+});
+
 test.describe("seasonal effects", () => {
 	test("can be disabled with ?seasonal=off", async ({ page }) => {
 		await page.goto(`${ARTICLE}?seasonal=off`);
