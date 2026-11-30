@@ -1,4 +1,8 @@
-{% component woodcut(path: string, alt: string = "") %}
+{% component woodcut(path: string, alt: string = "", id: string = "") %}
 {% set image = resize_image(path=path, width=420, op="fit_width") %}
-<img src="{{ image.url }}" {% if alt %}alt="{{ alt }}"{% endif %} class="woodcut" loading="lazy" />
+{% if not id %}
+    {% set stem = path | split(pat="/") | last | split(pat=".") | first %}
+    {% set id = "fig-" ~ stem %}
+{% endif %}
+<a id="{{ id }}" href="#{{ id }}"{% if not alt %} aria-label="Permalink to woodcut"{% endif %}><img src="{{ image.url }}" alt="{{ alt }}" class="woodcut" loading="lazy" /></a>
 {% endcomponent woodcut %}

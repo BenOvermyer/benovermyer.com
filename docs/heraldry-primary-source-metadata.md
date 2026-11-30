@@ -240,6 +240,4 @@ arrays mean no entries have been established, not proof that none exist.
 TOML has no null value. Reserve Zola's top-level `date` for site publication;
 historical dates stay in `work_date` and `edition_date`.
 
-The later citation task will define passage and image citation formats. This
-scheme preserves source locators and stable identifiers so those formats can
-be added without changing the record boundaries.
+See the [editorial guidelines](heraldry-editorial-guidelines.md) for transcription decisions, evidence for mirroring an item, and stable passage and image locators.
