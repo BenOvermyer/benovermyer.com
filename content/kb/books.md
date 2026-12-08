@@ -29,6 +29,7 @@ I started doing this in 2019, so previous years are not included.
 18. _Downbelow Station_ by C. J. Cherryh
 19. _Fuzzy Nation_ by John Scalzi
 20. _Redshirts_ by John Scalzi
+21. _A History of Canada in Ten Maps_ by Adam Shoalts
 
 ## 2025
 
