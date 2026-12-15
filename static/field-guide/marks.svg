@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Small pen drawings, all on a 24-unit square. -->
+  <symbol id="home" viewBox="0 0 24 24">
+    <path d="M2 12 12 2l10 10M5 9v12h14V9M9 21v-5a3 3 0 0 1 6 0v5M16 6V3h3v6"/><circle cx="12" cy="9" r="1"/>
+  </symbol>
+  <symbol id="blog" viewBox="0 0 24 24">
+    <path d="M3 22Q10 10 17 7M6 17C6 9 9 4 22 2l-3 8-5 2 4 .5Q15 17 6 17Z"/>
+  </symbol>
+  <symbol id="work" viewBox="0 0 24 24">
+    <path d="m2 20 12-12 2 2L4 22ZM11 6l4-4q6 1 7 7l-4-2-4 3Zm-8 0V3h3l3 5-1 1ZM13 16l5 5q4 2 3-2l-6-6M8 9l2 2"/>
+  </symbol>
+  <symbol id="kb" viewBox="0 0 24 24">
+    <path d="M12 7Q8 3 2 4v14q6-1 10 2 4-3 10-2V4q-6-1-10 3v13M5 8l4 1m-4 3 4 1m6-4 4-1m-4 5 4-1"/>
+  </symbol>
+  <symbol id="heraldry" viewBox="0 0 24 24">
+    <path d="M3 3q9 2 18 0v8q0 7-9 11-9-4-9-11ZM3 13l9-6 9 6M5 16l7-4 7 4"/>
+  </symbol>
+  <symbol id="recipe" viewBox="0 0 24 24">
+    <path d="M3 9h18v2H3zM6 11c-7 12 19 12 12 0M7 19l-1 3m11-3 1 3M8 6c-3-2 2-2 0-5m4 5c-1-1 2-2 1-4m3 7 5-6M6 15l1 2"/>
+  </symbol>
+  <symbol id="about" viewBox="0 0 24 24">
+    <circle cx="12" cy="8" r="5"/><path d="M3 21q0-7 9-7t9 7Z"/>
+  </symbol>
+  <symbol id="now" viewBox="0 0 24 24">
+    <path d="M4 2h16M4 22h16M6 2q0 7 5 10-5 3-5 10M18 2q0 7-5 10 5 3 5 10M8 7h8M8 21l4-4 4 4"/>
+  </symbol>
+  <symbol id="uses" viewBox="0 0 24 24">
+    <path d="m2 12 6-2 1 4-6 2zm6-4 6-2 2 7-6 2zm6-4 6-2 3 10-6 2zM12 14v7m-5 0 5-7 6 7"/>
+  </symbol>
+  <symbol id="links" viewBox="0 0 24 24">
+    <path d="M12 2v2m0 5v2m0 5v6M3 4h16l3 2.5L19 9H3zm18 7H5l-3 2.5L5 16h16z"/>
+  </symbol>
+  <symbol id="die" viewBox="0 0 24 24">
+    <path d="m12 1 10 6v11l-10 5-10-5V7Zm0 0L4 15h16ZM2 7l6 .5M22 7l-6 .5M2 18l2-3 8 8 8-8 2 3"/>
+  </symbol>
+</svg>

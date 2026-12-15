@@ -1,0 +1,10 @@
+{% component guide_link(path: string, label: string, current: string) %}
+{% set icon = path | replace(from="/", to="") %}
+{% set parts = current | split(pat="/") %}
+<li>
+    <a href="{{ path }}"{% if current == path %} aria-current="page"{% elif path != "/" and parts[1] == icon %} aria-current="location"{% endif %}>
+        <svg class="pen" aria-hidden="true"><use href="/field-guide/marks.svg#{% if icon %}{{ icon }}{% else %}home{% endif %}"/></svg>
+        {{ label }}
+    </a>
+</li>
+{% endcomponent guide_link %}

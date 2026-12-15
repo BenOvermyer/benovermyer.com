@@ -3,60 +3,59 @@
 {% block socialmediatitle %}Ben Overmyer, Human{% endblock %}
 {% block title %}Ben Overmyer, Human{% endblock %}
 
-{% block hero %}
-<header class="hero">
-    <h1>Ben Overmyer</h1>
-	<p class="subtitle">Software Developer, Artist, Gamer, Tinkerer, Wrangler of Cats</p>
-</header>
-{% endblock %}
+{% block bodyclass %}home{% endblock %}
 
 {% block content %}
+<header class="masthead">
+    <div class="nameplate">
+        <svg viewBox="-32 -32 64 64" aria-hidden="true">
+            <circle r="21" fill="none" stroke="currentColor"/>
+            <path d="M-16-16 0-6 16-16 6 0 16 16 0 6-16 16-6 0Z" fill="currentColor"/>
+            <path d="M0-32 6-6 30 0 6 6 0 32-6 6-30 0-6-6Z" fill="var(--paper)" stroke="currentColor"/>
+            <path d="M0-32V0H30L6-6ZM0 32V0H-30L-6 6Z" fill="var(--accent-color)"/>
+        </svg>
+        <h1>Ben Overmyer</h1>
+        <svg class="moon" viewBox="-32 -32 64 64" role="img" aria-label="Moon">
+            <title>Moon</title>
+            <circle r="25" stroke="currentColor" stroke-dasharray="1 4" fill="none"/>
+            <circle r="19" fill="#1d3945" stroke="currentColor"/>
+            <path fill="#ffda84" d="M0-18A18 18 0 0 1 0 18A10 18 0 0 0 0-18"/>
+            <path fill="currentColor" d="m-22-25 2 6 5 2-5 1-2 6-2-6-5-1 5-2zm43 31 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z"/>
+        </svg>
+    </div>
+    <p>Software Developer, Artist, Gamer, Tinkerer, Wrangler of Cats</p>
+</header>
 
-<picture class="float-left">
-    <source srcset="https://files.benovermyer.com/images/2025-07-19-me.webp" type="image/webp">
-    <source srcset="https://files.benovermyer.com/images/2025-07-19-me.jpg" type="image/jpeg">
-    <img src="https://files.benovermyer.com/images/2025-07-19-me.jpg" alt="Photo of Ben" width="512" height="512" class="photo" />
-</picture>
+<nav class="atlas" aria-label="Explore the island">
+    <picture>
+        <source media="(prefers-color-scheme: dark)"
+                srcset="/field-guide/island-night-small.webp 1086w, /field-guide/island-night.webp 2172w"
+                sizes="(max-width: 800px) 94vw, 865px">
+        <img src="/field-guide/island.webp" width="2172" height="724" alt="" fetchpriority="high"
+             srcset="/field-guide/island-small.webp 1086w, /field-guide/island.webp 2172w"
+             sizes="(max-width: 800px) 94vw, 865px">
+    </picture>
+    <a href="/blog/" class="tower"><span>Blog</span></a>
+    <a href="/work/" class="mill"><span>Works</span></a>
+    <a href="/kb/" class="library"><span>Notes</span></a>
+    <a href="/heraldry/" class="castle"><span>Heraldry</span></a>
+    <a href="/recipe/" class="cottage"><span>Recipes</span></a>
+</nav>
 
-<p>
-	Hi, I’m Ben. I like figuring out how things work, then making things of my own.
-</p>
-<p>
-	I build and maintain software for the web. Outside work, I make <a href="https://ironarachne.com">tools for tabletop games and worldbuilding</a>, and follow my curiosity into art, heraldry, and whatever else catches my attention. This site is a home for the things I’ve made and the things I’m still learning.
-</p>
-<p>Find me elsewhere:</p>
+<div class="welcome">
+    <a href="/about/" class="portrait"><img src="/field-guide/ben.webp" width="512" height="512" alt="More about Ben"></a>
+    <p>Hi, I’m Ben. I like figuring out how things work, then making things of my own.</p>
+    <p>I build and maintain software for the web. Outside work, I make <a href="https://ironarachne.com">tools for tabletop games and worldbuilding</a>, and follow my curiosity into <a href="/work/art/">art</a>, <a href="/heraldry/">heraldry</a>, and whatever else catches my attention.</p>
+</div>
 
-<h2>Social media</h2>
-<ul class="account-list">
-    <li><a href="https://floss.social/@skysong" rel="me">{{<mastodon />}} Mastodon</a></li>
-    <li><a href="https://bsky.app/profile/benovermyer.com" rel="me">{{<bluesky />}} Bluesky</a></li>
-    <li><a href="https://www.facebook.com/ben.overmyer" rel="me">{{<facebook />}} Facebook</a></li>
-    <li><a href="https://www.instagram.com/ben.overmyer/" rel="me">{{<instagram />}} Instagram</a></li>
-    <li><a href="https://www.linkedin.com/in/benovermyer/" rel="me">{{<linkedin />}} LinkedIn</a></li>
-</ul>
-
-<h2>Code forges</h2>
-<ul class="account-list">
-    <li><a href="https://worktree.ca/ben.overmyer" rel="me">{{<worktree />}} Worktree</a></li>
-    <li><a href="https://github.com/BenOvermyer" rel="me">{{<github />}} GitHub</a></li>
-</ul>
-
-<h2>Explore the site</h2>
-
-<ul>
-    <li><a href="/work">Things I've made</a> - software, tabletop games, art, and published work. Start with my <a href="/work/software">open-source projects</a> or <a href="/work/rpg/">RPGs</a>.</li>
-    <li><a href="/blog">Writing</a> - posts about projects, games, software, and the web. The topic guides below offer a few starting points.</li>
-    <li><a href="/kb">Working notes</a> - a knowledge base of subjects I'm learning about, from <a href="/kb/game-design">game design</a> to <a href="/kb/software-engineering">software engineering</a>.</li>
-    <li><a href="/heraldry">Heraldry</a> - notes, a glossary, and historical source texts for a subject I keep returning to.</li>
-    <li><a href="/recipe">Recipes</a> - things I've cooked and adjusted over time.</li>
-    <li><a href="/about">About me</a> - more background and contact information. For a snapshot of what I'm doing now, see <a href="/now">Now</a>.</li>
-</ul>
-
-<h2>Most Recent Blog Posts</h2>
-
+<h2>Recent writing</h2>
 {% set blog_posts = (get_section(path="blog/_index.md") | get(key="pages"))[:5] %}
-
 {{<blog_post_list pages={blog_posts} />}}
+<a class="archive" href="/blog/">More from the blog →</a>
+
+<h2>On my workbench</h2>
+<p>My <a href="/kb/game-design/procedural-campaign-setting/">notes on generating campaign settings</a> eventually grew into Iron Arachne. You can browse my <a href="/work/software/">open-source projects</a> and <a href="/work/rpg/">tabletop RPGs</a>, or see <a href="/now/">what I’m up to now</a>.</p>
+<p>I also keep working notes on <a href="/kb/game-design/">game design</a>, <a href="/kb/software-engineering/">software engineering</a>, and other subjects I’m learning about.</p>
 
 <h2>Read by topic</h2>
 
@@ -85,6 +84,17 @@
 </ul>
 
 <p>For a more personal look around, see <a href="/uses">what I use</a>, <a href="/links">sites I recommend</a>, or the <a href="/kb/books">books I've read</a>.</p>
+
+<h2>Find me elsewhere</h2>
+<ul class="account-list">
+    <li><a href="https://floss.social/@skysong" rel="me">{{<mastodon />}} Mastodon</a></li>
+    <li><a href="https://bsky.app/profile/benovermyer.com" rel="me">{{<bluesky />}} Bluesky</a></li>
+    <li><a href="https://www.facebook.com/ben.overmyer" rel="me">{{<facebook />}} Facebook</a></li>
+    <li><a href="https://www.instagram.com/ben.overmyer/" rel="me">{{<instagram />}} Instagram</a></li>
+    <li><a href="https://www.linkedin.com/in/benovermyer/" rel="me">{{<linkedin />}} LinkedIn</a></li>
+    <li><a href="https://worktree.ca/ben.overmyer" rel="me">{{<worktree />}} Worktree</a></li>
+    <li><a href="https://github.com/BenOvermyer" rel="me">{{<github />}} GitHub</a></li>
+</ul>
 
 <input type="hidden" name="proof-of-lol" value="proven90c5bb" />
 

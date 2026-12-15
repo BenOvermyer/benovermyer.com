@@ -74,33 +74,19 @@
             href="{{ get_url(path='js/katex.min.css') | safe }}"
         />
         {% endif %}
+        <script type="module" src="/js/field-guide.js"></script>
     </head>
 
     <body class="{% block bodyclass %}{% endblock %}">
-        <div class="banner"></div>
-        {% block hero %}{% endblock %}
+        <a class="skip" href="#main">Skip to content</a>
         <div class="layout-wrapper">
-            <div class="nav-container">
-                <nav>
-                    <ul>
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/about">About</a></li>
-                        <li><a href="/blog">The Blog</a></li>
-                        <li><a href="/recipe">Recipes</a></li>
-                        <li><a href="/resume">Résumé</a></li>
-                        <li><a href="/cv/">CV</a></li>
-                        <li><a href="/work">My Works</a></li>
-                        <li><a href="/heraldry">Heraldry</a></li>
-                        <li><a href="/kb">Knowledge Base</a></li>
-                        <li><a href="/uses">Uses</a></li>
-                        <li><a href="/links">Links</a></li>
-                        <li><a href="/now">Now</a></li>
-                    </ul>
-                </nav>
-            </div>
-            <section class="content-container">{% block content %} {% endblock %}</section>
+            {% include "navigation.html" %}
+            <main id="main" class="content-container">{% block content %} {% endblock %}</main>
         </div>
         <footer>
+            <a class="endpiece" href="#main" aria-label="Back to the top">
+                <img src="/field-guide/sleeping-cat.svg" width="120" height="55" alt="">
+            </a>
             <p>
                 This site is made with
                 <a href="https://www.getzola.org">Zola</a>, my favorite static

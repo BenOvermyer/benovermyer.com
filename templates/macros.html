@@ -8,9 +8,9 @@
 {% endcomponent page_title %}
 
 {% component blog_post_list(pages) %}
-<ul>
+<ul class="journal">
 	{% for page in pages %}
-	<li>{{ page.date|date(format="%B %e, %Y") }} - <a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
+	<li><time datetime="{{ page.date | date(format='%Y-%m-%d') }}">{{ page.date | date(format="%b %e, %Y") }}</time> <a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
 	{% endfor %}
 </ul>
 {% endcomponent blog_post_list %}
