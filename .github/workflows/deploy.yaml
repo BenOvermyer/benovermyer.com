@@ -10,9 +10,6 @@ jobs:
       - name: Check out repository code
         uses: actions/checkout@v4
 
-      # install-action is not usable here: it hardcodes RUNNER_OS from the
-      # runner.os context, which the Worktree runner leaves empty, so the
-      # action bails with "unrecognized runner.os ''". Install Zola directly.
       - name: Install Zola
         env:
           ZOLA_VERSION: 0.23.4
@@ -34,7 +31,7 @@ jobs:
         run: zola build
 
       - name: Deploy to Bunny.net Storage
-        uses: https://github.com/ayeressian/bunnycdn-storage-deploy@v2.4.5
+        uses: ayeressian/bunnycdn-storage-deploy@v2.4.5
         with:
           source: ./public
           storageZoneName: ${{ secrets.BUNNY_STORAGE_ZONE_NAME }}
