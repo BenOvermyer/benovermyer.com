@@ -1,6 +1,11 @@
 import { test, expect } from "@playwright/test";
 
 test.describe("Visual regression tests", () => {
+	test.beforeEach(async ({ page }) => {
+		// Hold the moon at the same phase between screenshots.
+		await page.clock.setFixedTime(new Date("2026-12-15T12:00:00Z"));
+	});
+
 	test("homepage - desktop", async ({ page }) => {
 		await page.setViewportSize({ width: 1280, height: 800 });
 		await page.goto("/?seasonal=off");

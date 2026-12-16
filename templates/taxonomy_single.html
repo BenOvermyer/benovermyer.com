@@ -1,4 +1,7 @@
-{% extends "index.html" %}
+{% extends "base.html" %}
+
+{% block title %}{{ term.name | title }} | Ben Overmyer{% endblock %}
+{% block socialmediatitle %}{{ term.name | title }} | Ben Overmyer{% endblock %}
 
 {% block content %}
 {% set nice_name = term.name | replace(from="_", to=" ") | title %}

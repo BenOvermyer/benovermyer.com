@@ -6,6 +6,7 @@
 {% block content %}
 {{<page_title title={page.title} />}}
 <p class="blog-date">{{ page.date|date(format="%B %e, %Y") }}</p>
+<div class="reading-thread" hidden aria-hidden="true"><span></span></div>
 <div class="blog-layout">
     <div class="blog-content">
     {{ page.content | safe }}

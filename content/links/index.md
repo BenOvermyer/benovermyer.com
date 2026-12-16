@@ -5,9 +5,12 @@ description = "My personal web directory"
 
 This may have once been called a "web directory." What follows is a set of links to pages around the web that I find interesting.
 
-Want to link to me? You can use this 88x31 button, if you're so inclined:
+Want to link to me? You can use this 88×31 button, if you're so inclined.
 
-<img src="/button-88x31.gif" alt="88x31 animated gif image for my site">
+<a href="/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="/button-88x31.png">
+    <img src="/button-88x31.gif" width="88" height="31" alt="Ben Overmyer’s homepage" style="image-rendering: pixelated">
+</picture></a>
 
 # My Sites
 

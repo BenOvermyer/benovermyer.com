@@ -1,0 +1,56 @@
+{% set here = current_path | default(value="") %}
+<div class="nav-container">
+    <a class="bookplate" href="/" aria-label="Ben Overmyer, home">
+        <img src="/field-guide/bookplate.svg" alt="" width="144" height="149">
+        <span>Ben Overmyer</span>
+    </a>
+    <button hidden class="contents-toggle" aria-expanded="false" aria-controls="contents">Contents</button>
+    <nav id="contents" aria-label="Site">
+        <ul>
+            {{<guide_link path="/" label="Home" current={here} />}}
+            {{<guide_link path="/blog/" label="The Blog" current={here} />}}
+            {{<guide_link path="/work/" label="My Works" current={here} />}}
+            {{<guide_link path="/kb/" label="Working Notes" current={here} />}}
+            {{<guide_link path="/heraldry/" label="Heraldry" current={here} />}}
+            {{<guide_link path="/recipe/" label="Recipes" current={here} />}}
+        </ul>
+        <ul>
+            {{<guide_link path="/about/" label="About Me" current={here} />}}
+            {{<guide_link path="/now/" label="Now" current={here} />}}
+            {{<guide_link path="/uses/" label="Uses" current={here} />}}
+            {{<guide_link path="/links/" label="Links" current={here} />}}
+        </ul>
+        <div class="credentials">
+            <a href="/resume/"{% if here == "/resume/" %} aria-current="page"{% endif %}>Résumé</a>
+            <span aria-hidden="true">✦</span>
+            <a href="/cv/"{% if here == "/cv/" %} aria-current="page"{% endif %}>CV</a>
+        </div>
+    </nav>
+    {# A roll table. Resolve every entry at build time so a moved page can't silently break a roll. #}
+    {% set rolls = [
+        "@/blog/2018/11/on-gryphons-and-their-kin/index.md",
+        "@/recipe/hungarian-mushroom-soup.md",
+        "@/work/rpg/stargazer.md",
+        "@/heraldry/reading-legh-for-procedural-heraldry.md",
+        "@/kb/game-design/procedural-campaign-setting.md",
+        "@/work/art/index.md",
+        "@/blog/2026/10/noise-for-terrain/index.md",
+        "@/work/rpg/mysteries.md",
+        "@/recipe/cornbread.md",
+        "@/kb/books.md",
+        "@/blog/2022/07/word-generation-in-ironarachne/index.md",
+        "@/work/software.md",
+        "@/recipe/eggnog.md",
+        "@/heraldry/western-heraldry-glossary.md",
+        "@/blog/2026/04/building-a-custom-native-editor-for-my-blog/index.md",
+        "@/work/rpg/vox-draconis.md",
+        "@/blog/2026/09/japanese-vs-western-heraldry/index.md",
+        "@/recipe/channa-masala-tacos.md",
+        "@/blog/2026/09/iron-arachne-workshop-update/index.md",
+        "@/heraldry/tractatus-de-insigniis-et-armis-latin-english.md"
+    ] %}
+    <a class="surprise" href="/blog/" data-rolls="{% for roll in rolls %}{{ get_url(path=roll) | safe }} {% endfor %}">
+        <svg class="pen" aria-hidden="true"><use href="/field-guide/marks.svg#die"/></svg>
+        <span>Surprise me</span>
+    </a>
+</div>

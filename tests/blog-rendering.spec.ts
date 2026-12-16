@@ -106,22 +106,21 @@ test.describe("blog article rendering", () => {
 
 	test("sidenotes move to end notes on narrow screens", async ({ page }) => {
 		await page.setViewportSize({ width: 390, height: 844 });
-		const note = page.locator("#sidenote-browser-storage");
 		const endnotes = page.locator(".sidenotes-endnotes");
 
 		await expect(endnotes).toBeVisible();
 		await expect(endnotes.locator("h2")).toHaveText("End notes");
 		await expect(page.locator(".sidenote-rail")).toBeHidden();
-		await expect(endnotes.locator("li #sidenote-browser-storage")).toBeVisible();
-		await expect(endnotes.locator("li #sidenote-region-map-generator")).toBeVisible();
-		const noteNumbers = endnotes.locator(".sidenote-number");
-		await expect(noteNumbers).toHaveCount(2);
-		await expect(noteNumbers.nth(0)).toBeHidden();
-		await expect(noteNumbers.nth(1)).toBeHidden();
-		await expect(page.locator("#sidenote-ref-browser-storage")).toHaveAttribute(
-			"href",
-			"#sidenote-browser-storage",
-		);
-		await expect(page.locator("#sidenote-ref-region-map-generator")).toHaveText("2");
+		const ids = ["browser-storage", "local-storage", "region-map-generator"];
+		const items = endnotes.locator("li");
+		await expect(items).toHaveCount(ids.length);
+		for (const [index, id] of ids.entries()) {
+			const note = items.nth(index).locator(`#sidenote-${id}`);
+			await expect(note).toBeVisible();
+			await expect(note.locator(".sidenote-number")).toBeHidden();
+			const reference = page.locator(`#sidenote-ref-${id}`);
+			await expect(reference).toHaveAttribute("href", `#sidenote-${id}`);
+			await expect(reference).toHaveText(String(index + 1));
+		}
 	});
 });

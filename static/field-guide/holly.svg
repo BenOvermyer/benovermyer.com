@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 36">
+  <g fill="#468467" stroke="#326a4d">
+    <path id="leaf" d="M54 22Q40 10 36 3Q21 8 1 4Q15 12 14 22Q25 17 34 29Q40 20 54 22Z"/>
+    <use href="#leaf" transform="translate(100) scale(-1 1)"/>
+  </g>
+  <path d="M10 8 50 22 90 8" stroke="#efcf83" fill="none"/>
+  <g fill="#b83124" stroke="#f6ce87"><circle cx="43" cy="20" r="7"/><circle cx="56" cy="20" r="7"/><circle cx="50" cy="29" r="6"/></g>
+</svg>

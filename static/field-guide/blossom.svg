@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 36">
+  <path fill="#699545" d="M0 29Q42 25 95 4 57 26 0 31M24 27Q5 23 5 8q19 4 19 19M40 24Q56 40 68 30q-12-12-28-6M71 14Q89 25 99 14q-15-6-28 0"/>
+  <g id="bloom">
+    <path fill="#d77a73" d="M40 9c-6-12-16 0-6 4-12 1-6 16 4 6-1 14 16 8 6-2 14 3 11-14 0-7 4-12-10-12-4-1"/>
+    <circle cx="40" cy="14" r="4" fill="#ffdc86"/>
+  </g>
+  <use href="#bloom" transform="translate(43 0) scale(.6)"/>
+</svg>

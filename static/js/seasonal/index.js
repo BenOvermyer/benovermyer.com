@@ -93,6 +93,13 @@ function main() {
 	if (mode === "off" || mode === "none") return;
 
 	const now = new Date();
+	// The small illustrations beside the homepage headings follow the seasons.
+	if (document.body.classList.contains("home")) {
+		const seasons = ["winter", "spring", "summer", "autumn"];
+		const season = seasons[Math.floor(((now.getMonth() + 1) % 12) / 3)];
+		document.body.dataset.season = mode === "auto" ? season : mode;
+	}
+
 	const active =
 		mode === "auto"
 			? EFFECTS.filter((effect) => isWithinRange(now, effect.start, effect.end))
