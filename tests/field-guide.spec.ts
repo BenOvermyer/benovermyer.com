@@ -1,11 +1,12 @@
 import { expect, test } from "@playwright/test";
 
-test("landmarks stay linked in both editions, including on narrow screens", async ({
+test("landmarks stay linked in light and dark mode, including on narrow screens", async ({
 	page,
 }) => {
 	const destinations = ["/blog/", "/work/", "/kb/", "/heraldry/", "/recipe/"];
 	for (const [width, colorScheme] of [
 		[1280, "light"],
+		[1280, "dark"],
 		[590, "dark"],
 		[320, "light"],
 	] as const) {
@@ -13,10 +14,7 @@ test("landmarks stay linked in both editions, including on narrow screens", asyn
 		await page.emulateMedia({ colorScheme });
 		await page.goto("/?seasonal=off");
 		const map = page.locator(".atlas img");
-		const image = await map.evaluate((el: HTMLImageElement) => el.currentSrc);
-		expect(image).toContain(
-			colorScheme === "dark" ? "island-night-small.webp" : "island-small.webp",
-		);
+		await expect(map).toHaveAttribute("src", "/field-guide/island.svg");
 		expect(
 			await map.evaluate((el: HTMLImageElement) => el.naturalWidth),
 		).toBeGreaterThan(0);

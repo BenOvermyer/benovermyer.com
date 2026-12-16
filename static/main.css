@@ -1147,21 +1147,13 @@
     text-wrap: balance;
   }
 
-  /* Each link covers the landmark as well as its name. The locations
-     below are percentages of the three-to-one atlas plate. */
+  /* Labels sit on blank paper just beneath the five ink drawings. */
   .atlas {
     position: relative;
     margin: 0 auto 1.35em;
   }
 
-  .atlas img {
-    display: block;
-    width: 100%;
-    height: auto;
-    mask-image: linear-gradient(transparent, black 4% 95%, transparent),
-                linear-gradient(90deg, transparent, black 3% 97%, transparent);
-    mask-composite: intersect;
-  }
+  .atlas img { display: block; width: 100%; height: auto; }
 
   .atlas a {
     position: absolute;
@@ -1169,49 +1161,22 @@
     justify-content: center;
     align-items: end;
     text-decoration: none;
-    width: 18%;
-    height: 46%;
-    color: #35271a;
-    font: 700 clamp(.85rem, 2.3cqw, 1.25rem)/1.2 diavlo, sans-serif;
+    width: 19%;
+    height: var(--reach, 48%);
+    color: var(--accent-color);
+    font: italic 600 2.5cqw/1.2 literata, Georgia, serif;
   }
 
-  .tower { left: 1%; bottom: 42%; }
-  .mill { left: 20%; bottom: 16%; }
-  .library { left: 42%; bottom: 54%; }
-  .castle { left: 63%; bottom: 20%; }
-  .cottage { left: 81%; bottom: 46%; }
+  .atlas .tower { left: .5%; bottom: 47%; }
+  .atlas .mill { left: 19.5%; bottom: 24%; }
+  .atlas .library { left: 40.5%; bottom: 52%; }
+  .atlas .castle { left: 60.5%; bottom: 24%; --reach: 63%; }
+  .atlas .kitchen { left: 80.5%; bottom: 48%; }
 
-  .atlas span {
-    position: relative;
-    padding: .18em .75em;
-    font: italic 600 .93em/1.3 literata, Georgia, serif;
-    background: #fff3ce;
-    border: 1px solid #72441f;
-    outline: 1px solid #b89054;
-    outline-offset: -4px;
-    box-shadow: 0 2px 4px #28170266;
-    transition: transform .18s;
-  }
-
-  @container content (min-width: 551px) {
-    .atlas span::before, .atlas span::after {
-      content: "";
-      position: absolute;
-      top: .3em;
-      width: .55em;
-      height: 90%;
-      background: #af4629;
-      clip-path: polygon(0 0,100% 0,55% 50%,100% 100%,0 100%);
-    }
-
-    .atlas span::before { right: 100%; transform: scaleX(-1); }
-    .atlas span::after { left: 100%; }
-  }
-
-  .atlas a:is(:hover,:focus-visible) span {
-    background: #8c281e;
-    color: #fff8dd;
-    transform: translateY(-.15em);
+  .atlas a:is(:hover, :focus-visible) span {
+    color: var(--forest);
+    text-decoration: underline wavy 1px;
+    text-underline-offset: .17em;
   }
 
   .welcome { display: flow-root; }
@@ -1335,7 +1300,6 @@
 
   @media (prefers-color-scheme: dark) {
     .nameplate h1 { color: #ffda91; }
-    .atlas span { color: #ffe7af; background: #13283a; border-color: var(--gold); }
   }
 
   @container content (max-width: 380px) {
@@ -1363,31 +1327,21 @@
       grid-template-columns: repeat(5, minmax(0, 1fr));
       margin-bottom: 1.2em;
     }
-    .atlas picture { grid-area: 1 / 1 / 2 / -1; padding-bottom: 1.5rem; }
+    .atlas img { grid-area: 1 / 1 / 2 / -1; margin-bottom: 1.5rem; }
     .atlas .tower { grid-column: 1; }
     .atlas .mill { grid-column: 2; }
     .atlas .library { grid-column: 3; }
     .atlas .castle { grid-column: 4; }
-    .atlas .cottage { grid-column: 5; }
+    .atlas .kitchen { grid-column: 5; }
     .atlas a {
       width: auto;
       height: auto;
       grid-row: 1;
       position: static;
       z-index: 1;
-      font-size: clamp(.78rem, 3.9cqw, 1rem);
-      color: var(--accent-color);
       min-height: 44px;
+      font: 700 clamp(.78rem, 3.9cqw, 1rem)/1.2 diavlo, sans-serif;
       text-decoration: underline;
-    }
-    .atlas a span, .atlas a:is(:hover,:focus-visible) span {
-      border: none;
-      box-shadow: none;
-      outline: none;
-      background: none;
-      padding: 0;
-      font: inherit;
-      color: inherit;
     }
   }
 }
