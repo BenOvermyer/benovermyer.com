@@ -53,6 +53,50 @@ test("the table of contents opens with the keyboard and marks the current sectio
 	await expect(page.locator(".atlas")).toBeVisible();
 });
 
+test("recipes print as plain black text even from dark mode", async ({
+	page,
+}) => {
+	await page.emulateMedia({ colorScheme: "dark" });
+	await page.goto("/recipe/turmeric-chicken-with-chickpeas/?seasonal=off");
+	const title = page.locator(".page-title");
+	await expect(title).toHaveClass(/visitor/);
+	await expect(page.locator("footer")).toBeVisible();
+	const recipe = await page.locator("main").innerText();
+	// Exercise inline images even though the current recipes are text-only.
+	await page.locator("main").evaluate((main) => {
+		const image = new Image(64, 64);
+		image.src = "/field-guide/bookplate.svg";
+		main.append(image);
+	});
+
+	await page.emulateMedia({ media: "print", colorScheme: "dark" });
+	expect(await page.locator("body").innerText()).toBe(recipe);
+	await expect(page.locator("img:visible, svg:visible")).toHaveCount(0);
+	await expect(page.locator("html")).toHaveCSS(
+		"background-color",
+		"rgb(255, 255, 255)",
+	);
+	await expect(page.locator("body")).toHaveCSS("box-shadow", "none");
+	await expect(title).toHaveCSS("border-bottom-width", "0px");
+	expect(
+		await title.evaluate((el) => getComputedStyle(el, "::after").content),
+	).toBe("none");
+	const colors = await page
+		.locator("main, main *")
+		.evaluateAll((elements) =>
+			Array.from(new Set(elements.map((el) => getComputedStyle(el).color))),
+		);
+	expect(colors).toEqual(["rgb(0, 0, 0)"]);
+	await expect(page.locator("main ul li").first()).toHaveCSS(
+		"list-style-type",
+		"disc",
+	);
+	await expect(page.locator("main ol li").first()).toHaveCSS(
+		"list-style-type",
+		"decimal",
+	);
+});
+
 test("the die offers twenty real destinations", async ({ page, request }) => {
 	await page.goto("/");
 	const die = page.getByRole("link", { name: "Surprise me" });

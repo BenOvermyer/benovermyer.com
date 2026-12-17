@@ -1345,3 +1345,65 @@
     }
   }
 }
+
+@layer utilities {
+  @media print {
+    @page recipe { margin: .55in .65in; }
+
+    html:has(body.recipe) {
+      page: recipe;
+      color-scheme: light;
+      background: white;
+      color: black;
+    }
+
+    body.recipe {
+      box-shadow: none;
+
+      & > :not(.layout-wrapper),
+      .layout-wrapper > :not(main),
+      :is(img, picture, svg, figure, video, canvas, iframe) {
+        display: none;
+      }
+
+      main {
+        max-width: none;
+        font: 12pt/1.3 "Times New Roman", serif;
+      }
+
+      main * {
+        color: inherit;
+        background: none;
+        border: none;
+        text-decoration: none;
+      }
+
+      main ::before, main ::after { content: none; }
+
+      .page-title, h1, h2, h3 {
+        break-after: avoid;
+        padding: 0;
+        margin: 0;
+      }
+
+      h1, h2, h3 {
+        font-family: inherit;
+        font-size: 13pt;
+        margin-block: .6em .25em;
+      }
+
+      .page-title h1 { font-size: 19pt; margin: 0; }
+      h1 { font-size: 15pt; }
+      p { margin-block: .5em; }
+      ul, ol { margin: 0; padding-left: 1.5em; }
+      li { break-inside: avoid; }
+      ul li { list-style: disc; padding: 0; }
+      ol li + li { margin-top: .3em; }
+
+      ul:has(> li:nth-child(6)) {
+        columns: 2;
+        column-gap: 2em;
+      }
+    }
+  }
+}
