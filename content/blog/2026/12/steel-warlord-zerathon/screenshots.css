@@ -1,0 +1,70 @@
+.zerathon-shot {
+  margin: 1.5em auto;
+  text-align: center;
+}
+
+.zerathon-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.zerathon-shot figcaption {
+  margin-top: .5em;
+  font-size: .85em;
+  font-style: italic;
+}
+
+.zerathon-recruits {
+  min-inline-size: 0;
+  border: 0;
+  padding: 0;
+  margin: 1.5em 0;
+}
+
+.zerathon-recruits legend {
+  font-weight: bold;
+}
+
+.zerathon-recruits label {
+  display: none;
+}
+
+@media screen {
+  @supports selector(:has(input:checked)) {
+    .zerathon-recruits {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .zerathon-recruits label {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      min-height: 44px;
+      gap: .25em;
+      accent-color: var(--accent-color);
+    }
+
+    .zerathon-recruits label:has(:checked) {
+      font-weight: bold;
+      color: var(--accent-color);
+    }
+
+    .zerathon-recruits .zerathon-shot {
+      grid-column: 1 / -1;
+      margin: .4em 0 0;
+    }
+
+    @container content (max-width: 28em) {
+      .zerathon-recruits { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .zerathon-recruits:has([value="oct24"]:not(:checked)) #oct24,
+    .zerathon-recruits:has([value="nov24"]:not(:checked)) #nov24,
+    .zerathon-recruits:has([value="dec04"]:not(:checked)) #dec04,
+    .zerathon-recruits:has([value="dec17"]:not(:checked)) #dec17 {
+      display: none;
+    }
+  }
+}
