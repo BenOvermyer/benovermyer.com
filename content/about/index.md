@@ -9,7 +9,7 @@ You can get in touch with me in a variety of ways. Email is best.
 
 **Email:** [ben@overmyer.net](mailto:ben@overmyer.net)
 
-**Mastodon:** {{<mastodon />}}[@skysong@floss.social](https://floss.social/@skysong)
+**Mastodon:** {{<mastodon />}}[@dungeonhack@fosstodon.org](https://fosstodon.org/@dungeonhack)
 
 **Bluesky:** {{<bluesky />}}[@benovermyer.com](https://bsky.app/profile/benovermyer.com)
 

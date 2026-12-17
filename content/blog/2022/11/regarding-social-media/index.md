@@ -5,7 +5,7 @@ description = "My thoughts on the implosion of Twitter and the decentralization 
 +++
 So, some rich sociopath bought Twitter and seems hell-bent on destroying it.
 
-I haven't used Twitter in years, except to occasionally check the status of a misbehaving SaaS. So, Twitter's implosion doesn't really bother me. It did prompt me to log back into [my Mastodon account](https://fosstodon.org/@dungeonHack) and start using it actively. So in that sense, Twitter's implosion has affected me.
+I haven't used Twitter in years, except to occasionally check the status of a misbehaving SaaS. So, Twitter's implosion doesn't really bother me. It did prompt me to log back into [my Mastodon account](https://fosstodon.org/@dungeonhack) and start using it actively. So in that sense, Twitter's implosion has affected me.
 
 Tons of other people have migrated to the Fediverse as a direct result of the Twitter dumpster fire. And by tons, I mean hundreds of thousands. I've never seen Mastodon so active. It's causing no end of strain and hardship for Mastodon server administrators. However, it also is having an effect that I've wanted for years - decentralization of social networks is expanding into the mainstream.
 
