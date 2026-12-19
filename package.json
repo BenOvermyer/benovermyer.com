@@ -8,7 +8,7 @@
     },
     "dependencies": {
         "@ironarachne/rng": "^3.0.1",
-        "katex": "^0.16.21"
+        "katex": "^0.18.2"
     },
     "devDependencies": {
         "@biomejs/biome": "^1.9.4",
