@@ -1,0 +1,23 @@
+.studio-logo {
+  display: block;
+  width: min(80%, 400px);
+  margin: 2.75rem auto;
+}
+
+.studio-logo img,
+.game-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.game-screenshot {
+  margin: 1.5em auto;
+  text-align: center;
+}
+
+.game-screenshot figcaption {
+  margin-top: .5em;
+  font-size: .85em;
+  font-style: italic;
+}
