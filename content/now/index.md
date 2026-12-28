@@ -3,15 +3,15 @@ title = "Now"
 description = "My current focus and what I'm working on"
 +++
 
-**Updated:** December 19, 2026
+**Updated:** December 28, 2026
 
 ### What I’m reading
 
-- Android's Dream by John Scalzi
+- Gregor the Overlander by Suzanne Collins
 
 ### What I’m listening to
 
-- The Crimes and Death of Gioguinho Serrinha & Caboclinho
+- an air purifier
 
 ### What I’m watching
 
