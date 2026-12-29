@@ -30,6 +30,7 @@ I started doing this in 2019, so previous years are not included.
 19. _Fuzzy Nation_ by John Scalzi
 20. _Redshirts_ by John Scalzi
 21. _A History of Canada in Ten Maps_ by Adam Shoalts
+22. _The Android's Dream_ by John Scalzi
 
 ## 2025
 
