@@ -1,0 +1,36 @@
+.nmf {
+  margin: 1.8em auto;
+}
+
+.nmf img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.nmf figcaption, .nmf-list small {
+  display: block;
+  font-size: .85em;
+  line-height: 1.5;
+  color: var(--secondary);
+}
+
+.nmf figcaption {
+  margin: .6em 0 0;
+  font-style: italic;
+}
+
+.nmf-list {
+  border-block: 1px solid var(--border-light);
+  padding-block: .75em;
+}
+
+.nmf-list summary {
+  cursor: pointer;
+  color: var(--forest);
+  font-weight: bold;
+}
+
+.nmf-list li {
+  margin-block: .7em;
+}
