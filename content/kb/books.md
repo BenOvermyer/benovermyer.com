@@ -31,6 +31,7 @@ I started doing this in 2019, so previous years are not included.
 20. _Redshirts_ by John Scalzi
 21. _A History of Canada in Ten Maps_ by Adam Shoalts
 22. _The Android's Dream_ by John Scalzi
+23. _Gregor the Overlander_ by Suzanne Collins
 
 ## 2025
 
