@@ -1,0 +1,71 @@
+.friday-albums {
+  margin: 2em auto;
+  max-width: 750px;
+}
+
+.friday-albums figcaption {
+  margin-top: .8em;
+  font-size: .85em;
+  font-style: italic;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.friday-albums figcaption p {
+  margin: 0;
+}
+
+.sleeves {
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  aspect-ratio: 100 / 90;
+}
+
+.sleeves a,
+.sleeves .vinyl {
+  position: absolute;
+  aspect-ratio: 1;
+  box-shadow: 0 .5cqw 1.3cqw #100b0b55, 0 .1cqw .3cqw #100b0b77;
+}
+
+.sleeves .vinyl {
+  width: 38%;
+  left: 31%;
+  top: 2cqw;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, #171413 1.5%, #ffde8a 1.8%, #f0b745 18%, #922e22 18.3% 19%, #fac453 19.4% 22%, #191715 22.3% 25%, transparent 25.5% 68%, #171718 69%),
+    conic-gradient(from -25deg, transparent, #dedaf04d 8%, transparent 17% 37%, #fff7 41%, transparent 46% 68%, #fff3 76%, transparent 86%),
+    repeating-radial-gradient(circle, #29292d 0 .14cqw, #111114 .17cqw .32cqw);
+  color: #74261d;
+  font: bold 2.1cqw/33cqw Georgia, serif;
+  letter-spacing: .12em;
+  text-align: center;
+}
+
+.sleeves a {
+  width: 27%;
+  transition: translate .2s, scale .2s;
+}
+
+.sleeves img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sleeves .miami { left: 11%; top: 4cqw; rotate: -13deg; }
+.sleeves .city-girl { left: 62%; top: 7cqw; rotate: 12deg; }
+.sleeves .kazdoura { left: 13%; top: 56cqw; rotate: 9deg; }
+.sleeves .sync24 { left: 37%; top: 62cqw; width: 26%; rotate: 4deg; }
+.sleeves .timecop { left: 62%; top: 59cqw; rotate: -8deg; }
+.sleeves .gizzard { left: 3%; top: 27cqw; width: 31%; rotate: -6deg; }
+.sleeves .kobaryo { left: 66%; top: 26cqw; width: 31%; rotate: 8deg; }
+.sleeves .castle-rat { left: 31.5%; top: 28cqw; width: 37%; rotate: -4deg; }
+
+.sleeves a:is(:hover, :focus-visible) {
+  z-index: 1;
+  translate: 0 -.9cqw;
+  scale: 1.09;
+}

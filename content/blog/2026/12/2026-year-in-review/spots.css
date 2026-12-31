@@ -1,0 +1,23 @@
+.review-spot {
+  float: right;
+  width: min(27cqw, 116px);
+  aspect-ratio: 1;
+  margin: 0 0 .3em .8em;
+  background: url("./spots.webp") left center / 300% auto no-repeat;
+}
+
+.review-spot.graduation { background-position: center; }
+.review-spot.shoes { background-position: right center; }
+
+/* Move the illustrations into the margin once the text column has room. */
+@media (min-width: 1440px) {
+  .review-spot {
+    margin: 0 -142px 0 0;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .review-spot {
+    filter: invert(1) sepia(.55);
+  }
+}

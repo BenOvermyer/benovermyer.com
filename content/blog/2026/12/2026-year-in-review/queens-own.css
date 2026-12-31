@@ -1,0 +1,111 @@
+.qo-comparison {
+  max-width: 750px;
+  margin: 2rem auto;
+  font-size: .85em;
+}
+
+.qo-comparison figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: .5rem;
+  color: var(--forest);
+  font-weight: bold;
+}
+
+.qo-comparison figcaption span:last-child {
+  text-align: right;
+}
+
+.qo-comparison a {
+  display: block;
+  font-weight: normal;
+}
+
+.qo-pages {
+  position: relative;
+  overflow: hidden;
+  outline: 1px solid var(--border-light);
+}
+
+.qo-pages img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.qo-comparison label:not([hidden]) {
+  display: block;
+  margin-top: .65em;
+  font-style: italic;
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* Leave both pages in reading order for print and non-scripted views. */
+@media print {
+  .qo-comparison input,
+  .qo-comparison label:not([hidden]) {
+    display: none;
+  }
+}
+
+@media screen {
+  .qo-pages.interactive img + img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    clip-path: inset(0 0 0 var(--split));
+  }
+
+  .qo-pages input {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    touch-action: pan-y;
+  }
+
+  .qo-pages:has(input:focus-visible) {
+    outline: 3px solid var(--highlight);
+    outline-offset: 3px;
+  }
+
+  .qo-pages.split::before,
+  .qo-pages.split::after {
+    position: absolute;
+    left: var(--split);
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .qo-pages.split::before {
+    content: "";
+    top: 0;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 3px;
+    background: #ffdf93;
+    box-shadow: 0 0 4px #071b30;
+  }
+
+  .qo-pages.split::after {
+    content: "‹ ›";
+    top: 65%;
+    transform: translate(-50%, -50%);
+    width: 2.6rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 3px double #ffdf93;
+    box-shadow: 0 1px 5px #071b3099;
+    background: #102a55;
+    color: #ffdf93;
+    font: bold 1.6rem/1.32 Georgia, serif;
+    text-align: center;
+    white-space: nowrap;
+  }
+}

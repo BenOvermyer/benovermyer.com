@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 1638">
+  <title>Vastways and Iron Arachne</title>
+  <defs>
+    <linearGradient id="brass" x2="0" y2="1">
+      <stop stop-color="#583218"/>
+      <stop offset=".19" stop-color="#d49946"/>
+      <stop offset=".36" stop-color="#ffeca1"/>
+      <stop offset=".55" stop-color="#cb9242"/>
+      <stop offset=".9" stop-color="#7e4721"/>
+      <stop offset="1" stop-color="#4b2617"/>
+    </linearGradient>
+    <linearGradient id="fold" x2="0" y2="1">
+      <stop stop-color="#111020" stop-opacity=".7"/>
+      <stop offset=".22" stop-color="#fff4ce" stop-opacity=".17"/>
+      <stop offset=".7" stop-color="#110919" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#110919" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hem">
+      <stop stop-opacity=".55"/>
+      <stop offset=".04" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset=".1" stop-opacity="0"/>
+      <stop offset=".9" stop-opacity="0"/>
+      <stop offset=".96" stop-color="#fff" stop-opacity=".05"/>
+      <stop offset="1" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#b76a36" stop-opacity="0"/>
+      <stop offset="1" stop-color="#eb9953" stop-opacity=".7"/>
+    </linearGradient>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#2f6b4f" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2f6b4f"/>
+    </linearGradient>
+    <path id="finial" d="M2 30 31 18 40 25H49V35H40L31 42Z M45 19h7v22h-7z" fill="url(#brass)" stroke="#76411e"/>
+    <g id="loop">
+      <rect y="19" width="48" height="53" rx="5" fill="currentColor"/>
+      <rect y="19" width="48" height="53" rx="5" fill="url(#fold)"/>
+      <path d="M5 21V52M43 21V52" stroke="#d1a153" stroke-dasharray="3 2"/>
+    </g>
+    <g id="cloth">
+      <path d="M0 54H374V420L187 512 0 420Z" fill="currentColor"/>
+      <use xlink:href="#loop" x="7"/>
+      <use xlink:href="#loop" x="85"/>
+      <use xlink:href="#loop" x="163"/>
+      <use xlink:href="#loop" x="241"/>
+      <use xlink:href="#loop" x="319"/>
+    </g>
+    <path id="inset" d="M13 67H361V412L187 498 13 412Z"/>
+    <clipPath id="field"><use xlink:href="#inset"/></clipPath>
+    <path id="diamond" d="M0-8 5 0 0 8-5 0Z" fill="#f3cd87"/>
+    <g id="trim">
+      <path d="M0 54H374V420L187 512 0 420Z" fill="url(#hem)"/>
+      <g stroke="#c8a46e" fill="none">
+        <path d="M5 59H369V417L187 506 5 417Z" stroke-width="3"/>
+        <use xlink:href="#inset" stroke-width="1.5"/>
+        <path d="M13 91 37 67M337 67 361 91M13 392 33 422M341 422 361 392"/>
+      </g>
+      <use xlink:href="#diamond" x="187" y="64"/>
+      <use xlink:href="#diamond" x="187" y="501"/>
+      <path fill="#b67b33" d="M184 511H190L196 537Q187 543 178 537Z"/>
+      <path d="M187 513V540M185 513 182 538" stroke="#fed487" stroke-width="2"/>
+      <circle cx="187" cy="514" r="5" fill="url(#brass)"/>
+    </g>
+    <path id="star" fill="#ffda9e" d="M0-8Q1-1 6 0Q1 1 0 8Q-1 1-6 0Q-1-1 0-8"/>
+    <path id="pine" d="M0 0V-10H-10L-4-19H-8L-3-28H-6L0-41 6-28H3L8-19H4L10-10H1V0Z"/>
+    <path id="pixel-star" fill="#b4f88b" d="M-2-6H2V-2H6V2H2V6H-2V2H-6V-2H-2Z"/>
+  </defs>
+
+  <rect x="30" y="23" width="840" height="14" fill="url(#brass)"/>
+  <use xlink:href="#finial"/>
+  <use xlink:href="#finial" transform="translate(900 0) scale(-1 1)"/>
+  <path fill="url(#brass)" stroke="#8a5726" d="M450 13 463 30 450 47 437 30Z"/>
+
+  <!-- A path through the mountains, drawn like the edge of a map. -->
+  <g id="app" transform="translate(60 0)">
+    <use xlink:href="#cloth" color="#352038"/>
+    <g clip-path="url(#field)">
+      <path fill="url(#dusk)" d="M0 320H374V426H0Z"/>
+      <use xlink:href="#star" x="55" y="357"/>
+      <use xlink:href="#star" x="213" y="344"/>
+      <use xlink:href="#star" x="320" y="369"/>
+      <path fill="#ffda9e" d="M257 334a20 20 0 1 0 24 25 17 17 0 0 1-24-25Z"/>
+      <g fill="#ffc88f">
+        <circle cx="80" cy="338" r="1.8"/><circle cx="184" cy="365" r="2"/>
+        <circle cx="306" cy="345" r="1.6"/><circle cx="337" cy="350" r="2"/>
+      </g>
+      <g stroke="#e5a364" stroke-width="1.6" stroke-linejoin="round">
+        <path fill="#794451" d="M0 394 65 372 122 402 182 375 216 389 229 381 250 392 303 374 344 392 374 382V502H0Z"/>
+        <path fill="#48273b" d="M0 364 53 397 88 375 98 376 126 343 148 369 158 372 200 416 234 394 268 409 308 385 343 403 374 395V504H0Z"/>
+        <path fill="#edb57d" stroke="none" d="M89 386 126 343 154 376 136 366 140 376 123 363 111 380 113 369Z"/>
+        <path fill="none" d="M84 399 112 373M100 399 121 372 115 387M121 398 130 373 151 393M155 386 183 412M234 395 225 411M308 386 283 414"/>
+      </g>
+      <path fill="#1e1326" d="M0 383Q45 392 93 421T196 430Q260 410 302 412T374 387V510H0Z"/>
+      <g fill="#1e1326">
+        <use xlink:href="#pine" x="31" y="405"/><use xlink:href="#pine" x="50" y="418"/>
+        <use xlink:href="#pine" x="69" y="422"/><use xlink:href="#pine" x="95" y="434"/>
+        <use xlink:href="#pine" x="278" y="431"/><use xlink:href="#pine" x="318" y="425"/>
+        <use xlink:href="#pine" x="341" y="409"/>
+      </g>
+      <path fill="#c88a54" d="M204 418C158 434 254 434 195 447S192 471 222 485L192 501C196 477 101 458 180 444S152 434 204 418Z"/>
+    </g>
+    <use xlink:href="#trim"/>
+  </g>
+
+  <!-- The landscape continues in pixels. -->
+  <g id="studio" transform="translate(466 0)">
+    <use xlink:href="#cloth" color="#1b1e24"/>
+    <g clip-path="url(#field)">
+      <path fill="url(#night)" d="M0 320H374V426H0Z"/>
+      <use xlink:href="#pixel-star" x="56" y="350"/>
+      <use xlink:href="#pixel-star" x="162" y="366"/>
+      <use xlink:href="#pixel-star" x="315" y="342"/>
+      <path fill="#b4f88b" d="M119 339h4v4h-4zM191 345h4v4h-4zM275 356h4v4h-4zM338 363h4v4h-4zM78 371h4v4h-4z"/>
+      <g shape-rendering="crispEdges">
+        <path fill="#478456" d="M0 385H38V375H59V365H73V375H85V385H102V395H132V385H151V395H177V385H203V375H219V365H229V355H239V345H252V355H262V365H272V375H282V385H304V375H330V385H374V500H0Z"/>
+        <path fill="#84c771" d="M203 375H219V365H229V355H239V345H252V355H262V365H272V375H258V368H247V361H239V370H226V378H203Z"/>
+        <path fill="#203e38" d="M0 399H42V389H61V399H77V409H113V398H144V408H179V418H213V408H241V398H257V388H277V378H293V388H310V398H329V388H374V500H0Z"/>
+        <path fill="#101821" d="M0 414H30V389H36V382H45V390H51V416H60V398H77V425H87V390H96V370H101V357H105V370H110V390H118V410H128V399H141V421H150V413H160V435H194V428H207V409H225V424H237V388H245V381H256V388H264V410H280V397H287V382H294V397H301V415H314V391H330V405H345V392H374V512H0Z"/>
+        <path fill="#9eff5b" d="M101 352h4v5h-4zM98 375h10v3H98zM94 396h4v9h-4zM105 396h4v9h-4zM68 403h4v7h-4zM132 406h5v5h-5zM209 414h10v4h-10zM241 394h18v4h-18zM241 401h10v4h-10zM285 402h9v4h-9zM318 397h4v7h-4z"/>
+        <path fill="#427659" d="M34 438H340V441H34ZM49 451H325V454H49ZM63 469H305V472H63ZM111 493H263V496H111Z"/>
+        <path fill="#6dad60" d="M169 434H178L139 490H116ZM196 434H205L258 490H235Z"/>
+      </g>
+    </g>
+    <use xlink:href="#trim"/>
+  </g>
+  <!-- The narrow view reuses the same banners on shorter rods. -->
+  <g transform="translate(0 546)">
+    <g id="short-rod">
+      <rect x="30" y="23" width="434" height="14" fill="url(#brass)"/>
+      <use xlink:href="#finial"/>
+      <use xlink:href="#finial" transform="translate(494 0) scale(-1 1)"/>
+    </g>
+    <use xlink:href="#app"/>
+    <use xlink:href="#short-rod" y="546"/>
+    <use xlink:href="#studio" x="-406" y="546"/>
+  </g>
+</svg>
