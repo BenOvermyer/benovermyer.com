@@ -1,14 +1,16 @@
 {% component new_music_friday() %}
 {% set albums = load_data(path="content/blog/2026/12/new-music-friday/albums.csv") %}
-<details class="nmf-list">
-<summary>All 50 Fridays, with links to Bandcamp</summary>
-<ol>
-{% for row in albums.records -%}
-<li>
-<a href="{{ row[9] }}">{{ row[3] }}</a> by {{ row[2] }}
-<small>{{ row[1] }} · {{ row[14] }} · {{ row[15] | replace(from=";", to=",") }} · {{ row[4] }} tracks</small>
-</li>
+{# CSV columns: artist (2), album (3), Bandcamp URL (9), styles (15). #}
+{% set artists = albums.records | group_by(attribute="2") %}
+<dl class="album-list">
+{% for artist in artists | keys | sort -%}
+<div>
+<dt>{{ artist }}</dt>
+{% for row in artists[artist] -%}
+<dd><a href="{{ row[9] }}">{{ row[3] }}</a>
+<small>{{ row[15] | replace(from=";", to=",") }}</small></dd>
 {% endfor -%}
-</ol>
-</details>
+</div>
+{% endfor -%}
+</dl>
 {% endcomponent new_music_friday %}

@@ -1,0 +1,10 @@
+{% component game_screenshot(game: string, taken: string, alt: string, caption: string) %}
+{% set path = "library/games/" ~ game ~ ".webp" %}
+{% set preview = resize_image(path=path, width=1152, op="fit_width", format="webp", quality=83) %}
+<figure class="game-screenshot">
+<a href="{{ get_url(path=path) | safe }}" aria-label="View full screenshot. {{ alt }}">
+<img src="{{ preview.url | safe }}" width="{{ preview.width }}" height="{{ preview.height }}" alt="{{ alt }}" loading="lazy">
+</a>
+<figcaption><span>{{ caption }}</span> <time datetime="{{ taken }}">{{ taken | date(format="%B %-d, %Y") }}</time></figcaption>
+</figure>
+{% endcomponent game_screenshot %}

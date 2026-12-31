@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block socialmediatitle %}{{ section.title }}, from Ben Overmyer{% endblock %}
+{% block title %}{{ section.title }} | Ben's Site{% endblock %}
+
+{% block content %}
+{{<page_title title={section.title} />}}
+{{ section.content | safe }}
+
+<nav class="library-index" aria-label="Library collections">
+    {% for collection in section.pages %}
+    <a href="{{ collection.permalink | safe }}">
+        <svg class="pen" aria-hidden="true"><use href="/field-guide/marks.svg#{{ collection.slug }}"/></svg>
+        <span><strong>{{ collection.title }}</strong>{{ collection.description }}</span>
+    </a>
+    {% endfor %}
+</nav>
+{% endblock content %}

@@ -1,11 +1,11 @@
 +++
 title = "Books I've Read"
-description = "A list of all the books I've read"
+description = "A year-by-year reading log going back to 2019, plus as much as I can remember from before then."
+weight = 1
+aliases = ["/kb/books/"]
 +++
 
-I was inspired to do this by [this "Library" page](https://web.archive.org/web/20240723040119/https://0xdstn.site/wiki/library). This is a list of all books I've read.
-
-I started doing this in 2019, so previous years are not included.
+I started keeping track of the books I read in 2019, inspired by [this library](https://web.archive.org/web/20240723040119/https://0xdstn.site/wiki/library). I've put the older ones I can remember at the end. I also keep a list of [books I want to read](@/library/books-to-read.md).
 
 ## 2026
 
@@ -35,6 +35,8 @@ I started doing this in 2019, so previous years are not included.
 
 ## 2025
 
+My boss Dwayne [got me started on _Dungeon Crawler Carl_](@/blog/2025/12/2025-year-in-review/index.md#books-read). I promptly read every book in the series I could get my hands on. Playing _Dune: Awakening_ sent me back to Frank Herbert, too.
+
 1. _Closer to Home_ by Mercedes Lackey
 2. _Dogs for Dummies_ by Gina Spadafori
 3. _Starter Villain_ by John Scalzi
@@ -53,7 +55,7 @@ I started doing this in 2019, so previous years are not included.
 16. _God Emperor of Dune_ by Frank Herbert
 17. _Heretics of Dune_ by Frank Herbert
 18. _Chapterhouse: Dune_ by Frank Herbert
-19. _How to Write a Lot_ by Paul J. Silvia, PhD
+19. [_How to Write a Lot_](@/blog/2026/04/spirit-city-writing-and-exercising-creativity/index.md) by Paul J. Silvia, PhD
 20. _Compendium of Acrylic Painting Techniques_ by Gill Barron
 
 ## 2024
@@ -83,6 +85,8 @@ I started doing this in 2019, so previous years are not included.
 23. _Our Little Farm_ by Peter Wohlleben
 
 ## 2023
+
+I was planning a fan site about one of the cultures in Mercedes Lackey's Valdemar novels. [Doing my homework for the site](@/blog/2023/12/2023-year-in-review/index.md#reading-books) reminded me how much I enjoy those books.
 
 1. _A Little History of Canada_ by H.V. Nelles
 2. _Old Man's War_ by John Scalzi
@@ -192,7 +196,7 @@ These are listed in alphabetical order by title.
 - _Jesus for the Non-Religious_ by John Shelby Spong
 - _Leaving Mundania_ by Lizzie Stark
 - _Level Up Your Life_ by Steve Kamb
-- _Site Reliability Engineering_ by Betsy Beyer
+- [_Site Reliability Engineering_](@/kb/sys-admin/sre-book.md) by Betsy Beyer
 - _Spartan Fit!_ by Joe de Sena
 - _Steve Jobs_ by Walter Isaacson
 - _The "S" Word: A Short History of an American Tradition... Socialism_ by John Nichols

@@ -16,7 +16,7 @@ It's three hours and twenty-two minutes long.
 
 I have the posts from my old account, @skysong@floss.social, from January 2 through December 11. That's fifty Fridays in a row. The earliest I posted was 5:50 AM Newfoundland time. The latest was 8:41 AM, and that was the very first one.
 
-Since I have both the posts and the music, I figured it'd be fun to see what I ended up with.
+Since I have both the posts and the music, I figured it'd be fun to see [what I ended up with](@/library/music.md#albums-by-artist).
 
 <figure class="nmf">
   <img src="./record.svg" width="720" height="830" alt="Fifty albums in order around a record. Electronic accounts for 16 Fridays, rock 10, metal 7, lo-fi, ambient, folk and fusion, and pop 4 each, and soundtrack 1.">

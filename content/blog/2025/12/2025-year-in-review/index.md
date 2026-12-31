@@ -62,7 +62,7 @@ A little over a month ago, I started a new habit of discovering and buying a bra
 
 I've discovered that I enjoy thrash metal and black metal. One unusual standout was [Bloodywood](https://www.bloodywood.net), a nu metal band from New Delhi with Hindu and English lyrics. They even did a collaboration with [Babymetal](https://babymetal.com/), a unique Japanese metal group that I used to follow years ago.
 
-Hmm. Maybe I should start an "albums discovered" page in the same vein as my "[books read](@/kb/books.md)" page.
+Hmm. Maybe I should start an "albums discovered" page in the same vein as my "[books read](@/library/books.md)" page.
 
 ## Yoga progress
 

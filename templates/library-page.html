@@ -1,0 +1,14 @@
+{% extends "page.html" %}
+
+{% block content %}
+<a class="library-return" href="/library/">← My Library</a>
+{{<page_title title={page.title} />}}
+{% if page.toc | length > 1 %}
+<nav class="library-jump" aria-label="On this page">
+    {% for heading in page.toc %}
+    <a href="#{{ heading.id }}">{{ heading.title }}</a>
+    {% endfor %}
+</nav>
+{% endif %}
+{{ page.content | safe }}
+{% endblock content %}
