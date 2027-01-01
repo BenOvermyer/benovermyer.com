@@ -1,0 +1,23 @@
+.goal-spot {
+  float: right;
+  width: min(27cqw, 116px);
+  aspect-ratio: 1;
+  margin: 0 0 .3em .8em;
+  background: url("./spots.webp") left center / 400% auto no-repeat;
+}
+
+.goal-spot.dumbbell { background-position: calc(100% / 3) center; }
+.goal-spot.palette { background-position: calc(200% / 3) center; }
+.goal-spot.lighthouse { background-position: right center; }
+
+@media (min-width: 1440px) {
+  .goal-spot {
+    margin: 0 -142px 0 0;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .goal-spot {
+    filter: invert(1) sepia(.55);
+  }
+}
